@@ -11,7 +11,6 @@ import { BentoCard } from '../components/BentoCard'
 import { FreshnessBadge } from '../components/FreshnessBadge'
 import { SeverityBadge } from '../components/SeverityBadge'
 import { ThemeSwitch } from '../components/ThemeSwitch'
-import { HusainLogoMark } from '../design/HusainLogoMark'
 import { StyleSheet } from '../design/StyleSheet'
 import { TabIcon, UiIcon } from '../design/icons'
 import {
@@ -105,8 +104,8 @@ export function SystemDetailsShell({ ctx }: SystemDetailsShellProps) {
         <BentoCard as="header" variant="elevated" ariaLabel="System Details header">
           <div className="sd-row sd-between sd-wrap sd-gap-4">
             <div className="sd-brand-lockup">
-              <div className="sd-brand-clearspace" title="Husain Design System">
-                <HusainLogoMark height={22} />
+              <div className="sd-brand-clearspace" title="Settings">
+                <UiIcon name="settings" size={26} />
               </div>
               <span className="sd-brand-divider" aria-hidden="true" />
               <div className="sd-col sd-gap-1">

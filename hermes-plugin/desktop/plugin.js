@@ -1396,6 +1396,11 @@ function UiIcon({ name, size = 14, className = "" }) {
         /* @__PURE__ */ jsx3("circle", { cx: "12", cy: "12", r: "4" }),
         /* @__PURE__ */ jsx3("path", { d: "M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" })
       ] });
+    case "settings":
+      return /* @__PURE__ */ jsxs("svg", { ...common, children: [
+        /* @__PURE__ */ jsx3("path", { d: "M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c.996 .608 2.296 .07 2.572 -1.065z" }),
+        /* @__PURE__ */ jsx3("circle", { cx: "12", cy: "12", r: "3" })
+      ] });
   }
 }
 
@@ -1518,38 +1523,6 @@ function ThemeSwitch({ theme, onToggle, className = "" }) {
       title: isLight ? "Alabaster Light (click for Obsidian Dark)" : "Obsidian Dark (click for Alabaster Light)",
       onClick: onToggle,
       children: /* @__PURE__ */ jsx6("span", { className: "sd-theme-switch__thumb", children: /* @__PURE__ */ jsx6(UiIcon, { name: isLight ? "sun" : "moon", size: 14 }) })
-    }
-  );
-}
-
-// src/design/HusainLogoMark.tsx
-import { jsx as jsx7, jsxs as jsxs4 } from "react/jsx-runtime";
-function HusainLogoMark({ className = "", height = 24 }) {
-  return /* @__PURE__ */ jsxs4(
-    "svg",
-    {
-      xmlns: "http://www.w3.org/2000/svg",
-      viewBox: "0 0 1702.000000 610.000000",
-      role: "img",
-      "aria-label": "Husain",
-      className,
-      style: { height: `${height}px`, width: "auto", display: "block" },
-      children: [
-        /* @__PURE__ */ jsx7("title", { children: "Husain" }),
-        /* @__PURE__ */ jsxs4(
-          "g",
-          {
-            transform: "translate(0.000000,610.000000) scale(0.100000,-0.100000)",
-            fill: "currentColor",
-            stroke: "none",
-            children: [
-              /* @__PURE__ */ jsx7("path", { d: "M6015 5602 c-84 -52 -161 -190 -235 -422 -34 -106 -120 -285 -168\n-348 -115 -152 -260 -232 -417 -231 -67 0 -156 17 -171 32 -4 4 -13 7 -20 7\n-18 0 -113 61 -149 96 -75 72 -115 139 -185 309 -22 51 -50 143 -50 161 0 26\n-35 64 -59 64 -40 0 -62 -34 -91 -140 -7 -25 -16 -56 -20 -70 -4 -14 -13 -45\n-20 -70 -7 -25 -21 -70 -30 -100 -10 -30 -28 -89 -40 -130 -35 -119 -42 -143\n-52 -172 -16 -43 -12 -95 10 -125 16 -23 40 -66 113 -203 20 -37 89 -193 89\n-201 0 -5 4 -17 9 -27 12 -23 26 -60 41 -102 7 -19 16 -44 20 -55 27 -63 106\n-332 131 -440 80 -353 100 -684 49 -810 -29 -72 -47 -102 -104 -171 -92 -114\n-218 -231 -385 -359 -74 -57 -277 -195 -287 -195 -3 0 -18 -8 -32 -18 -55 -38\n-296 -165 -393 -206 -24 -10 -64 -28 -89 -38 -25 -11 -54 -24 -65 -28 -90 -39\n-342 -111 -477 -139 -239 -47 -312 -53 -568 -48 -211 5 -315 13 -390 32 -14 3\n-45 11 -70 17 -85 20 -225 70 -309 111 -397 193 -615 508 -662 957 -12 114 -6\n389 10 485 19 113 31 180 42 230 6 28 13 68 16 90 3 22 9 44 14 49 5 6 9 22 9\n37 0 15 5 31 10 34 6 3 10 22 10 41 0 21 4 33 10 29 6 -4 10 7 10 24 0 17 4\n31 8 31 4 0 14 21 21 48 8 26 18 54 22 62 8 18 128 301 172 409 l31 73 -25 19\nc-16 13 -41 19 -78 19 -52 0 -55 -2 -110 -58 -52 -53 -133 -167 -195 -273 -25\n-42 -148 -290 -167 -336 -8 -21 -14 -35 -38 -95 -5 -13 -14 -39 -21 -58 -7\n-19 -16 -44 -20 -55 -17 -42 -52 -160 -71 -240 -6 -22 -14 -58 -20 -80 -15\n-57 -39 -191 -60 -325 -17 -106 -23 -571 -9 -680 45 -362 177 -672 401 -935\n83 -100 239 -235 268 -235 6 0 11 -4 11 -10 0 -5 7 -10 15 -10 8 0 15 -5 15\n-11 0 -6 9 -9 19 -6 14 3 18 1 14 -9 -3 -8 1 -14 11 -14 9 0 16 -5 16 -11 0\n-7 10 -9 25 -5 19 5 23 3 19 -9 -4 -9 0 -15 9 -15 8 0 18 8 22 18 6 16 7 16\n19 -1 7 -9 20 -17 28 -17 19 0 44 -28 34 -37 -4 -4 -11 -1 -15 6 -5 7 -14 10\n-21 6 -20 -12 81 -57 115 -50 28 5 28 5 10 -11 -19 -14 -18 -15 23 -10 27 4\n42 2 42 -4 0 -6 -4 -9 -9 -5 -5 3 -12 1 -16 -5 -3 -6 4 -10 18 -10 13 0 27 -3\n31 -7 12 -12 80 -33 106 -32 21 1 22 2 5 6 -30 8 -72 43 -51 43 9 0 16 -4 16\n-10 0 -12 55 -13 78 -1 10 5 41 3 77 -4 268 -53 626 -62 895 -20 285 44 649\n157 905 281 352 170 615 352 848 586 81 81 150 148 152 148 5 0 -3 -25 -22\n-68 -35 -80 21 -31 131 115 170 226 266 459 336 818 49 249 53 598 10 885 -46\n313 -61 382 -87 412 -22 25 -9 48 26 48 16 0 32 4 35 9 3 4 32 11 64 14 119\n13 333 109 406 183 88 87 146 153 146 163 0 6 3 11 8 11 4 0 18 18 32 40 13\n22 28 40 32 40 4 0 8 7 8 16 0 12 5 11 20 -7 15 -19 19 -21 20 -7 0 9 3 18 8\n20 4 2 22 35 41 73 18 39 37 78 42 87 12 23 11 41 -1 33 -5 -3 -10 3 -10 14 0\n12 5 21 10 21 6 0 10 10 10 23 0 12 5 29 10 37 9 13 12 12 25 -4 8 -11 15 -30\n15 -43 0 -13 9 -63 19 -111 27 -120 38 -182 51 -287 19 -155 31 -247 41 -325\n26 -200 59 -399 79 -480 5 -19 15 -60 21 -90 7 -30 16 -59 21 -64 4 -6 8 -18\n8 -28 0 -10 4 -26 9 -36 5 -9 14 -30 21 -47 63 -152 145 -269 255 -363 120\n-103 216 -155 392 -213 88 -28 112 -32 238 -35 77 -1 130 0 118 2 -24 6 -30\n19 -13 29 6 4 8 11 5 16 -4 5 20 9 54 9 34 0 107 11 164 24 213 51 358 120\n522 251 103 82 137 118 293 308 62 75 117 137 123 137 7 0 9 -27 4 -84 -19\n-227 91 -490 266 -636 87 -72 115 -85 155 -71 31 11 65 3 84 -20 5 -6 34 -13\n108 -26 17 -3 32 -9 32 -14 0 -16 274 -10 358 7 223 46 438 206 626 469 47 66\n92 128 99 138 28 35 35 18 33 -85 -1 -115 15 -180 68 -280 65 -120 203 -233\n231 -188 3 6 16 10 28 10 19 -1 17 -3 -10 -18 -31 -17 -32 -18 -13 -30 11 -6\n27 -12 35 -12 8 0 15 -4 15 -10 0 -5 10 -10 23 -9 21 0 21 1 -3 11 l-25 10 25\n10 c14 5 61 7 105 4 117 -8 216 13 332 69 85 41 110 60 198 149 103 103 187\n211 261 338 47 78 70 105 81 94 4 -4 10 -45 14 -91 5 -69 13 -97 45 -162 43\n-87 134 -205 191 -249 78 -60 169 -111 180 -101 3 4 -1 7 -10 7 -10 0 -17 5\n-17 10 0 6 4 10 9 10 5 0 17 3 25 6 12 5 15 2 10 -10 -5 -13 -1 -15 26 -10 28\n6 46 1 102 -27 10 -5 25 -9 33 -9 8 0 23 -4 33 -9 9 -5 51 -16 92 -26 41 -9\n82 -19 90 -22 8 -3 26 -5 39 -4 20 2 22 0 15 -16 -14 -28 -16 -280 -4 -354 12\n-73 29 -95 77 -105 26 -5 30 -3 29 17 -1 30 45 49 74 31 17 -10 20 -10 20 3 0\n8 -5 15 -11 15 -5 0 -8 4 -4 10 3 5 12 7 20 3 13 -4 15 20 15 165 0 127 -3\n171 -12 175 -10 3 -10 9 -2 23 9 15 29 21 90 27 371 36 583 87 984 238 270\n101 309 118 665 284 121 57 254 117 295 135 41 18 174 77 295 132 521 236 921\n362 1278 404 68 8 60 -4 141 204 32 79 63 158 71 175 7 16 24 58 37 93 19 53\n27 64 51 69 18 4 29 14 33 29 12 48 -12 57 -191 75 -117 11 -291 36 -405 58\n-83 16 -165 33 -207 42 -24 5 -62 13 -85 18 -40 8 -125 29 -208 51 -19 5 -66\n18 -105 30 -38 11 -88 25 -110 32 -64 18 -458 148 -480 158 -11 5 -40 16 -65\n24 -43 14 -113 39 -155 56 -11 4 -58 22 -105 40 -47 18 -94 36 -105 40 -11 4\n-58 22 -105 40 -47 18 -95 36 -107 41 -13 5 -33 13 -45 18 -79 32 -379 134\n-443 151 -150 40 -202 51 -323 69 -130 20 -321 8 -452 -28 -19 -5 -46 -13 -60\n-16 -117 -31 -279 -127 -390 -231 -186 -175 -283 -406 -321 -762 -13 -122 -2\n-268 28 -382 8 -30 18 -68 23 -85 4 -16 19 -64 33 -105 49 -146 78 -295 61\n-312 -5 -5 -36 3 -89 22 -11 5 -36 14 -55 21 -65 25 -122 62 -184 120 -112\n104 -150 225 -126 394 21 151 23 184 10 200 -20 24 -85 19 -130 -11 -36 -24\n-120 -121 -120 -138 0 -5 -8 -20 -19 -34 -10 -15 -45 -79 -78 -142 -101 -194\n-154 -277 -224 -351 -49 -51 -130 -109 -153 -109 -8 0 -17 -4 -20 -8 -3 -5\n-37 -15 -76 -22 -122 -23 -245 12 -338 95 -122 110 -158 277 -107 495 63 267\n62 260 40 276 -10 8 -29 14 -41 14 -27 0 -130 -55 -170 -90 -48 -42 -127 -140\n-195 -240 -35 -52 -66 -97 -69 -100 -3 -3 -17 -21 -30 -40 -13 -19 -27 -37\n-30 -40 -3 -3 -19 -23 -35 -45 -47 -63 -152 -170 -208 -213 -128 -97 -307\n-162 -448 -162 -42 0 -173 22 -214 35 -187 63 -329 213 -366 384 -18 84 -6\n228 30 370 18 68 31 138 29 155 -3 29 -6 31 -45 34 -86 6 -197 -72 -433 -304\n-102 -100 -201 -195 -220 -210 -19 -16 -37 -31 -40 -35 -15 -18 -135 -91 -195\n-119 -107 -49 -140 -61 -217 -79 -27 -6 -69 -17 -95 -23 -81 -21 -342 -15\n-443 11 -228 57 -376 150 -495 312 -86 116 -135 238 -174 434 -43 218 -68 402\n-121 880 -25 230 -29 261 -34 290 -3 17 -10 66 -17 110 -10 71 -20 117 -45\n205 -25 91 -118 135 -189 92z m6843 -1129 c-2 -11 -20 -21 -53 -29 -47 -11\n-40 -12 92 -13 79 0 162 -5 185 -10 162 -36 244 -56 318 -78 132 -40 450 -146\n605 -203 77 -29 293 -103 480 -166 187 -63 348 -119 357 -124 10 -6 27 -10 39\n-10 45 0 8 -28 -127 -95 -77 -38 -161 -79 -185 -89 -24 -11 -82 -37 -129 -58\n-85 -39 -113 -52 -182 -82 -21 -9 -53 -22 -70 -30 -65 -28 -244 -98 -288 -112\n-25 -8 -54 -19 -65 -24 -19 -8 -126 -44 -255 -85 -84 -26 -243 -68 -325 -84\n-22 -5 -74 -15 -115 -24 -171 -35 -418 -60 -535 -55 l-80 3 -3 35 c-8 111 -51\n275 -131 499 -55 154 -71 221 -78 314 -4 45 -9 73 -14 65 -15 -24 -21 19 -10\n72 31 146 174 293 341 350 19 7 45 17 57 22 12 6 49 8 83 5 47 -4 63 -2 67 9\n7 20 25 17 21 -3z" }),
-              /* @__PURE__ */ jsx7("path", { d: "M2522 5553 c-11 -16 -29 -45 -41 -65 -11 -21 -31 -55 -42 -75 -12\n-21 -32 -57 -45 -80 -54 -97 -75 -135 -98 -175 -63 -113 -96 -181 -96 -199 0\n-13 20 -32 60 -57 180 -110 455 -293 504 -334 51 -42 80 -45 105 -10 11 17 21\n35 21 40 0 6 4 12 8 14 5 2 38 59 73 128 35 69 66 127 69 130 15 15 160 312\n160 327 0 15 -87 83 -106 83 -3 0 -25 14 -49 30 -24 17 -46 30 -50 30 -4 0\n-26 14 -50 30 -24 17 -46 30 -50 30 -4 0 -26 14 -50 30 -24 17 -47 30 -50 30\n-4 0 -19 8 -33 19 -15 10 -44 28 -64 40 -21 11 -54 30 -73 41 -49 28 -80 26\n-103 -7z" }),
-              /* @__PURE__ */ jsx7("path", { d: "M6478 2003 c-17 -19 -55 -82 -137 -227 -11 -18 -38 -64 -60 -101 -23\n-37 -41 -69 -41 -72 0 -14 -83 -123 -93 -123 -7 0 -22 8 -33 18 -10 10 -35 29\n-54 42 -19 14 -42 30 -50 37 -8 6 -44 33 -80 60 -36 26 -67 50 -70 53 -3 3\n-39 31 -80 62 -41 30 -106 81 -145 112 -38 31 -78 56 -87 56 -24 0 -56 -47\n-128 -185 -34 -65 -68 -128 -75 -140 -12 -19 -36 -64 -142 -263 -45 -85 -48\n-107 -16 -119 10 -4 20 -9 23 -13 21 -27 122 -91 136 -86 10 4 14 1 12 -6 -3\n-7 11 -25 31 -41 20 -15 43 -33 51 -40 68 -56 369 -277 377 -277 4 0 7 17 5\n38 -3 32 11 62 104 222 58 102 120 210 137 240 17 30 33 57 36 60 3 3 15 22\n25 43 17 33 23 37 58 37 27 0 38 -4 38 -15 0 -8 5 -15 11 -15 6 0 9 -7 5 -15\n-4 -12 -2 -13 12 -6 12 6 23 5 37 -5 10 -8 13 -14 7 -14 -7 0 -12 -7 -12 -15\n0 -8 5 -15 10 -15 6 0 10 5 10 10 0 6 7 10 15 10 17 0 20 -16 5 -25 -6 -4 18\n-27 52 -53 35 -25 65 -49 68 -52 3 -4 34 -26 70 -50 36 -24 67 -46 70 -50 8\n-11 204 -149 215 -151 6 -2 11 6 13 17 2 10 6 26 9 34 4 8 7 17 7 20 3 11 102\n188 133 238 18 29 33 56 33 61 0 5 3 11 8 13 4 2 24 37 45 78 59 120 73 138\n104 142 19 2 29 9 31 23 2 15 -19 34 -90 80 -50 33 -96 65 -102 70 -6 6 -60\n45 -121 86 -194 133 -280 193 -285 199 -10 13 -49 30 -68 30 -10 0 -26 -8 -34\n-17z" })
-            ]
-          }
-        )
-      ]
     }
   );
 }
@@ -2574,9 +2547,9 @@ var SD_DESIGN_STYLESHEET = `
 `;
 
 // src/design/StyleSheet.tsx
-import { jsx as jsx8 } from "react/jsx-runtime";
+import { jsx as jsx7 } from "react/jsx-runtime";
 function StyleSheet() {
-  return /* @__PURE__ */ jsx8("style", { "data-sd-design-system": "husain-bento", children: SD_DESIGN_STYLESHEET });
+  return /* @__PURE__ */ jsx7("style", { "data-sd-design-system": "husain-bento", children: SD_DESIGN_STYLESHEET });
 }
 
 // src/views/CollectorsView.tsx
@@ -2588,7 +2561,7 @@ import { Badge, StatusDot as StatusDot4 } from "@hermes/plugin-sdk";
 
 // src/components/AvailabilityBadge.tsx
 import { StatusDot as StatusDot3 } from "@hermes/plugin-sdk";
-import { jsx as jsx9, jsxs as jsxs5 } from "react/jsx-runtime";
+import { jsx as jsx8, jsxs as jsxs4 } from "react/jsx-runtime";
 var AVAILABILITY_META = {
   available: {
     label: "Available",
@@ -2656,7 +2629,7 @@ function getAvailabilityMeta(state) {
 }
 function AvailabilityBadge({ availability, reason, className = "" }) {
   const meta = getAvailabilityMeta(availability);
-  return /* @__PURE__ */ jsxs5(
+  return /* @__PURE__ */ jsxs4(
     "span",
     {
       title: reason ?? meta.description,
@@ -2664,8 +2637,8 @@ function AvailabilityBadge({ availability, reason, className = "" }) {
       "data-sd-availability": availability,
       className: `sd-pill ${meta.pillClass} ${className}`.trim(),
       children: [
-        /* @__PURE__ */ jsx9(StatusDot3, { tone: meta.tone }),
-        /* @__PURE__ */ jsx9("span", { children: meta.label })
+        /* @__PURE__ */ jsx8(StatusDot3, { tone: meta.tone }),
+        /* @__PURE__ */ jsx8("span", { children: meta.label })
       ]
     }
   );
@@ -2980,11 +2953,11 @@ function formatCollectorLabel(collector) {
 }
 
 // src/components/FreshnessScale.tsx
-import { jsx as jsx10, jsxs as jsxs6 } from "react/jsx-runtime";
+import { jsx as jsx9, jsxs as jsxs5 } from "react/jsx-runtime";
 function FreshnessScale({ freshness }) {
   const presentation = deriveFreshnessPresentation(freshness);
   if (!freshness || freshness.age_seconds === null || freshness.stale_after_seconds <= 0) {
-    return /* @__PURE__ */ jsx10("div", { className: "sd-col sd-gap-1", "aria-label": `Freshness scale: ${presentation.label}`, children: /* @__PURE__ */ jsx10(
+    return /* @__PURE__ */ jsx9("div", { className: "sd-col sd-gap-1", "aria-label": `Freshness scale: ${presentation.label}`, children: /* @__PURE__ */ jsx9(
       "div",
       {
         style: {
@@ -3003,13 +2976,13 @@ function FreshnessScale({ freshness }) {
     Math.max(4, freshness.interval_seconds / freshness.stale_after_seconds * 100)
   );
   const fillColor = presentation.state === "stale" ? "var(--sd-warning-fg)" : presentation.state === "aging" ? "var(--sd-attention-fg)" : "var(--sd-healthy-fg)";
-  return /* @__PURE__ */ jsx10(
+  return /* @__PURE__ */ jsx9(
     "div",
     {
       className: "sd-col sd-gap-1",
       title: presentation.detail,
       "aria-label": `Freshness scale: ${presentation.label}`,
-      children: /* @__PURE__ */ jsxs6(
+      children: /* @__PURE__ */ jsxs5(
         "div",
         {
           style: {
@@ -3022,7 +2995,7 @@ function FreshnessScale({ freshness }) {
             border: "1px solid var(--sd-border-subtle)"
           },
           children: [
-            /* @__PURE__ */ jsx10(
+            /* @__PURE__ */ jsx9(
               "div",
               {
                 style: {
@@ -3033,7 +3006,7 @@ function FreshnessScale({ freshness }) {
                 }
               }
             ),
-            /* @__PURE__ */ jsx10(
+            /* @__PURE__ */ jsx9(
               "div",
               {
                 "aria-hidden": "true",
@@ -3057,14 +3030,14 @@ function FreshnessScale({ freshness }) {
 }
 
 // src/components/CollectorCard.tsx
-import { jsx as jsx11, jsxs as jsxs7 } from "react/jsx-runtime";
+import { jsx as jsx10, jsxs as jsxs6 } from "react/jsx-runtime";
 function CollectorCard({ item, selected, onSelect }) {
   const { collector, capability, freshness } = item;
   const domain = collectorToDomain(collector);
   const fresh = deriveFreshnessPresentation(freshness);
   const ageText = freshness?.age_seconds !== null && freshness?.age_seconds !== void 0 ? formatAgeSeconds(freshness.age_seconds) : null;
   const sanitizedError = sanitizeErrorMessage(freshness?.last_error);
-  return /* @__PURE__ */ jsxs7(
+  return /* @__PURE__ */ jsxs6(
     "button",
     {
       type: "button",
@@ -3072,64 +3045,64 @@ function CollectorCard({ item, selected, onSelect }) {
       onClick: () => onSelect(collector),
       className: "sd-row-item",
       children: [
-        /* @__PURE__ */ jsxs7("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsxs7("div", { className: "sd-col sd-flex-1 sd-gap-1", children: [
-            /* @__PURE__ */ jsxs7("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              domain ? /* @__PURE__ */ jsx11(DomainIcon, { domain, size: 14, className: "sd-text-tertiary" }) : null,
-              /* @__PURE__ */ jsx11("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: formatCollectorLabel(collector) }),
-              /* @__PURE__ */ jsx11(Badge, { variant: "default", className: "sd-pill sd-pill--badge", children: domain ? DOMAIN_META[domain].label : "Host Probe" }),
-              /* @__PURE__ */ jsx11("span", { className: "sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: collector })
+        /* @__PURE__ */ jsxs6("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsxs6("div", { className: "sd-col sd-flex-1 sd-gap-1", children: [
+            /* @__PURE__ */ jsxs6("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              domain ? /* @__PURE__ */ jsx10(DomainIcon, { domain, size: 14, className: "sd-text-tertiary" }) : null,
+              /* @__PURE__ */ jsx10("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: formatCollectorLabel(collector) }),
+              /* @__PURE__ */ jsx10(Badge, { variant: "default", className: "sd-pill sd-pill--badge", children: domain ? DOMAIN_META[domain].label : "Host Probe" }),
+              /* @__PURE__ */ jsx10("span", { className: "sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: collector })
             ] }),
-            capability.reason ? /* @__PURE__ */ jsx11("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: capability.reason }) : null
+            capability.reason ? /* @__PURE__ */ jsx10("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: capability.reason }) : null
           ] }),
-          /* @__PURE__ */ jsxs7("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsx11(AvailabilityBadge, { availability: capability.status, reason: capability.reason }),
-            /* @__PURE__ */ jsxs7(
+          /* @__PURE__ */ jsxs6("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsx10(AvailabilityBadge, { availability: capability.status, reason: capability.reason }),
+            /* @__PURE__ */ jsxs6(
               "span",
               {
                 title: fresh.detail,
                 "aria-label": `Freshness: ${fresh.label}`,
                 className: "sd-pill sd-num",
                 children: [
-                  /* @__PURE__ */ jsx11(StatusDot4, { tone: fresh.tone }),
-                  /* @__PURE__ */ jsx11("span", { children: ageText ? `${fresh.label} \xB7 ${ageText}` : fresh.label })
+                  /* @__PURE__ */ jsx10(StatusDot4, { tone: fresh.tone }),
+                  /* @__PURE__ */ jsx10("span", { children: ageText ? `${fresh.label} \xB7 ${ageText}` : fresh.label })
                 ]
               }
             )
           ] })
         ] }),
-        /* @__PURE__ */ jsx11(FreshnessScale, { freshness }),
-        /* @__PURE__ */ jsxs7("div", { className: "sd-grid-4 sd-text-secondary", style: { fontSize: "0.75rem" }, children: [
-          /* @__PURE__ */ jsxs7("span", { children: [
+        /* @__PURE__ */ jsx10(FreshnessScale, { freshness }),
+        /* @__PURE__ */ jsxs6("div", { className: "sd-grid-4 sd-text-secondary", style: { fontSize: "0.75rem" }, children: [
+          /* @__PURE__ */ jsxs6("span", { children: [
             "Cadence: ",
             formatIntervalSeconds(freshness?.interval_seconds)
           ] }),
-          /* @__PURE__ */ jsxs7("span", { children: [
+          /* @__PURE__ */ jsxs6("span", { children: [
             "Duration: ",
             formatDurationMs(freshness?.last_duration_ms)
           ] }),
-          /* @__PURE__ */ jsxs7("span", { className: "sd-num", children: [
+          /* @__PURE__ */ jsxs6("span", { className: "sd-num", children: [
             "Failures: ",
             freshness ? freshness.consecutive_failures : "Unavailable"
           ] }),
-          /* @__PURE__ */ jsxs7("span", { className: "sd-num", children: [
+          /* @__PURE__ */ jsxs6("span", { className: "sd-num", children: [
             "Features: ",
             capability.available_features.length,
             " avail",
             capability.unavailable_features.length > 0 ? ` \xB7 ${capability.unavailable_features.length} limited` : ""
           ] })
         ] }),
-        /* @__PURE__ */ jsxs7("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
-          /* @__PURE__ */ jsxs7("span", { children: [
+        /* @__PURE__ */ jsxs6("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+          /* @__PURE__ */ jsxs6("span", { children: [
             "Last success: ",
             formatTimestampShort(freshness?.last_success_at)
           ] }),
-          /* @__PURE__ */ jsxs7("span", { children: [
+          /* @__PURE__ */ jsxs6("span", { children: [
             "Last check: ",
             formatTimestampShort(freshness?.collected_at ?? capability.last_checked_at)
           ] })
         ] }),
-        sanitizedError ? /* @__PURE__ */ jsxs7(
+        sanitizedError ? /* @__PURE__ */ jsxs6(
           "div",
           {
             className: "sd-break sd-mono",
@@ -3156,9 +3129,9 @@ function CollectorCard({ item, selected, onSelect }) {
 import { Badge as Badge2, StatusDot as StatusDot5 } from "@hermes/plugin-sdk";
 
 // src/components/DetailDrawer.tsx
-import { jsx as jsx12, jsxs as jsxs8 } from "react/jsx-runtime";
+import { jsx as jsx11, jsxs as jsxs7 } from "react/jsx-runtime";
 function DetailDrawer({ title, subtitle, badges, onClose, children }) {
-  return /* @__PURE__ */ jsxs8(
+  return /* @__PURE__ */ jsxs7(
     "aside",
     {
       role: "region",
@@ -3170,34 +3143,34 @@ function DetailDrawer({ title, subtitle, badges, onClose, children }) {
       },
       className: "sd-drawer",
       children: [
-        /* @__PURE__ */ jsxs8("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2 sd-divider-b", children: [
-          /* @__PURE__ */ jsxs8("div", { className: "sd-col sd-flex-1 sd-gap-1", style: { gap: "6px" }, children: [
-            /* @__PURE__ */ jsxs8("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx12("h3", { className: "sd-heading-sm sd-break", children: title }),
+        /* @__PURE__ */ jsxs7("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2 sd-divider-b", children: [
+          /* @__PURE__ */ jsxs7("div", { className: "sd-col sd-flex-1 sd-gap-1", style: { gap: "6px" }, children: [
+            /* @__PURE__ */ jsxs7("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx11("h3", { className: "sd-heading-sm sd-break", children: title }),
               badges
             ] }),
-            subtitle ? /* @__PURE__ */ jsx12("span", { className: "sd-break sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: subtitle }) : null
+            subtitle ? /* @__PURE__ */ jsx11("span", { className: "sd-break sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: subtitle }) : null
           ] }),
-          /* @__PURE__ */ jsxs8(ActionButton, { intent: "quiet", size: "sm", onClick: onClose, children: [
-            /* @__PURE__ */ jsx12(UiIcon, { name: "close", size: 12 }),
-            /* @__PURE__ */ jsx12("span", { children: "Close" })
+          /* @__PURE__ */ jsxs7(ActionButton, { intent: "quiet", size: "sm", onClick: onClose, children: [
+            /* @__PURE__ */ jsx11(UiIcon, { name: "close", size: 12 }),
+            /* @__PURE__ */ jsx11("span", { children: "Close" })
           ] })
         ] }),
-        /* @__PURE__ */ jsx12("div", { className: "sd-col sd-gap-3", children })
+        /* @__PURE__ */ jsx11("div", { className: "sd-col sd-gap-3", children })
       ]
     }
   );
 }
 
 // src/components/MetricCard.tsx
-import { jsx as jsx13, jsxs as jsxs9 } from "react/jsx-runtime";
+import { jsx as jsx12, jsxs as jsxs8 } from "react/jsx-runtime";
 function MetricCard({ label, value, subtext, badge, mono = false }) {
-  return /* @__PURE__ */ jsxs9("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-1", children: [
-    /* @__PURE__ */ jsxs9("div", { className: "sd-row sd-between sd-gap-2", children: [
-      /* @__PURE__ */ jsx13("span", { className: "sd-eyebrow", children: label }),
+  return /* @__PURE__ */ jsxs8("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-1", children: [
+    /* @__PURE__ */ jsxs8("div", { className: "sd-row sd-between sd-gap-2", children: [
+      /* @__PURE__ */ jsx12("span", { className: "sd-eyebrow", children: label }),
       badge
     ] }),
-    /* @__PURE__ */ jsx13(
+    /* @__PURE__ */ jsx12(
       "span",
       {
         className: `sd-break sd-num ${mono ? "sd-mono" : "sd-heading-sm"}`,
@@ -3208,12 +3181,12 @@ function MetricCard({ label, value, subtext, badge, mono = false }) {
         children: value
       }
     ),
-    subtext ? /* @__PURE__ */ jsx13("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: subtext }) : null
+    subtext ? /* @__PURE__ */ jsx12("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: subtext }) : null
   ] });
 }
 
 // src/components/CollectorDetail.tsx
-import { Fragment, jsx as jsx14, jsxs as jsxs10 } from "react/jsx-runtime";
+import { Fragment, jsx as jsx13, jsxs as jsxs9 } from "react/jsx-runtime";
 function CollectorDetail({
   item,
   associatedObservations,
@@ -3225,25 +3198,25 @@ function CollectorDetail({
   const domain = collectorToDomain(collector);
   const fresh = deriveFreshnessPresentation(freshness);
   const sanitizedError = sanitizeErrorMessage(freshness?.last_error);
-  return /* @__PURE__ */ jsxs10(
+  return /* @__PURE__ */ jsxs9(
     DetailDrawer,
     {
       title: formatCollectorLabel(collector),
       subtitle: `Capability ID: ${collector}`,
-      badges: /* @__PURE__ */ jsxs10(Fragment, { children: [
-        /* @__PURE__ */ jsx14(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: domain ? `${DOMAIN_META[domain].glyph} ${DOMAIN_META[domain].label}` : "Host Probe" }),
-        /* @__PURE__ */ jsx14(AvailabilityBadge, { availability: capability.status, reason: capability.reason }),
-        /* @__PURE__ */ jsxs10("span", { title: fresh.detail, className: "sd-pill", children: [
-          /* @__PURE__ */ jsx14(StatusDot5, { tone: fresh.tone }),
-          /* @__PURE__ */ jsx14("span", { children: fresh.label })
+      badges: /* @__PURE__ */ jsxs9(Fragment, { children: [
+        /* @__PURE__ */ jsx13(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: domain ? `${DOMAIN_META[domain].glyph} ${DOMAIN_META[domain].label}` : "Host Probe" }),
+        /* @__PURE__ */ jsx13(AvailabilityBadge, { availability: capability.status, reason: capability.reason }),
+        /* @__PURE__ */ jsxs9("span", { title: fresh.detail, className: "sd-pill", children: [
+          /* @__PURE__ */ jsx13(StatusDot5, { tone: fresh.tone }),
+          /* @__PURE__ */ jsx13("span", { children: fresh.label })
         ] })
       ] }),
       onClose,
       children: [
-        /* @__PURE__ */ jsx14(FreshnessScale, { freshness }),
-        /* @__PURE__ */ jsxs10("div", { className: "sd-grid-2", children: [
-          /* @__PURE__ */ jsx14(MetricCard, { label: "Capability Status", value: capability.status, mono: true }),
-          /* @__PURE__ */ jsx14(
+        /* @__PURE__ */ jsx13(FreshnessScale, { freshness }),
+        /* @__PURE__ */ jsxs9("div", { className: "sd-grid-2", children: [
+          /* @__PURE__ */ jsx13(MetricCard, { label: "Capability Status", value: capability.status, mono: true }),
+          /* @__PURE__ */ jsx13(
             MetricCard,
             {
               label: "Freshness State",
@@ -3251,14 +3224,14 @@ function CollectorDetail({
               subtext: fresh.uiDerived ? "Derived from cadence (UI)" : "Backend status"
             }
           ),
-          /* @__PURE__ */ jsx14(
+          /* @__PURE__ */ jsx13(
             MetricCard,
             {
               label: "Collection Cadence",
               value: formatIntervalSeconds(freshness?.interval_seconds)
             }
           ),
-          /* @__PURE__ */ jsx14(
+          /* @__PURE__ */ jsx13(
             MetricCard,
             {
               label: "Last Duration",
@@ -3266,18 +3239,18 @@ function CollectorDetail({
             }
           )
         ] }),
-        /* @__PURE__ */ jsxs10("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
-          /* @__PURE__ */ jsxs10("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx14("span", { className: "sd-eyebrow", children: "Freshness & Timestamps" }),
-            /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-secondary", children: [
+        /* @__PURE__ */ jsxs9("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
+          /* @__PURE__ */ jsxs9("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx13("span", { className: "sd-eyebrow", children: "Freshness & Timestamps" }),
+            /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-secondary", children: [
               "Last success: ",
               formatTimestampShort(freshness?.last_success_at)
             ] }),
-            /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-secondary", children: [
               "Last attempt: ",
               formatTimestampShort(freshness?.collected_at ?? capability.last_checked_at)
             ] }),
-            /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-secondary", children: [
               "Age: ",
               formatAgeSeconds(freshness?.age_seconds),
               " \xB7 Stale after:",
@@ -3285,82 +3258,82 @@ function CollectorDetail({
               formatIntervalSeconds(freshness?.stale_after_seconds)
             ] })
           ] }),
-          /* @__PURE__ */ jsxs10("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx14("span", { className: "sd-eyebrow", children: "Reliability & Boundaries" }),
-            /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-secondary", children: [
+          /* @__PURE__ */ jsxs9("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx13("span", { className: "sd-eyebrow", children: "Reliability & Boundaries" }),
+            /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-secondary", children: [
               "Consecutive failures: ",
               freshness ? freshness.consecutive_failures : "Unavailable"
             ] }),
-            /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-secondary", children: [
               "Capability checked: ",
               formatTimestampShort(capability.last_checked_at)
             ] }),
-            capability.reason ? /* @__PURE__ */ jsxs10("span", { className: "sd-body-sm", children: [
+            capability.reason ? /* @__PURE__ */ jsxs9("span", { className: "sd-body-sm", children: [
               "Note: ",
               capability.reason
             ] }) : null,
-            domain ? /* @__PURE__ */ jsx14("div", { style: { paddingTop: "4px" }, children: /* @__PURE__ */ jsxs10(ActionButton, { intent: "secondary", size: "sm", onClick: () => onOpenDomain(domain), children: [
+            domain ? /* @__PURE__ */ jsx13("div", { style: { paddingTop: "4px" }, children: /* @__PURE__ */ jsxs9(ActionButton, { intent: "secondary", size: "sm", onClick: () => onOpenDomain(domain), children: [
               "Open ",
               DOMAIN_META[domain].label,
               " Domain"
             ] }) }) : null
           ] })
         ] }),
-        sanitizedError ? /* @__PURE__ */ jsxs10("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx14("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: "Last Reported Error" }),
-          /* @__PURE__ */ jsx14("span", { className: "sd-mono sd-text-secondary", children: sanitizedError })
+        sanitizedError ? /* @__PURE__ */ jsxs9("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx13("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: "Last Reported Error" }),
+          /* @__PURE__ */ jsx13("span", { className: "sd-mono sd-text-secondary", children: sanitizedError })
         ] }) : null,
-        /* @__PURE__ */ jsxs10("div", { className: "sd-grid-2", children: [
-          /* @__PURE__ */ jsxs10("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
-            /* @__PURE__ */ jsxs10("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
+        /* @__PURE__ */ jsxs9("div", { className: "sd-grid-2", children: [
+          /* @__PURE__ */ jsxs9("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
+            /* @__PURE__ */ jsxs9("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
               "Available Features (",
               capability.available_features.length,
               ")"
             ] }),
-            capability.available_features.length === 0 ? /* @__PURE__ */ jsx14("span", { className: "sd-body-sm sd-text-tertiary", children: "None reported." }) : /* @__PURE__ */ jsx14("div", { className: "sd-row sd-wrap sd-gap-1", style: { gap: "6px" }, children: capability.available_features.map((f) => /* @__PURE__ */ jsx14(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: f }, f)) })
+            capability.available_features.length === 0 ? /* @__PURE__ */ jsx13("span", { className: "sd-body-sm sd-text-tertiary", children: "None reported." }) : /* @__PURE__ */ jsx13("div", { className: "sd-row sd-wrap sd-gap-1", style: { gap: "6px" }, children: capability.available_features.map((f) => /* @__PURE__ */ jsx13(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: f }, f)) })
           ] }),
-          /* @__PURE__ */ jsxs10("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
-            /* @__PURE__ */ jsxs10("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
+          /* @__PURE__ */ jsxs9("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
+            /* @__PURE__ */ jsxs9("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
               "Unavailable / Permission-Limited (",
               capability.unavailable_features.length,
               ")"
             ] }),
-            capability.unavailable_features.length === 0 ? /* @__PURE__ */ jsx14("span", { className: "sd-body-sm sd-text-tertiary", children: "No feature limitations reported." }) : /* @__PURE__ */ jsx14("div", { className: "sd-row sd-wrap sd-gap-1", style: { gap: "6px" }, children: capability.unavailable_features.map((f) => /* @__PURE__ */ jsx14(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: f }, f)) }),
-            capability.missing_permissions.length > 0 ? /* @__PURE__ */ jsxs10("span", { className: "sd-mono sd-text-tertiary", children: [
+            capability.unavailable_features.length === 0 ? /* @__PURE__ */ jsx13("span", { className: "sd-body-sm sd-text-tertiary", children: "No feature limitations reported." }) : /* @__PURE__ */ jsx13("div", { className: "sd-row sd-wrap sd-gap-1", style: { gap: "6px" }, children: capability.unavailable_features.map((f) => /* @__PURE__ */ jsx13(Badge2, { variant: "default", className: "sd-pill sd-pill--badge", children: f }, f)) }),
+            capability.missing_permissions.length > 0 ? /* @__PURE__ */ jsxs9("span", { className: "sd-mono sd-text-tertiary", children: [
               "Missing permissions: ",
               capability.missing_permissions.join(", ")
             ] }) : null
           ] })
         ] }),
-        associatedObservations.length > 0 ? /* @__PURE__ */ jsxs10("div", { className: "sd-col sd-gap-2", children: [
-          /* @__PURE__ */ jsxs10("span", { className: "sd-eyebrow", children: [
+        associatedObservations.length > 0 ? /* @__PURE__ */ jsxs9("div", { className: "sd-col sd-gap-2", children: [
+          /* @__PURE__ */ jsxs9("span", { className: "sd-eyebrow", children: [
             "Associated Observations (",
             associatedObservations.length,
             ")"
           ] }),
-          /* @__PURE__ */ jsx14("div", { className: "sd-col sd-gap-2", children: associatedObservations.slice(0, 8).map((obs) => /* @__PURE__ */ jsx14(
+          /* @__PURE__ */ jsx13("div", { className: "sd-col sd-gap-2", children: associatedObservations.slice(0, 8).map((obs) => /* @__PURE__ */ jsx13(
             "button",
             {
               type: "button",
               onClick: () => onOpenObservation(obs.observation_id, obs.domain),
               className: "sd-row-item",
               style: { padding: "10px 12px" },
-              children: /* @__PURE__ */ jsxs10("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-                /* @__PURE__ */ jsx14("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: formatFeatureName(obs.feature) }),
-                /* @__PURE__ */ jsx14("span", { className: "sd-text-secondary", style: { fontSize: "0.75rem" }, children: summarizeObservationValue(obs) })
+              children: /* @__PURE__ */ jsxs9("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+                /* @__PURE__ */ jsx13("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: formatFeatureName(obs.feature) }),
+                /* @__PURE__ */ jsx13("span", { className: "sd-text-secondary", style: { fontSize: "0.75rem" }, children: summarizeObservationValue(obs) })
               ] })
             },
             obs.observation_id
           )) })
         ] }) : null,
-        /* @__PURE__ */ jsx14("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only collector inspection: scheduling is controlled exclusively by sd-daemon. Direct collector execution, restarts, and reconfiguration are disabled." })
+        /* @__PURE__ */ jsx13("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only collector inspection: scheduling is controlled exclusively by sd-daemon. Direct collector execution, restarts, and reconfiguration are disabled." })
       ]
     }
   );
 }
 
 // src/components/FilterBar.tsx
-import { jsx as jsx15, jsxs as jsxs11 } from "react/jsx-runtime";
+import { jsx as jsx14, jsxs as jsxs10 } from "react/jsx-runtime";
 function FilterBar({
   ariaLabel,
   selects,
@@ -3371,7 +3344,7 @@ function FilterBar({
   onReset,
   trailing
 }) {
-  return /* @__PURE__ */ jsxs11(
+  return /* @__PURE__ */ jsxs10(
     "div",
     {
       role: "search",
@@ -3379,28 +3352,28 @@ function FilterBar({
       className: "sd-tile sd-pad-tile sd-row sd-wrap sd-gap-3",
       style: { alignItems: "flex-end" },
       children: [
-        selects.map((sel) => /* @__PURE__ */ jsxs11("label", { htmlFor: sel.id, className: "sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx15("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: sel.label }),
-          /* @__PURE__ */ jsx15(
+        selects.map((sel) => /* @__PURE__ */ jsxs10("label", { htmlFor: sel.id, className: "sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx14("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: sel.label }),
+          /* @__PURE__ */ jsx14(
             "select",
             {
               id: sel.id,
               value: sel.value,
               onChange: (e) => sel.onChange(e.target.value),
               className: "sd-control",
-              children: sel.options.map((opt) => /* @__PURE__ */ jsx15("option", { value: opt.value, children: opt.label }, opt.value))
+              children: sel.options.map((opt) => /* @__PURE__ */ jsx14("option", { value: opt.value, children: opt.label }, opt.value))
             }
           )
         ] }, sel.id)),
-        onSearchChange !== void 0 ? /* @__PURE__ */ jsxs11(
+        onSearchChange !== void 0 ? /* @__PURE__ */ jsxs10(
           "label",
           {
             htmlFor: `${ariaLabel}-search`,
             className: "sd-col sd-flex-1 sd-gap-1",
             style: { minWidth: "180px" },
             children: [
-              /* @__PURE__ */ jsx15("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: "Search" }),
-              /* @__PURE__ */ jsx15(
+              /* @__PURE__ */ jsx14("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: "Search" }),
+              /* @__PURE__ */ jsx14(
                 "input",
                 {
                   id: `${ariaLabel}-search`,
@@ -3414,7 +3387,7 @@ function FilterBar({
             ]
           }
         ) : null,
-        hasActiveFilters && onReset ? /* @__PURE__ */ jsx15(ActionButton, { intent: "quiet", onClick: onReset, children: "Reset Filters" }) : null,
+        hasActiveFilters && onReset ? /* @__PURE__ */ jsx14(ActionButton, { intent: "quiet", onClick: onReset, children: "Reset Filters" }) : null,
         trailing
       ]
     }
@@ -3423,7 +3396,7 @@ function FilterBar({
 
 // src/components/StateBanner.tsx
 import { StatusDot as StatusDot6 } from "@hermes/plugin-sdk";
-import { jsx as jsx16, jsxs as jsxs12 } from "react/jsx-runtime";
+import { jsx as jsx15, jsxs as jsxs11 } from "react/jsx-runtime";
 var BANNER_META = {
   loading: {
     tone: "muted",
@@ -3466,28 +3439,28 @@ function StateBanner({
 }) {
   const meta = BANNER_META[kind];
   const heading = title ?? meta.defaultTitle;
-  return /* @__PURE__ */ jsxs12(
+  return /* @__PURE__ */ jsxs11(
     "div",
     {
       role: meta.role,
       "data-sd-banner": kind,
       className: `sd-banner sd-banner--${kind} ${className}`.trim(),
       children: [
-        /* @__PURE__ */ jsxs12("div", { className: "sd-col sd-flex-1 sd-gap-1", children: [
-          /* @__PURE__ */ jsxs12(
+        /* @__PURE__ */ jsxs11("div", { className: "sd-col sd-flex-1 sd-gap-1", children: [
+          /* @__PURE__ */ jsxs11(
             "div",
             {
               className: "sd-row sd-gap-2 sd-text-primary",
               style: { fontSize: "0.8125rem", fontWeight: 600 },
               children: [
-                kind === "permission_limited" ? /* @__PURE__ */ jsx16(UiIcon, { name: "lock", size: 13, className: "sd-text-tertiary" }) : /* @__PURE__ */ jsx16(StatusDot6, { tone: meta.tone }),
-                /* @__PURE__ */ jsx16("span", { className: "sd-break", children: heading })
+                kind === "permission_limited" ? /* @__PURE__ */ jsx15(UiIcon, { name: "lock", size: 13, className: "sd-text-tertiary" }) : /* @__PURE__ */ jsx15(StatusDot6, { tone: meta.tone }),
+                /* @__PURE__ */ jsx15("span", { className: "sd-break", children: heading })
               ]
             }
           ),
-          message ? /* @__PURE__ */ jsx16("p", { className: "sd-break sd-body-sm", style: { margin: 0, fontSize: "0.75rem" }, children: message }) : null
+          message ? /* @__PURE__ */ jsx15("p", { className: "sd-break sd-body-sm", style: { margin: 0, fontSize: "0.75rem" }, children: message }) : null
         ] }),
-        actionLabel && onAction ? /* @__PURE__ */ jsx16(
+        actionLabel && onAction ? /* @__PURE__ */ jsx15(
           ActionButton,
           {
             intent: kind === "error" || kind === "daemon_offline" ? "alert" : "primary",
@@ -3502,7 +3475,7 @@ function StateBanner({
 }
 
 // src/views/CollectorsView.tsx
-import { jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
+import { jsx as jsx16, jsxs as jsxs12 } from "react/jsx-runtime";
 function filterCollectors(collectors, statusFilter, freshnessFilter, searchText) {
   const q = searchText.trim().toLowerCase();
   return collectors.filter((item) => {
@@ -3595,24 +3568,24 @@ function CollectorsView({
     setFreshnessFilter("all");
     setSearchText("");
   };
-  return /* @__PURE__ */ jsxs13("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs13(BentoCard, { compact: true, ariaLabel: "Collectors and freshness overview", children: [
-      /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsxs13("div", { className: "sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx17("h2", { className: "sd-heading-sm", children: "Collectors & Freshness" }),
-          /* @__PURE__ */ jsx17("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Capability availability and observation freshness are tracked independently. A permission-limited feature is not a collector failure." })
+  return /* @__PURE__ */ jsxs12("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs12(BentoCard, { compact: true, ariaLabel: "Collectors and freshness overview", children: [
+      /* @__PURE__ */ jsxs12("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsxs12("div", { className: "sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx16("h2", { className: "sd-heading-sm", children: "Collectors & Freshness" }),
+          /* @__PURE__ */ jsx16("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Capability availability and observation freshness are tracked independently. A permission-limited feature is not a collector failure." })
         ] }),
-        /* @__PURE__ */ jsx17(ActionButton, { intent: "secondary", size: "sm", onClick: onRefresh, children: "Refresh Inventory" })
+        /* @__PURE__ */ jsx16(ActionButton, { intent: "secondary", size: "sm", onClick: onRefresh, children: "Refresh Inventory" })
       ] }),
-      /* @__PURE__ */ jsxs13("div", { className: "sd-grid-3", children: [
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Known Collectors", value: String(totalCount) }),
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Available", value: String(availableCount) }),
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Degraded", value: String(degradedCount) }),
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Unavailable", value: String(unavailableCount) }),
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Consecutive Failures", value: String(failingCount) }),
-        /* @__PURE__ */ jsx17(MetricCard, { label: "Stale", value: String(staleCount) })
+      /* @__PURE__ */ jsxs12("div", { className: "sd-grid-3", children: [
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Known Collectors", value: String(totalCount) }),
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Available", value: String(availableCount) }),
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Degraded", value: String(degradedCount) }),
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Unavailable", value: String(unavailableCount) }),
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Consecutive Failures", value: String(failingCount) }),
+        /* @__PURE__ */ jsx16(MetricCard, { label: "Stale", value: String(staleCount) })
       ] }),
-      availableButStaleCount > 0 ? /* @__PURE__ */ jsx17(
+      availableButStaleCount > 0 ? /* @__PURE__ */ jsx16(
         StateBanner,
         {
           kind: "stale",
@@ -3621,26 +3594,26 @@ function CollectorsView({
         }
       ) : null
     ] }),
-    journalQuery.data?.probe ? /* @__PURE__ */ jsxs13(
+    journalQuery.data?.probe ? /* @__PURE__ */ jsxs12(
       "section",
       {
         "aria-label": "Journal probe security policy",
         className: "sd-tile sd-pad-inset sd-row sd-between sd-wrap sd-gap-2",
         style: { fontSize: "0.75rem" },
         children: [
-          /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsx17("span", { className: "sd-text-primary", style: { fontWeight: 600 }, children: "Journal Scope Policy:" }),
-            /* @__PURE__ */ jsxs13(Badge3, { variant: "default", className: "sd-pill sd-pill--badge sd-mono", children: [
+          /* @__PURE__ */ jsxs12("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsx16("span", { className: "sd-text-primary", style: { fontWeight: 600 }, children: "Journal Scope Policy:" }),
+            /* @__PURE__ */ jsxs12(Badge3, { variant: "default", className: "sd-pill sd-pill--badge sd-mono", children: [
               "SD_JOURNAL_SCOPE=",
               journalQuery.data.probe.journal_scope
             ] }),
-            /* @__PURE__ */ jsxs13("span", { className: "sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs12("span", { className: "sd-text-secondary", children: [
               "System journal:",
               " ",
               journalQuery.data.probe.system_journal_policy_disabled ? "Disabled by policy" : journalQuery.data.probe.system_journal_readable ? "Readable" : "Unavailable"
             ] })
           ] }),
-          /* @__PURE__ */ jsxs13("span", { className: "sd-mono sd-text-tertiary", children: [
+          /* @__PURE__ */ jsxs12("span", { className: "sd-mono sd-text-tertiary", children: [
             "Payload cap:",
             " ",
             journalQuery.data.probe.data_threshold_bytes !== null ? `${journalQuery.data.probe.data_threshold_bytes} bytes` : "Unavailable",
@@ -3651,7 +3624,7 @@ function CollectorsView({
         ]
       }
     ) : null,
-    /* @__PURE__ */ jsx17(
+    /* @__PURE__ */ jsx16(
       FilterBar,
       {
         ariaLabel: "Filter collectors",
@@ -3663,7 +3636,7 @@ function CollectorsView({
         onReset: handleReset
       }
     ),
-    error ? /* @__PURE__ */ jsx17(
+    error ? /* @__PURE__ */ jsx16(
       StateBanner,
       {
         kind: error instanceof ApiClientError && error.kind === "daemon_offline" ? "daemon_offline" : "error",
@@ -3673,27 +3646,27 @@ function CollectorsView({
         onAction: onRefresh
       }
     ) : null,
-    /* @__PURE__ */ jsxs13("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsx17(
+    /* @__PURE__ */ jsxs12("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsx16(
         "section",
         {
           "aria-label": "Collector capability and freshness list",
           className: `sd-col sd-gap-2 ${selectedItem ? "sd-span-7" : "sd-span-12"}`,
-          children: isLoading && collectors.length === 0 ? /* @__PURE__ */ jsx17(
+          children: isLoading && collectors.length === 0 ? /* @__PURE__ */ jsx16(
             StateBanner,
             {
               kind: "loading",
               title: "Loading collector inventory...",
               message: "Fetching capability and freshness telemetry from sd-daemon."
             }
-          ) : filteredCollectors.length === 0 ? /* @__PURE__ */ jsx17(
+          ) : filteredCollectors.length === 0 ? /* @__PURE__ */ jsx16(
             StateBanner,
             {
               kind: "empty",
               title: "No collectors match current filters",
               message: collectors.length === 0 ? "No collectors were reported by /daemon/capabilities/freshness." : "Clear or adjust capability and freshness filters to see other collectors."
             }
-          ) : filteredCollectors.map((item) => /* @__PURE__ */ jsx17(
+          ) : filteredCollectors.map((item) => /* @__PURE__ */ jsx16(
             CollectorCard,
             {
               item,
@@ -3704,7 +3677,7 @@ function CollectorsView({
           ))
         }
       ),
-      selectedItem ? /* @__PURE__ */ jsx17("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx17(
+      selectedItem ? /* @__PURE__ */ jsx16("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx16(
         CollectorDetail,
         {
           item: selectedItem,
@@ -3723,7 +3696,7 @@ import { StatusDot as StatusDot7 } from "@hermes/plugin-sdk";
 
 // src/components/DomainHeader.tsx
 import { Badge as Badge4 } from "@hermes/plugin-sdk";
-import { Fragment as Fragment2, jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
+import { Fragment as Fragment2, jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
 function DomainHeader({
   domain,
   assessment,
@@ -3735,8 +3708,8 @@ function DomainHeader({
   const sevVars = SEVERITY_CSS_VARS[severity];
   const collectorStatus = collectorInfo?.capability.status ?? "unknown";
   const isStale = assessment?.stale === true || collectorInfo?.freshness?.stale === true;
-  return /* @__PURE__ */ jsxs14("div", { className: "sd-col sd-gap-3", children: [
-    /* @__PURE__ */ jsxs14(
+  return /* @__PURE__ */ jsxs13("div", { className: "sd-col sd-gap-3", children: [
+    /* @__PURE__ */ jsxs13(
       BentoCard,
       {
         variant: "elevated",
@@ -3744,9 +3717,9 @@ function DomainHeader({
         ariaLabel: `${meta.label} header`,
         style: { borderTop: `2.5px solid ${sevVars.color}` },
         children: [
-          /* @__PURE__ */ jsxs14("div", { className: "sd-row-start sd-between sd-wrap sd-gap-3", children: [
-            /* @__PURE__ */ jsxs14("div", { className: "sd-row-start sd-gap-3", children: [
-              /* @__PURE__ */ jsx18(
+          /* @__PURE__ */ jsxs13("div", { className: "sd-row-start sd-between sd-wrap sd-gap-3", children: [
+            /* @__PURE__ */ jsxs13("div", { className: "sd-row-start sd-gap-3", children: [
+              /* @__PURE__ */ jsx17(
                 "span",
                 {
                   className: "sd-icon-badge",
@@ -3755,30 +3728,30 @@ function DomainHeader({
                     borderColor: sevVars.border,
                     color: sevVars.text
                   },
-                  children: /* @__PURE__ */ jsx18(DomainIcon, { domain, size: 16 })
+                  children: /* @__PURE__ */ jsx17(DomainIcon, { domain, size: 16 })
                 }
               ),
-              /* @__PURE__ */ jsxs14("div", { className: "sd-col sd-gap-1", children: [
-                /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-                  /* @__PURE__ */ jsxs14("h2", { className: "sd-heading-sm", children: [
+              /* @__PURE__ */ jsxs13("div", { className: "sd-col sd-gap-1", children: [
+                /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+                  /* @__PURE__ */ jsxs13("h2", { className: "sd-heading-sm", children: [
                     meta.label,
                     " Intelligence"
                   ] }),
-                  /* @__PURE__ */ jsx18(SeverityBadge, { severity }),
-                  /* @__PURE__ */ jsx18(
+                  /* @__PURE__ */ jsx17(SeverityBadge, { severity }),
+                  /* @__PURE__ */ jsx17(
                     AvailabilityBadge,
                     {
                       availability: collectorStatus,
                       reason: collectorInfo?.capability.reason
                     }
                   ),
-                  /* @__PURE__ */ jsx18("span", { className: "sd-pill", children: meta.cadenceLabel })
+                  /* @__PURE__ */ jsx17("span", { className: "sd-pill", children: meta.cadenceLabel })
                 ] }),
-                /* @__PURE__ */ jsx18("p", { className: "sd-body-sm", style: { margin: 0 }, children: meta.subtitle })
+                /* @__PURE__ */ jsx17("p", { className: "sd-body-sm", style: { margin: 0 }, children: meta.subtitle })
               ] })
             ] }),
-            /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx18(
+            /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx17(
                 FreshnessBadge,
                 {
                   stale: isStale,
@@ -3786,26 +3759,26 @@ function DomainHeader({
                   timestamp: assessment?.evaluated_at ?? collectorInfo?.freshness?.last_success_at
                 }
               ),
-              /* @__PURE__ */ jsxs14(ActionButton, { intent: "quiet", size: "sm", onClick: onBackToOverview, children: [
-                /* @__PURE__ */ jsx18(UiIcon, { name: "chevron-left", size: 12 }),
-                /* @__PURE__ */ jsx18("span", { children: "Overview" })
+              /* @__PURE__ */ jsxs13(ActionButton, { intent: "quiet", size: "sm", onClick: onBackToOverview, children: [
+                /* @__PURE__ */ jsx17(UiIcon, { name: "chevron-left", size: 12 }),
+                /* @__PURE__ */ jsx17("span", { children: "Overview" })
               ] })
             ] })
           ] }),
-          /* @__PURE__ */ jsx18("p", { className: "sd-body sd-text-primary", style: { margin: 0, fontSize: "0.8125rem" }, children: assessment?.summary ?? `Waiting for ${meta.label.toLowerCase()} domain health assessment.` }),
-          /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
-            /* @__PURE__ */ jsxs14("span", { children: [
+          /* @__PURE__ */ jsx17("p", { className: "sd-body sd-text-primary", style: { margin: 0, fontSize: "0.8125rem" }, children: assessment?.summary ?? `Waiting for ${meta.label.toLowerCase()} domain health assessment.` }),
+          /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
+            /* @__PURE__ */ jsxs13("span", { children: [
               "Confidence: ",
               assessment?.confidence ?? "unknown"
             ] }),
-            /* @__PURE__ */ jsx18("span", { children: "\xB7" }),
-            /* @__PURE__ */ jsxs14("span", { className: "sd-num", children: [
+            /* @__PURE__ */ jsx17("span", { children: "\xB7" }),
+            /* @__PURE__ */ jsxs13("span", { className: "sd-num", children: [
               "Observations: ",
               assessment?.observation_count ?? 0
             ] }),
-            collectorInfo?.freshness?.last_duration_ms !== null && collectorInfo?.freshness?.last_duration_ms !== void 0 ? /* @__PURE__ */ jsxs14(Fragment2, { children: [
-              /* @__PURE__ */ jsx18("span", { children: "\xB7" }),
-              /* @__PURE__ */ jsxs14("span", { className: "sd-mono sd-num", children: [
+            collectorInfo?.freshness?.last_duration_ms !== null && collectorInfo?.freshness?.last_duration_ms !== void 0 ? /* @__PURE__ */ jsxs13(Fragment2, { children: [
+              /* @__PURE__ */ jsx17("span", { children: "\xB7" }),
+              /* @__PURE__ */ jsxs13("span", { className: "sd-mono sd-num", children: [
                 "Last collect: ",
                 collectorInfo.freshness.last_duration_ms.toFixed(1),
                 " ms"
@@ -3815,39 +3788,39 @@ function DomainHeader({
         ]
       }
     ),
-    assessment && assessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsxs14(
+    assessment && assessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsxs13(
       "section",
       {
         "aria-label": "Data quality and permission notes",
         className: "sd-tile sd-pad-tile sd-col sd-gap-2",
         children: [
-          /* @__PURE__ */ jsx18("span", { className: "sd-eyebrow", children: "Data Quality & Capability Notes" }),
-          /* @__PURE__ */ jsx18("ul", { className: "sd-list", children: assessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx18("li", { children: note }, note)) })
+          /* @__PURE__ */ jsx17("span", { className: "sd-eyebrow", children: "Data Quality & Capability Notes" }),
+          /* @__PURE__ */ jsx17("ul", { className: "sd-list", children: assessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx17("li", { children: note }, note)) })
         ]
       }
     ) : null,
-    assessment && assessment.findings.length > 0 ? /* @__PURE__ */ jsxs14("section", { "aria-label": "Evaluated health findings", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs14("span", { className: "sd-eyebrow", children: [
+    assessment && assessment.findings.length > 0 ? /* @__PURE__ */ jsxs13("section", { "aria-label": "Evaluated health findings", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs13("span", { className: "sd-eyebrow", children: [
         "Evaluated Findings (",
         assessment.findings.length,
         ")"
       ] }),
-      /* @__PURE__ */ jsx18("div", { className: "sd-col sd-gap-2", children: assessment.findings.map((finding) => /* @__PURE__ */ jsxs14(
+      /* @__PURE__ */ jsx17("div", { className: "sd-col sd-gap-2", children: assessment.findings.map((finding) => /* @__PURE__ */ jsxs13(
         BentoCard,
         {
           as: "div",
           compact: true,
           style: { borderLeft: `3px solid ${SEVERITY_CSS_VARS[finding.severity].color}` },
           children: [
-            /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-                /* @__PURE__ */ jsx18(SeverityBadge, { severity: finding.severity }),
-                /* @__PURE__ */ jsx18("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: finding.title })
+            /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsxs13("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+                /* @__PURE__ */ jsx17(SeverityBadge, { severity: finding.severity }),
+                /* @__PURE__ */ jsx17("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: finding.title })
               ] }),
-              /* @__PURE__ */ jsx18(Badge4, { variant: "default", className: "sd-pill sd-pill--badge", children: finding.is_incident_candidate ? "Incident candidate" : "Informational context" })
+              /* @__PURE__ */ jsx17(Badge4, { variant: "default", className: "sd-pill sd-pill--badge", children: finding.is_incident_candidate ? "Incident candidate" : "Informational context" })
             ] }),
-            /* @__PURE__ */ jsx18("p", { className: "sd-body-sm", style: { margin: 0 }, children: finding.explanation }),
-            /* @__PURE__ */ jsxs14("span", { className: "sd-mono sd-text-tertiary", children: [
+            /* @__PURE__ */ jsx17("p", { className: "sd-body-sm", style: { margin: 0 }, children: finding.explanation }),
+            /* @__PURE__ */ jsxs13("span", { className: "sd-mono sd-text-tertiary", children: [
               finding.rule_id,
               " \xB7 ",
               finding.provenance
@@ -3861,20 +3834,20 @@ function DomainHeader({
 }
 
 // src/components/ObservationCard.tsx
-import { jsx as jsx19, jsxs as jsxs15 } from "react/jsx-runtime";
+import { jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
 function ObservationCard({ observation }) {
-  return /* @__PURE__ */ jsxs15("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-2", style: { gap: "6px" }, children: [
-    /* @__PURE__ */ jsxs15("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-      /* @__PURE__ */ jsx19("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: formatFeatureName(observation.feature) }),
-      /* @__PURE__ */ jsxs15("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsx19(
+  return /* @__PURE__ */ jsxs14("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-2", style: { gap: "6px" }, children: [
+    /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+      /* @__PURE__ */ jsx18("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: formatFeatureName(observation.feature) }),
+      /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsx18(
           AvailabilityBadge,
           {
             availability: observation.availability,
             reason: observation.availability_reason
           }
         ),
-        /* @__PURE__ */ jsx19(
+        /* @__PURE__ */ jsx18(
           FreshnessBadge,
           {
             stale: observation.freshness.stale,
@@ -3884,17 +3857,17 @@ function ObservationCard({ observation }) {
         )
       ] })
     ] }),
-    /* @__PURE__ */ jsx19("div", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: summarizeObservationValue(observation) }),
-    observation.availability_reason ? /* @__PURE__ */ jsx19("div", { className: "sd-break sd-text-tertiary", style: { fontSize: "0.75rem" }, children: observation.availability_reason }) : null,
-    /* @__PURE__ */ jsxs15("div", { className: "sd-row sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
-      /* @__PURE__ */ jsx19("span", { children: observation.provenance }),
-      /* @__PURE__ */ jsx19("span", { children: "\xB7" }),
-      /* @__PURE__ */ jsxs15("span", { children: [
+    /* @__PURE__ */ jsx18("div", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: summarizeObservationValue(observation) }),
+    observation.availability_reason ? /* @__PURE__ */ jsx18("div", { className: "sd-break sd-text-tertiary", style: { fontSize: "0.75rem" }, children: observation.availability_reason }) : null,
+    /* @__PURE__ */ jsxs14("div", { className: "sd-row sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+      /* @__PURE__ */ jsx18("span", { children: observation.provenance }),
+      /* @__PURE__ */ jsx18("span", { children: "\xB7" }),
+      /* @__PURE__ */ jsxs14("span", { children: [
         "confidence=",
         observation.confidence
       ] }),
-      /* @__PURE__ */ jsx19("span", { children: "\xB7" }),
-      /* @__PURE__ */ jsxs15("span", { children: [
+      /* @__PURE__ */ jsx18("span", { children: "\xB7" }),
+      /* @__PURE__ */ jsxs14("span", { children: [
         "collector=",
         observation.source_collector
       ] })
@@ -3903,7 +3876,7 @@ function ObservationCard({ observation }) {
 }
 
 // src/components/ProgressBar.tsx
-import { jsx as jsx20, jsxs as jsxs16 } from "react/jsx-runtime";
+import { jsx as jsx19, jsxs as jsxs15 } from "react/jsx-runtime";
 function clampPercent(value) {
   if (!Number.isFinite(value)) return 0;
   return Math.max(0, Math.min(100, value));
@@ -3928,12 +3901,12 @@ function ProgressBar({
   const hasRange = typeof thresholdStart === "number" && typeof thresholdEnd === "number" && thresholdEnd >= thresholdStart;
   const rangeStart = hasRange ? clampPercent(thresholdStart) : 0;
   const rangeWidth = hasRange ? clampPercent(thresholdEnd) - rangeStart : 0;
-  return /* @__PURE__ */ jsxs16("div", { className: `sd-col sd-gap-1 ${className}`.trim(), style: { gap: "6px" }, children: [
-    /* @__PURE__ */ jsxs16("div", { className: "sd-row sd-between sd-gap-2", style: { fontSize: "0.75rem" }, children: [
-      /* @__PURE__ */ jsx20("span", { className: "sd-text-secondary", style: { fontWeight: 500 }, children: label }),
-      /* @__PURE__ */ jsx20("span", { className: "sd-mono sd-num sd-text-primary", children: valueText ?? `${pct.toFixed(1)}%` })
+  return /* @__PURE__ */ jsxs15("div", { className: `sd-col sd-gap-1 ${className}`.trim(), style: { gap: "6px" }, children: [
+    /* @__PURE__ */ jsxs15("div", { className: "sd-row sd-between sd-gap-2", style: { fontSize: "0.75rem" }, children: [
+      /* @__PURE__ */ jsx19("span", { className: "sd-text-secondary", style: { fontWeight: 500 }, children: label }),
+      /* @__PURE__ */ jsx19("span", { className: "sd-mono sd-num sd-text-primary", children: valueText ?? `${pct.toFixed(1)}%` })
     ] }),
-    /* @__PURE__ */ jsxs16(
+    /* @__PURE__ */ jsxs15(
       "div",
       {
         role: "progressbar",
@@ -3943,7 +3916,7 @@ function ProgressBar({
         "aria-valuenow": Math.round(pct),
         className: "sd-progress-track",
         children: [
-          hasRange ? /* @__PURE__ */ jsx20(
+          hasRange ? /* @__PURE__ */ jsx19(
             "div",
             {
               "aria-hidden": "true",
@@ -3959,7 +3932,7 @@ function ProgressBar({
               }
             }
           ) : null,
-          /* @__PURE__ */ jsx20(
+          /* @__PURE__ */ jsx19(
             "div",
             {
               className: "sd-progress-fill",
@@ -3973,7 +3946,7 @@ function ProgressBar({
 }
 
 // src/views/domains/HardwareView.tsx
-import { Fragment as Fragment3, jsx as jsx21, jsxs as jsxs17 } from "react/jsx-runtime";
+import { Fragment as Fragment3, jsx as jsx20, jsxs as jsxs16 } from "react/jsx-runtime";
 function HardwareView({ observations, hostMetrics }) {
   const cpuObs = findObservation(observations, "cpu_scaling");
   const pkgTempObs = findObservation(observations, "cpu_package_temp");
@@ -3989,7 +3962,7 @@ function HardwareView({ observations, hostMetrics }) {
   const maxMhz = asNum(cpu?.max_freq_mhz);
   const freqPct = curMhz !== null && maxMhz !== null && maxMhz > 0 ? Math.min(100, curMhz / maxMhz * 100) : null;
   if (observations.length === 0 && !hostMetrics) {
-    return /* @__PURE__ */ jsx21(
+    return /* @__PURE__ */ jsx20(
       StateBanner,
       {
         kind: "empty",
@@ -3998,14 +3971,14 @@ function HardwareView({ observations, hostMetrics }) {
       }
     );
   }
-  return /* @__PURE__ */ jsxs17("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs17("section", { "aria-label": "Processor and frequency scaling", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx21("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Processor & Scaling" }),
-      cpu ? /* @__PURE__ */ jsxs17(BentoCard, { as: "div", compact: true, children: [
-        /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsxs17("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx21("span", { className: "sd-heading-sm", children: asStr(cpu.model_name) ?? "Processor identity unavailable" }),
-            /* @__PURE__ */ jsxs17("span", { className: "sd-body-sm", children: [
+  return /* @__PURE__ */ jsxs16("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs16("section", { "aria-label": "Processor and frequency scaling", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx20("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Processor & Scaling" }),
+      cpu ? /* @__PURE__ */ jsxs16(BentoCard, { as: "div", compact: true, children: [
+        /* @__PURE__ */ jsxs16("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsxs16("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx20("span", { className: "sd-heading-sm", children: asStr(cpu.model_name) ?? "Processor identity unavailable" }),
+            /* @__PURE__ */ jsxs16("span", { className: "sd-body-sm", children: [
               asStr(cpu.vendor_id) ?? "Unknown vendor",
               " \xB7",
               " ",
@@ -4018,12 +3991,12 @@ function HardwareView({ observations, hostMetrics }) {
               " threads"
             ] })
           ] }),
-          cpuObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: cpuObs.availability }) : null
+          cpuObs ? /* @__PURE__ */ jsx20(AvailabilityBadge, { availability: cpuObs.availability }) : null
         ] }),
-        /* @__PURE__ */ jsxs17("div", { className: "sd-grid-3", children: [
-          /* @__PURE__ */ jsx21(MetricCard, { label: "Scaling Driver", value: asStr(cpu.scaling_driver) ?? "Unavailable", mono: true }),
-          /* @__PURE__ */ jsx21(MetricCard, { label: "Governor", value: asStr(cpu.scaling_governor) ?? "Unavailable", mono: true }),
-          /* @__PURE__ */ jsx21(
+        /* @__PURE__ */ jsxs16("div", { className: "sd-grid-3", children: [
+          /* @__PURE__ */ jsx20(MetricCard, { label: "Scaling Driver", value: asStr(cpu.scaling_driver) ?? "Unavailable", mono: true }),
+          /* @__PURE__ */ jsx20(MetricCard, { label: "Governor", value: asStr(cpu.scaling_governor) ?? "Unavailable", mono: true }),
+          /* @__PURE__ */ jsx20(
             MetricCard,
             {
               label: "Energy Preference",
@@ -4032,7 +4005,7 @@ function HardwareView({ observations, hostMetrics }) {
             }
           )
         ] }),
-        freqPct !== null ? /* @__PURE__ */ jsx21(
+        freqPct !== null ? /* @__PURE__ */ jsx20(
           ProgressBar,
           {
             label: "Current Frequency",
@@ -4040,7 +4013,7 @@ function HardwareView({ observations, hostMetrics }) {
             valueText: `${formatMhz(curMhz)} (range ${formatMhz(minMhz)} \u2013 ${formatMhz(maxMhz)})`
           }
         ) : null
-      ] }) : /* @__PURE__ */ jsx21(
+      ] }) : /* @__PURE__ */ jsx20(
         StateBanner,
         {
           kind: "empty",
@@ -4049,19 +4022,19 @@ function HardwareView({ observations, hostMetrics }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs17("section", { "aria-label": "Thermal sensors and cooling", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx21("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Thermals & Cooling" }),
-      /* @__PURE__ */ jsxs17("div", { className: "sd-grid-3", children: [
-        /* @__PURE__ */ jsx21(
+    /* @__PURE__ */ jsxs16("section", { "aria-label": "Thermal sensors and cooling", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx20("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Thermals & Cooling" }),
+      /* @__PURE__ */ jsxs16("div", { className: "sd-grid-3", children: [
+        /* @__PURE__ */ jsx20(
           MetricCard,
           {
             label: "CPU Package Temp",
             value: pkgTempObs?.availability === "available" ? formatTempC(pkgTempObs.value) : "Unavailable",
             subtext: pkgTempObs?.availability_reason ?? (pkgTempObs ? `Source: ${pkgTempObs.provenance}` : null),
-            badge: pkgTempObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: pkgTempObs.availability }) : null
+            badge: pkgTempObs ? /* @__PURE__ */ jsx20(AvailabilityBadge, { availability: pkgTempObs.availability }) : null
           }
         ),
-        /* @__PURE__ */ jsx21(
+        /* @__PURE__ */ jsx20(
           MetricCard,
           {
             label: "Peak Hardware Sensor",
@@ -4069,22 +4042,22 @@ function HardwareView({ observations, hostMetrics }) {
             subtext: maxSensor ? `${asStr(maxSensor.label) ?? asStr(maxSensor.driver) ?? "Sensor"} \xB7 ${asNum(maxSensor.sensor_count) ?? "?"} active, ${asNum(maxSensor.filtered_count) ?? 0} invalid/inactive filtered` : "No hwmon peak sensor reported"
           }
         ),
-        /* @__PURE__ */ jsx21(
+        /* @__PURE__ */ jsx20(
           MetricCard,
           {
             label: "Cooling Fan",
             value: fans.length > 0 && asNum(fans[0]?.rpm) !== null ? `${asNum(fans[0]?.rpm)} RPM` : fanObs?.availability === "not_detected" ? "Not detected" : "Unavailable",
             subtext: fans.length > 0 ? `${asStr(fans[0]?.driver) ?? "fan"} \xB7 level=${asStr(fans[0]?.level) ?? "unknown"}${asNum(fans[0]?.rpm) === 0 && asStr(fans[0]?.level) === "auto" ? " (0 RPM idle under auto control is normal)" : ""}` : fanObs?.availability_reason,
-            badge: fanObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: fanObs.availability }) : null
+            badge: fanObs ? /* @__PURE__ */ jsx20(AvailabilityBadge, { availability: fanObs.availability }) : null
           }
         )
       ] })
     ] }),
-    /* @__PURE__ */ jsxs17("div", { className: "sd-grid-2", children: [
-      /* @__PURE__ */ jsxs17(BentoCard, { compact: true, ariaLabel: "System memory", children: [
-        /* @__PURE__ */ jsx21("span", { className: "sd-eyebrow", children: "System Memory" }),
-        hostMetrics && hostMetrics.mem_used_percent !== null ? /* @__PURE__ */ jsxs17(Fragment3, { children: [
-          /* @__PURE__ */ jsx21(
+    /* @__PURE__ */ jsxs16("div", { className: "sd-grid-2", children: [
+      /* @__PURE__ */ jsxs16(BentoCard, { compact: true, ariaLabel: "System memory", children: [
+        /* @__PURE__ */ jsx20("span", { className: "sd-eyebrow", children: "System Memory" }),
+        hostMetrics && hostMetrics.mem_used_percent !== null ? /* @__PURE__ */ jsxs16(Fragment3, { children: [
+          /* @__PURE__ */ jsx20(
             ProgressBar,
             {
               label: "Memory Utilization",
@@ -4092,22 +4065,22 @@ function HardwareView({ observations, hostMetrics }) {
               valueText: `${hostMetrics.mem_used_percent.toFixed(1)}%`
             }
           ),
-          /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-body-sm", children: [
-            /* @__PURE__ */ jsxs17("span", { children: [
+          /* @__PURE__ */ jsxs16("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-body-sm", children: [
+            /* @__PURE__ */ jsxs16("span", { children: [
               "Total: ",
               formatBytes(hostMetrics.mem_total_bytes)
             ] }),
-            /* @__PURE__ */ jsxs17("span", { children: [
+            /* @__PURE__ */ jsxs16("span", { children: [
               "Available: ",
               formatBytes(hostMetrics.mem_available_bytes)
             ] })
           ] })
-        ] }) : /* @__PURE__ */ jsx21("span", { className: "sd-body-sm sd-text-tertiary", children: "Memory telemetry unavailable." })
+        ] }) : /* @__PURE__ */ jsx20("span", { className: "sd-body-sm sd-text-tertiary", children: "Memory telemetry unavailable." })
       ] }),
-      /* @__PURE__ */ jsxs17(BentoCard, { compact: true, ariaLabel: "Graphics devices", children: [
-        /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-between sd-gap-2", children: [
-          /* @__PURE__ */ jsx21("span", { className: "sd-eyebrow", children: "Graphics & Discrete GPU" }),
-          gpuObs ? /* @__PURE__ */ jsx21(
+      /* @__PURE__ */ jsxs16(BentoCard, { compact: true, ariaLabel: "Graphics devices", children: [
+        /* @__PURE__ */ jsxs16("div", { className: "sd-row sd-between sd-gap-2", children: [
+          /* @__PURE__ */ jsx20("span", { className: "sd-eyebrow", children: "Graphics & Discrete GPU" }),
+          gpuObs ? /* @__PURE__ */ jsx20(
             AvailabilityBadge,
             {
               availability: gpuObs.availability,
@@ -4115,16 +4088,16 @@ function HardwareView({ observations, hostMetrics }) {
             }
           ) : null
         ] }),
-        gpu ? /* @__PURE__ */ jsxs17(Fragment3, { children: [
-          /* @__PURE__ */ jsx21("div", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 500 }, children: asBoolVal(gpu.detected) === true ? "Discrete GPU detected" : "Integrated graphics only (no discrete GPU present \u2014 normal)" }),
-          /* @__PURE__ */ jsxs17("div", { className: "sd-mono sd-text-secondary", children: [
+        gpu ? /* @__PURE__ */ jsxs16(Fragment3, { children: [
+          /* @__PURE__ */ jsx20("div", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 500 }, children: asBoolVal(gpu.detected) === true ? "Discrete GPU detected" : "Integrated graphics only (no discrete GPU present \u2014 normal)" }),
+          /* @__PURE__ */ jsxs16("div", { className: "sd-mono sd-text-secondary", children: [
             "DRM devices: ",
             asStrList(gpu.drm_cards).join(", ") || "None",
             " \xB7 Drivers:",
             " ",
             asStrList(gpu.drivers).join(", ") || "None"
           ] })
-        ] }) : /* @__PURE__ */ jsx21("span", { className: "sd-body-sm sd-text-tertiary", children: "Graphics telemetry unavailable." })
+        ] }) : /* @__PURE__ */ jsx20("span", { className: "sd-body-sm sd-text-tertiary", children: "Graphics telemetry unavailable." })
       ] })
     ] })
   ] });
@@ -4132,7 +4105,7 @@ function HardwareView({ observations, hostMetrics }) {
 
 // src/views/domains/NetworkView.tsx
 import { Badge as Badge5 } from "@hermes/plugin-sdk";
-import { jsx as jsx22, jsxs as jsxs18 } from "react/jsx-runtime";
+import { jsx as jsx21, jsxs as jsxs17 } from "react/jsx-runtime";
 function classificationLabel(cls) {
   switch (cls) {
     case "known_expected_application":
@@ -4162,7 +4135,7 @@ function NetworkView({ observations }) {
   const dns = asObj(dnsObs?.value);
   const fw = asObj(fwObs?.value);
   if (observations.length === 0) {
-    return /* @__PURE__ */ jsx22(
+    return /* @__PURE__ */ jsx21(
       StateBanner,
       {
         kind: "empty",
@@ -4178,56 +4151,56 @@ function NetworkView({ observations }) {
     if (rDiff !== 0) return rDiff;
     return (asNum(ao?.port) ?? 0) - (asNum(bo?.port) ?? 0);
   });
-  return /* @__PURE__ */ jsxs18("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs18("section", { "aria-label": "Connectivity, DNS, and Firewall posture", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx22("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Connectivity, DNS & Firewall" }),
-      /* @__PURE__ */ jsxs18("div", { className: "sd-grid-3", children: [
-        /* @__PURE__ */ jsx22(
+  return /* @__PURE__ */ jsxs17("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs17("section", { "aria-label": "Connectivity, DNS, and Firewall posture", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx21("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Connectivity, DNS & Firewall" }),
+      /* @__PURE__ */ jsxs17("div", { className: "sd-grid-3", children: [
+        /* @__PURE__ */ jsx21(
           MetricCard,
           {
             label: "NetworkManager",
             value: asStr(nm?.state) ?? "Unavailable",
             subtext: nm ? `Connectivity: ${asStr(nm.connectivity) ?? "unknown"} \xB7 Active connections: ${asNum(nm.active_connection_count) ?? "?"}${asBoolVal(nm.tailscale_present) ? " \xB7 Tailscale active" : ""}` : nmObs?.availability_reason,
-            badge: nmObs ? /* @__PURE__ */ jsx22(AvailabilityBadge, { availability: nmObs.availability }) : null
+            badge: nmObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: nmObs.availability }) : null
           }
         ),
-        /* @__PURE__ */ jsx22(
+        /* @__PURE__ */ jsx21(
           MetricCard,
           {
             label: "DNS (systemd-resolved)",
             value: asBoolVal(dns?.service_available) === true ? `${asNum(dns?.server_count) ?? "?"} resolver(s)` : "Unavailable",
             subtext: dns ? `Search: ${asStrList(dns.search_domains).join(", ") || "none"} \xB7 Stub: ${asStr(dns.stub_listener) ?? "?"} \xB7 DNSSEC: ${asStr(dns.dnssec) ?? "?"}` : dnsObs?.availability_reason,
-            badge: dnsObs ? /* @__PURE__ */ jsx22(AvailabilityBadge, { availability: dnsObs.availability }) : null
+            badge: dnsObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: dnsObs.availability }) : null
           }
         ),
-        /* @__PURE__ */ jsx22(
+        /* @__PURE__ */ jsx21(
           MetricCard,
           {
             label: "FirewallD",
             value: fwObs?.availability === "permission_limited" ? "Permission-Limited" : asBoolVal(fw?.running) === true ? `Active (${asStr(fw?.default_zone) ?? "default"})` : asBoolVal(fw?.running) === false ? "Inactive" : "Unavailable",
             subtext: fw ? `Active zones: ${asStrList(fw.active_zones).join(", ") || "none"}` : fwObs?.availability_reason,
-            badge: fwObs ? /* @__PURE__ */ jsx22(AvailabilityBadge, { availability: fwObs.availability }) : null
+            badge: fwObs ? /* @__PURE__ */ jsx21(AvailabilityBadge, { availability: fwObs.availability }) : null
           }
         )
       ] })
     ] }),
-    /* @__PURE__ */ jsxs18("section", { "aria-label": "Listening sockets and exposure context", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsxs18("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
+    /* @__PURE__ */ jsxs17("section", { "aria-label": "Listening sockets and exposure context", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsxs17("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
           "Non-Loopback Listening Sockets (",
           sortedListeners.length,
           ")"
         ] }),
-        /* @__PURE__ */ jsx22("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "External reachability is never verified by active scanning" })
+        /* @__PURE__ */ jsx21("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "External reachability is never verified by active scanning" })
       ] }),
-      sortedListeners.length === 0 ? /* @__PURE__ */ jsx22(
+      sortedListeners.length === 0 ? /* @__PURE__ */ jsx21(
         StateBanner,
         {
           kind: "empty",
           title: "No non-loopback listeners reported",
           message: "No non-loopback TCP/UDP listening sockets were found in current observations."
         }
-      ) : /* @__PURE__ */ jsx22("div", { className: "sd-col sd-gap-2", children: sortedListeners.map((obs) => {
+      ) : /* @__PURE__ */ jsx21("div", { className: "sd-col sd-gap-2", children: sortedListeners.map((obs) => {
         const s = asObj(obs.value);
         if (!s) return null;
         const proto = asStr(s.protocol) ?? "?";
@@ -4243,38 +4216,38 @@ function NetworkView({ observations }) {
         const fwZones = asStrList(s.firewall_permitted_zones);
         const ifaces = asStrList(s.potential_interfaces);
         const notes = asStrList(s.notes);
-        return /* @__PURE__ */ jsxs18(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsxs18("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: [
+        return /* @__PURE__ */ jsxs17(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsxs17("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsxs17("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: [
                 proto,
                 " ",
                 bind,
                 ":",
                 port ?? "?"
               ] }),
-              /* @__PURE__ */ jsx22(Badge5, { variant: "default", className: "sd-pill sd-pill--badge", children: classificationLabel(cls) }),
-              appLabel ? /* @__PURE__ */ jsx22(Badge5, { variant: "default", className: "sd-pill sd-pill--badge", children: appLabel }) : null
+              /* @__PURE__ */ jsx21(Badge5, { variant: "default", className: "sd-pill sd-pill--badge", children: classificationLabel(cls) }),
+              appLabel ? /* @__PURE__ */ jsx21(Badge5, { variant: "default", className: "sd-pill sd-pill--badge", children: appLabel }) : null
             ] }),
-            /* @__PURE__ */ jsx22("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "External reachability: Not verified" })
+            /* @__PURE__ */ jsx21("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "External reachability: Not verified" })
           ] }),
-          /* @__PURE__ */ jsxs18("div", { className: "sd-grid-3 sd-body-sm", style: { fontSize: "0.75rem" }, children: [
-            /* @__PURE__ */ jsxs18("span", { children: [
+          /* @__PURE__ */ jsxs17("div", { className: "sd-grid-3 sd-body-sm", style: { fontSize: "0.75rem" }, children: [
+            /* @__PURE__ */ jsxs17("span", { children: [
               "Process:",
               " ",
               attrAvail === "available" ? `${proc ?? "unknown"}${unit ? ` (${unit})` : ""}` : attrAvail === "permission_limited" ? `Permission-limited (UID ${uid ?? "?"})` : "Unattributed"
             ] }),
-            /* @__PURE__ */ jsxs18("span", { children: [
+            /* @__PURE__ */ jsxs17("span", { children: [
               "Local Firewall:",
               " ",
               fwPermits === true ? `Permitted (${fwZones.join(", ") || "zone"})` : fwPermits === false ? "Not permitted by active zones" : "Unknown"
             ] }),
-            /* @__PURE__ */ jsxs18("span", { children: [
+            /* @__PURE__ */ jsxs17("span", { children: [
               "Potential Interfaces: ",
               ifaces.length > 0 ? ifaces.join(", ") : "None matched"
             ] })
           ] }),
-          notes.length > 0 ? /* @__PURE__ */ jsx22("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: notes.join(" ") }) : null
+          notes.length > 0 ? /* @__PURE__ */ jsx21("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: notes.join(" ") }) : null
         ] }, obs.observation_id);
       }) })
     ] })
@@ -4283,7 +4256,7 @@ function NetworkView({ observations }) {
 
 // src/views/domains/PowerView.tsx
 import { Badge as Badge6 } from "@hermes/plugin-sdk";
-import { Fragment as Fragment4, jsx as jsx23, jsxs as jsxs19 } from "react/jsx-runtime";
+import { Fragment as Fragment4, jsx as jsx22, jsxs as jsxs18 } from "react/jsx-runtime";
 function formatChargeStateLabel(chargeState, thresholdPause) {
   if (thresholdPause || chargeState === "threshold_controlled") {
     return "Threshold-Controlled Pause";
@@ -4310,7 +4283,7 @@ function PowerView({ observations }) {
   const health = asObj(healthObs?.value);
   const profile = asObj(profileObs?.value);
   if (observations.length === 0) {
-    return /* @__PURE__ */ jsx23(
+    return /* @__PURE__ */ jsx22(
       StateBanner,
       {
         kind: "empty",
@@ -4333,11 +4306,11 @@ function PowerView({ observations }) {
   const activeProfile = asStr(profile?.active_profile);
   const availableProfiles = asStrList(profile?.available_profiles);
   const profileDriver = asStr(profile?.driver);
-  return /* @__PURE__ */ jsxs19("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs19("section", { "aria-label": "Battery charge and thresholds", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-gap-2", children: [
-        /* @__PURE__ */ jsx23("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Charge Level & Thresholds" }),
-        chargeObs ? /* @__PURE__ */ jsx23(
+  return /* @__PURE__ */ jsxs18("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs18("section", { "aria-label": "Battery charge and thresholds", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-between sd-gap-2", children: [
+        /* @__PURE__ */ jsx22("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Charge Level & Thresholds" }),
+        chargeObs ? /* @__PURE__ */ jsx22(
           AvailabilityBadge,
           {
             availability: chargeObs.availability,
@@ -4345,21 +4318,21 @@ function PowerView({ observations }) {
           }
         ) : null
       ] }),
-      chargeObs?.availability === "not_detected" ? /* @__PURE__ */ jsx23(
+      chargeObs?.availability === "not_detected" ? /* @__PURE__ */ jsx22(
         StateBanner,
         {
           kind: "empty",
           title: "No battery detected",
           message: "No battery was reported via sysfs or UPower on this host."
         }
-      ) : charge ? /* @__PURE__ */ jsxs19(BentoCard, { as: "div", compact: true, children: [
-        /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsx23("span", { className: "sd-heading-sm sd-num", children: formatPercent(pct, 0) }),
-            /* @__PURE__ */ jsx23(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: formatChargeStateLabel(chargeState, thresholdPause) }),
-            /* @__PURE__ */ jsx23(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: onAc === true ? "AC Connected" : onAc === false ? "On Battery" : "AC Unknown" })
+      ) : charge ? /* @__PURE__ */ jsxs18(BentoCard, { as: "div", compact: true, children: [
+        /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsx22("span", { className: "sd-heading-sm sd-num", children: formatPercent(pct, 0) }),
+            /* @__PURE__ */ jsx22(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: formatChargeStateLabel(chargeState, thresholdPause) }),
+            /* @__PURE__ */ jsx22(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: onAc === true ? "AC Connected" : onAc === false ? "On Battery" : "AC Unknown" })
           ] }),
-          startThreshold !== null && endThreshold !== null ? /* @__PURE__ */ jsxs19("span", { className: "sd-mono sd-num sd-text-secondary", children: [
+          startThreshold !== null && endThreshold !== null ? /* @__PURE__ */ jsxs18("span", { className: "sd-mono sd-num sd-text-secondary", children: [
             "Thresholds: ",
             startThreshold,
             "% \u2013 ",
@@ -4367,7 +4340,7 @@ function PowerView({ observations }) {
             "%"
           ] }) : null
         ] }),
-        pct !== null ? /* @__PURE__ */ jsx23(
+        pct !== null ? /* @__PURE__ */ jsx22(
           ProgressBar,
           {
             label: "Current Charge",
@@ -4377,7 +4350,7 @@ function PowerView({ observations }) {
             thresholdEnd: endThreshold
           }
         ) : null,
-        thresholdPause ? /* @__PURE__ */ jsxs19("p", { className: "sd-body-sm", style: { margin: 0 }, children: [
+        thresholdPause ? /* @__PURE__ */ jsxs18("p", { className: "sd-body-sm", style: { margin: 0 }, children: [
           "Charging is intentionally paused within the configured ",
           startThreshold ?? "?",
           "%\u2013",
@@ -4386,11 +4359,11 @@ function PowerView({ observations }) {
           " ",
           rawStatus ?? "Not charging",
           "). This is expected protective behavior, not a fault."
-        ] }) : rawStatus ? /* @__PURE__ */ jsxs19("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0 }, children: [
+        ] }) : rawStatus ? /* @__PURE__ */ jsxs18("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0 }, children: [
           "Hardware status: ",
           rawStatus
         ] }) : null
-      ] }) : /* @__PURE__ */ jsx23(
+      ] }) : /* @__PURE__ */ jsx22(
         StateBanner,
         {
           kind: "empty",
@@ -4399,10 +4372,10 @@ function PowerView({ observations }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs19("section", { "aria-label": "Battery health and long-term wear", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx23("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Battery Health & Wear (Independent of Charge Level)" }),
-      health ? /* @__PURE__ */ jsxs19(BentoCard, { as: "div", compact: true, children: [
-        healthPct !== null ? /* @__PURE__ */ jsx23(
+    /* @__PURE__ */ jsxs18("section", { "aria-label": "Battery health and long-term wear", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx22("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Battery Health & Wear (Independent of Charge Level)" }),
+      health ? /* @__PURE__ */ jsxs18(BentoCard, { as: "div", compact: true, children: [
+        healthPct !== null ? /* @__PURE__ */ jsx22(
           ProgressBar,
           {
             label: "Retained Design Capacity",
@@ -4410,16 +4383,16 @@ function PowerView({ observations }) {
             valueText: formatPercent(healthPct, 2)
           }
         ) : null,
-        /* @__PURE__ */ jsxs19("div", { className: "sd-grid-3", children: [
-          /* @__PURE__ */ jsx23(MetricCard, { label: "Battery Health", value: formatPercent(healthPct, 2) }),
-          /* @__PURE__ */ jsx23(
+        /* @__PURE__ */ jsxs18("div", { className: "sd-grid-3", children: [
+          /* @__PURE__ */ jsx22(MetricCard, { label: "Battery Health", value: formatPercent(healthPct, 2) }),
+          /* @__PURE__ */ jsx22(
             MetricCard,
             {
               label: "Cycle Count",
               value: cycles !== null ? `${cycles} cycles` : "Unavailable"
             }
           ),
-          /* @__PURE__ */ jsx23(
+          /* @__PURE__ */ jsx22(
             MetricCard,
             {
               label: "Full vs Design Capacity",
@@ -4427,7 +4400,7 @@ function PowerView({ observations }) {
             }
           )
         ] })
-      ] }) : /* @__PURE__ */ jsx23(
+      ] }) : /* @__PURE__ */ jsx22(
         StateBanner,
         {
           kind: "empty",
@@ -4436,10 +4409,10 @@ function PowerView({ observations }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs19(BentoCard, { compact: true, ariaLabel: "Power profile (read-only)", children: [
-      /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsx23("span", { className: "sd-eyebrow", children: "System Power Profile (Read-Only)" }),
-        profileObs ? /* @__PURE__ */ jsx23(
+    /* @__PURE__ */ jsxs18(BentoCard, { compact: true, ariaLabel: "Power profile (read-only)", children: [
+      /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsx22("span", { className: "sd-eyebrow", children: "System Power Profile (Read-Only)" }),
+        profileObs ? /* @__PURE__ */ jsx22(
           AvailabilityBadge,
           {
             availability: profileObs.availability,
@@ -4447,27 +4420,27 @@ function PowerView({ observations }) {
           }
         ) : null
       ] }),
-      profile ? /* @__PURE__ */ jsxs19(Fragment4, { children: [
-        /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsx23("span", { className: "sd-heading-sm", children: activeProfile ?? "Unavailable" }),
-          profileDriver ? /* @__PURE__ */ jsxs19("span", { className: "sd-mono sd-text-tertiary", children: [
+      profile ? /* @__PURE__ */ jsxs18(Fragment4, { children: [
+        /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsx22("span", { className: "sd-heading-sm", children: activeProfile ?? "Unavailable" }),
+          profileDriver ? /* @__PURE__ */ jsxs18("span", { className: "sd-mono sd-text-tertiary", children: [
             "driver=",
             profileDriver
           ] }) : null
         ] }),
-        availableProfiles.length > 0 ? /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-wrap sd-gap-2 sd-body-sm", children: [
-          /* @__PURE__ */ jsx23("span", { children: "Available profiles:" }),
-          availableProfiles.map((p) => /* @__PURE__ */ jsx23(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: p === activeProfile ? `${p} (active)` : p }, p))
+        availableProfiles.length > 0 ? /* @__PURE__ */ jsxs18("div", { className: "sd-row sd-wrap sd-gap-2 sd-body-sm", children: [
+          /* @__PURE__ */ jsx22("span", { children: "Available profiles:" }),
+          availableProfiles.map((p) => /* @__PURE__ */ jsx22(Badge6, { variant: "default", className: "sd-pill sd-pill--badge", children: p === activeProfile ? `${p} (active)` : p }, p))
         ] }) : null,
-        /* @__PURE__ */ jsx23("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only observation via UPower.PowerProfiles. Profile and threshold changes are disabled in strictly read-only mode." })
-      ] }) : /* @__PURE__ */ jsx23("span", { className: "sd-body-sm sd-text-tertiary", children: "Power profile telemetry unavailable." })
+        /* @__PURE__ */ jsx22("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only observation via UPower.PowerProfiles. Profile and threshold changes are disabled in strictly read-only mode." })
+      ] }) : /* @__PURE__ */ jsx22("span", { className: "sd-body-sm sd-text-tertiary", children: "Power profile telemetry unavailable." })
     ] })
   ] });
 }
 
 // src/views/domains/SecurityView.tsx
 import { Badge as Badge7 } from "@hermes/plugin-sdk";
-import { jsx as jsx24, jsxs as jsxs20 } from "react/jsx-runtime";
+import { jsx as jsx23, jsxs as jsxs19 } from "react/jsx-runtime";
 function SecurityView({ observations, journalProbe, onOpenNetwork }) {
   const seObs = findObservation(observations, "selinux_status");
   const auditObs = findObservation(observations, "audit_avc_visibility");
@@ -4478,7 +4451,7 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
   const kernel = asObj(kernelObs?.value);
   const lsum = asObj(listenerSumObs?.value);
   if (observations.length === 0 && !journalProbe) {
-    return /* @__PURE__ */ jsx24(
+    return /* @__PURE__ */ jsx23(
       StateBanner,
       {
         kind: "empty",
@@ -4490,14 +4463,14 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
   const avcCount = asNum(audit?.avc_record_count);
   const journalScope = journalProbe?.probe?.journal_scope ?? asStr(audit?.journal_scope) ?? "user_only";
   const dataThreshold = journalProbe?.probe?.data_threshold_bytes ?? null;
-  return /* @__PURE__ */ jsxs20("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs20("section", { "aria-label": "SELinux enforcement posture", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-gap-2", children: [
-        /* @__PURE__ */ jsx24("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "SELinux Posture" }),
-        seObs ? /* @__PURE__ */ jsx24(AvailabilityBadge, { availability: seObs.availability, reason: seObs.availability_reason }) : null
+  return /* @__PURE__ */ jsxs19("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs19("section", { "aria-label": "SELinux enforcement posture", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-gap-2", children: [
+        /* @__PURE__ */ jsx23("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "SELinux Posture" }),
+        seObs ? /* @__PURE__ */ jsx23(AvailabilityBadge, { availability: seObs.availability, reason: seObs.availability_reason }) : null
       ] }),
-      se ? /* @__PURE__ */ jsxs20("div", { className: "sd-grid-4", children: [
-        /* @__PURE__ */ jsx24(
+      se ? /* @__PURE__ */ jsxs19("div", { className: "sd-grid-4", children: [
+        /* @__PURE__ */ jsx23(
           MetricCard,
           {
             label: "Observed Mode",
@@ -4505,7 +4478,7 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
             subtext: asBoolVal(se.enabled) === true ? "SELinux enabled" : "Not enabled"
           }
         ),
-        /* @__PURE__ */ jsx24(
+        /* @__PURE__ */ jsx23(
           MetricCard,
           {
             label: "Configured Mode",
@@ -4513,7 +4486,7 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
             subtext: "/etc/selinux/config"
           }
         ),
-        /* @__PURE__ */ jsx24(
+        /* @__PURE__ */ jsx23(
           MetricCard,
           {
             label: "Policy Type",
@@ -4521,14 +4494,14 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
             subtext: asNum(se.policy_version) !== null ? `Policy v${asNum(se.policy_version)}` : null
           }
         ),
-        /* @__PURE__ */ jsx24(
+        /* @__PURE__ */ jsx23(
           MetricCard,
           {
             label: "selinuxfs",
             value: asBoolVal(se.selinuxfs_mounted) === true ? "Mounted" : "Not mounted"
           }
         )
-      ] }) : /* @__PURE__ */ jsx24(
+      ] }) : /* @__PURE__ */ jsx23(
         StateBanner,
         {
           kind: "empty",
@@ -4537,13 +4510,13 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs20("section", { "aria-label": "Audit and journal visibility boundaries", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx24("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Audit & Journal Visibility Boundaries" }),
-      /* @__PURE__ */ jsxs20("div", { className: "sd-grid-2", children: [
-        /* @__PURE__ */ jsxs20(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-gap-2", children: [
-            /* @__PURE__ */ jsx24("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Audit Service & AVC Visibility" }),
-            auditObs ? /* @__PURE__ */ jsx24(
+    /* @__PURE__ */ jsxs19("section", { "aria-label": "Audit and journal visibility boundaries", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx23("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Audit & Journal Visibility Boundaries" }),
+      /* @__PURE__ */ jsxs19("div", { className: "sd-grid-2", children: [
+        /* @__PURE__ */ jsxs19(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-gap-2", children: [
+            /* @__PURE__ */ jsx23("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Audit Service & AVC Visibility" }),
+            auditObs ? /* @__PURE__ */ jsx23(
               AvailabilityBadge,
               {
                 availability: auditObs.availability,
@@ -4551,57 +4524,57 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
               }
             ) : null
           ] }),
-          /* @__PURE__ */ jsxs20("div", { className: "sd-body-sm", children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-body-sm", children: [
             "auditd.service:",
             " ",
-            /* @__PURE__ */ jsx24("span", { className: "sd-mono", children: asStr(audit?.audit_service_active_state) ?? "unknown" }),
+            /* @__PURE__ */ jsx23("span", { className: "sd-mono", children: asStr(audit?.audit_service_active_state) ?? "unknown" }),
             " ",
             "(",
             asStr(audit?.audit_service_availability) ?? "unknown",
             ")"
           ] }),
-          /* @__PURE__ */ jsxs20("div", { className: "sd-body-sm", children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-body-sm", children: [
             "AVC Record Count:",
             " ",
-            /* @__PURE__ */ jsx24("span", { className: "sd-mono", children: avcCount !== null ? String(avcCount) : "Unavailable (permission-limited \u2014 not zero)" })
+            /* @__PURE__ */ jsx23("span", { className: "sd-mono", children: avcCount !== null ? String(avcCount) : "Unavailable (permission-limited \u2014 not zero)" })
           ] }),
-          /* @__PURE__ */ jsx24("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: auditObs?.availability_reason ?? "Audit logs require privileged access; unprivileged mode never infers zero AVC events." })
+          /* @__PURE__ */ jsx23("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: auditObs?.availability_reason ?? "Audit logs require privileged access; unprivileged mode never infers zero AVC events." })
         ] }),
-        /* @__PURE__ */ jsxs20(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsx24("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Journal Scope Policy" }),
-            /* @__PURE__ */ jsxs20(Badge7, { variant: "default", className: "sd-pill sd-pill--badge sd-mono", children: [
+        /* @__PURE__ */ jsxs19(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsx23("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Journal Scope Policy" }),
+            /* @__PURE__ */ jsxs19(Badge7, { variant: "default", className: "sd-pill sd-pill--badge sd-mono", children: [
               "SD_JOURNAL_SCOPE=",
               journalScope
             ] })
           ] }),
-          /* @__PURE__ */ jsxs20("div", { className: "sd-body-sm", children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-body-sm", children: [
             "System journal:",
             " ",
             journalProbe?.probe?.system_journal_policy_disabled !== false ? "Disabled by policy (user_only)" : journalProbe?.probe?.system_journal_readable ? "Readable" : "Unavailable"
           ] }),
-          /* @__PURE__ */ jsxs20("div", { className: "sd-body-sm", children: [
+          /* @__PURE__ */ jsxs19("div", { className: "sd-body-sm", children: [
             "User journal:",
             " ",
             journalProbe?.probe?.user_journal_readable === true ? "Readable" : journalProbe?.probe?.user_journal_readable === false ? "Unavailable" : "Not probed yet",
             dataThreshold !== null ? ` \xB7 Payload cap: ${dataThreshold} bytes` : ""
           ] }),
-          /* @__PURE__ */ jsx24("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Strict least-privilege policy enforced inside sd-daemon; no privileged log escalation." })
+          /* @__PURE__ */ jsx23("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Strict least-privilege policy enforced inside sd-daemon; no privileged log escalation." })
         ] })
       ] })
     ] }),
-    /* @__PURE__ */ jsxs20("div", { className: "sd-grid-2", children: [
-      /* @__PURE__ */ jsxs20(BentoCard, { compact: true, ariaLabel: "Kernel security posture", children: [
-        /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-gap-2", children: [
-          /* @__PURE__ */ jsx24("span", { className: "sd-eyebrow", children: "Kernel Security Posture" }),
-          kernelObs ? /* @__PURE__ */ jsx24(AvailabilityBadge, { availability: kernelObs.availability }) : null
+    /* @__PURE__ */ jsxs19("div", { className: "sd-grid-2", children: [
+      /* @__PURE__ */ jsxs19(BentoCard, { compact: true, ariaLabel: "Kernel security posture", children: [
+        /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-gap-2", children: [
+          /* @__PURE__ */ jsx23("span", { className: "sd-eyebrow", children: "Kernel Security Posture" }),
+          kernelObs ? /* @__PURE__ */ jsx23(AvailabilityBadge, { availability: kernelObs.availability }) : null
         ] }),
-        kernel ? /* @__PURE__ */ jsxs20("div", { className: "sd-col sd-gap-1 sd-body-sm", children: [
-          /* @__PURE__ */ jsxs20("span", { children: [
+        kernel ? /* @__PURE__ */ jsxs19("div", { className: "sd-col sd-gap-1 sd-body-sm", children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Lockdown mode: ",
             asStr(kernel.lockdown_mode) ?? "Unavailable"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { className: "sd-mono", children: [
+          /* @__PURE__ */ jsxs19("span", { className: "sd-mono", children: [
             "kptr_restrict=",
             asNum(kernel.kptr_restrict) ?? "?",
             " \xB7 yama.ptrace_scope=",
@@ -4609,40 +4582,40 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
             " \xB7 unprivileged_bpf_disabled=",
             asNum(kernel.unprivileged_bpf_disabled) ?? "?"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Security mounts: ",
             asStrList(kernel.security_mounts).join(", ") || "None detected"
           ] })
-        ] }) : /* @__PURE__ */ jsx24("span", { className: "sd-body-sm sd-text-tertiary", children: "Kernel security posture unavailable." })
+        ] }) : /* @__PURE__ */ jsx23("span", { className: "sd-body-sm sd-text-tertiary", children: "Kernel security posture unavailable." })
       ] }),
-      /* @__PURE__ */ jsxs20(BentoCard, { compact: true, ariaLabel: "Listener exposure summary", children: [
-        /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsx24("span", { className: "sd-eyebrow", children: "Listening Socket Summary" }),
-          /* @__PURE__ */ jsx24(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenNetwork, children: "Inspect in Network" })
+      /* @__PURE__ */ jsxs19(BentoCard, { compact: true, ariaLabel: "Listener exposure summary", children: [
+        /* @__PURE__ */ jsxs19("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsx23("span", { className: "sd-eyebrow", children: "Listening Socket Summary" }),
+          /* @__PURE__ */ jsx23(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenNetwork, children: "Inspect in Network" })
         ] }),
-        lsum ? /* @__PURE__ */ jsxs20("div", { className: "sd-grid-2 sd-body-sm sd-num", style: { fontSize: "0.75rem" }, children: [
-          /* @__PURE__ */ jsxs20("span", { children: [
+        lsum ? /* @__PURE__ */ jsxs19("div", { className: "sd-grid-2 sd-body-sm sd-num", style: { fontSize: "0.75rem" }, children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Total listeners: ",
             asNum(lsum.total_listeners) ?? "?"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Known expected: ",
             asNum(lsum.known_expected_count) ?? "?"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Loopback only: ",
             asNum(lsum.loopback_only_count) ?? "?"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { children: [
+          /* @__PURE__ */ jsxs19("span", { children: [
             "Unidentified wildcard: ",
             asNum(lsum.unidentified_wildcard_count) ?? "?"
           ] }),
-          /* @__PURE__ */ jsxs20("span", { className: "sd-text-tertiary", style: { gridColumn: "1 / -1" }, children: [
+          /* @__PURE__ */ jsxs19("span", { className: "sd-text-tertiary", style: { gridColumn: "1 / -1" }, children: [
             "Permission-limited attribution (other UIDs):",
             " ",
             asNum(lsum.permission_limited_attribution_count) ?? "?"
           ] })
-        ] }) : /* @__PURE__ */ jsx24("span", { className: "sd-body-sm sd-text-tertiary", children: "Listener exposure summary unavailable." })
+        ] }) : /* @__PURE__ */ jsx23("span", { className: "sd-body-sm sd-text-tertiary", children: "Listener exposure summary unavailable." })
       ] })
     ] })
   ] });
@@ -4650,7 +4623,7 @@ function SecurityView({ observations, journalProbe, onOpenNetwork }) {
 
 // src/views/domains/ServicesView.tsx
 import { Badge as Badge8 } from "@hermes/plugin-sdk";
-import { Fragment as Fragment5, jsx as jsx25, jsxs as jsxs21 } from "react/jsx-runtime";
+import { Fragment as Fragment5, jsx as jsx24, jsxs as jsxs20 } from "react/jsx-runtime";
 function ManagerCard({
   title,
   subtitle,
@@ -4659,46 +4632,46 @@ function ManagerCard({
 }) {
   const val = asObj(obs?.value);
   const failedCount = asNum(val?.failed_count);
-  return /* @__PURE__ */ jsxs21(BentoCard, { compact: true, ariaLabel: title, children: [
-    /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-      /* @__PURE__ */ jsxs21("div", { className: "sd-col sd-gap-1", children: [
-        /* @__PURE__ */ jsx25("span", { className: "sd-heading-sm", children: title }),
-        /* @__PURE__ */ jsx25("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: subtitle })
+  return /* @__PURE__ */ jsxs20(BentoCard, { compact: true, ariaLabel: title, children: [
+    /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+      /* @__PURE__ */ jsxs20("div", { className: "sd-col sd-gap-1", children: [
+        /* @__PURE__ */ jsx24("span", { className: "sd-heading-sm", children: title }),
+        /* @__PURE__ */ jsx24("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: subtitle })
       ] }),
-      obs ? /* @__PURE__ */ jsx25(AvailabilityBadge, { availability: obs.availability, reason: obs.availability_reason }) : /* @__PURE__ */ jsx25(AvailabilityBadge, { availability: "unknown" })
+      obs ? /* @__PURE__ */ jsx24(AvailabilityBadge, { availability: obs.availability, reason: obs.availability_reason }) : /* @__PURE__ */ jsx24(AvailabilityBadge, { availability: "unknown" })
     ] }),
-    val ? /* @__PURE__ */ jsxs21(Fragment5, { children: [
-      /* @__PURE__ */ jsxs21("div", { className: "sd-grid-3", children: [
-        /* @__PURE__ */ jsx25(MetricCard, { label: "Manager State", value: asStr(val.manager_state) ?? "unknown", mono: true }),
-        /* @__PURE__ */ jsx25(
+    val ? /* @__PURE__ */ jsxs20(Fragment5, { children: [
+      /* @__PURE__ */ jsxs20("div", { className: "sd-grid-3", children: [
+        /* @__PURE__ */ jsx24(MetricCard, { label: "Manager State", value: asStr(val.manager_state) ?? "unknown", mono: true }),
+        /* @__PURE__ */ jsx24(
           MetricCard,
           {
             label: "Running Units",
             value: asNum(val.running_count) !== null ? String(asNum(val.running_count)) : "Unavailable"
           }
         ),
-        /* @__PURE__ */ jsx25(
+        /* @__PURE__ */ jsx24(
           MetricCard,
           {
             label: "Failed Units",
             value: failedCount !== null ? String(failedCount) : "Unavailable"
           }
         ),
-        /* @__PURE__ */ jsx25(
+        /* @__PURE__ */ jsx24(
           MetricCard,
           {
             label: "Loaded Units",
             value: asNum(val.loaded_count) !== null ? String(asNum(val.loaded_count)) : "Unavailable"
           }
         ),
-        /* @__PURE__ */ jsx25(
+        /* @__PURE__ */ jsx24(
           MetricCard,
           {
             label: "Active Units",
             value: asNum(val.active_count) !== null ? String(asNum(val.active_count)) : "Unavailable"
           }
         ),
-        /* @__PURE__ */ jsx25(
+        /* @__PURE__ */ jsx24(
           MetricCard,
           {
             label: "Service Units",
@@ -4706,8 +4679,8 @@ function ManagerCard({
           }
         )
       ] }),
-      extraLine ? /* @__PURE__ */ jsx25("div", { className: "sd-body-sm", children: extraLine }) : null
-    ] }) : /* @__PURE__ */ jsx25("span", { className: "sd-body-sm sd-text-tertiary", children: obs?.availability_reason ?? "Manager summary unavailable." })
+      extraLine ? /* @__PURE__ */ jsx24("div", { className: "sd-body-sm", children: extraLine }) : null
+    ] }) : /* @__PURE__ */ jsx24("span", { className: "sd-body-sm sd-text-tertiary", children: obs?.availability_reason ?? "Manager summary unavailable." })
   ] });
 }
 function ServicesView({ observations, systemdProbe }) {
@@ -4716,7 +4689,7 @@ function ServicesView({ observations, systemdProbe }) {
   const attrObs = findObservation(observations, "process_attribution");
   const failedUnitObs = filterObservationsByPrefix(observations, "systemd_failed_unit:");
   if (observations.length === 0 && !systemdProbe) {
-    return /* @__PURE__ */ jsx25(
+    return /* @__PURE__ */ jsx24(
       StateBanner,
       {
         kind: "empty",
@@ -4726,9 +4699,9 @@ function ServicesView({ observations, systemdProbe }) {
     );
   }
   const hermesSummary = systemdProbe?.hermes_gateway_active_state ? `hermes-gateway.service: ${systemdProbe.hermes_gateway_active_state} (${systemdProbe.hermes_gateway_sub_state ?? "unknown"})` : null;
-  return /* @__PURE__ */ jsxs21("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs21("div", { className: "sd-grid-2", children: [
-      /* @__PURE__ */ jsx25(
+  return /* @__PURE__ */ jsxs20("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs20("div", { className: "sd-grid-2", children: [
+      /* @__PURE__ */ jsx24(
         ManagerCard,
         {
           title: "System Service Manager",
@@ -4736,7 +4709,7 @@ function ServicesView({ observations, systemdProbe }) {
           obs: sysObs
         }
       ),
-      /* @__PURE__ */ jsx25(
+      /* @__PURE__ */ jsx24(
         ManagerCard,
         {
           title: "Current User Service Manager",
@@ -4746,41 +4719,41 @@ function ServicesView({ observations, systemdProbe }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs21("section", { "aria-label": "Failed systemd units", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs21("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
+    /* @__PURE__ */ jsxs20("section", { "aria-label": "Failed systemd units", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs20("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
         "Failed Units (",
         failedUnitObs.length,
         ")"
       ] }),
-      failedUnitObs.length === 0 ? /* @__PURE__ */ jsx25(
+      failedUnitObs.length === 0 ? /* @__PURE__ */ jsx24(
         StateBanner,
         {
           kind: "empty",
           title: "No failed system or user units",
           message: "Both system and current-user systemd managers report zero failed units. Service controls are disabled in strictly read-only mode."
         }
-      ) : /* @__PURE__ */ jsx25("div", { className: "sd-col sd-gap-2", children: failedUnitObs.map((obs) => {
+      ) : /* @__PURE__ */ jsx24("div", { className: "sd-col sd-gap-2", children: failedUnitObs.map((obs) => {
         const u = asObj(obs.value);
         const name = asStr(u?.name) ?? obs.feature;
         const scope = asStr(u?.scope) ?? "unknown";
-        return /* @__PURE__ */ jsx25(BentoCard, { as: "div", compact: true, children: /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsxs21("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx25("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: name }),
-              /* @__PURE__ */ jsx25(Badge8, { variant: "default", className: "sd-pill sd-pill--badge", children: scope }),
-              /* @__PURE__ */ jsxs21(Badge8, { variant: "default", className: "sd-pill sd-pill--badge", children: [
+        return /* @__PURE__ */ jsx24(BentoCard, { as: "div", compact: true, children: /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsxs20("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsxs20("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx24("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: name }),
+              /* @__PURE__ */ jsx24(Badge8, { variant: "default", className: "sd-pill sd-pill--badge", children: scope }),
+              /* @__PURE__ */ jsxs20(Badge8, { variant: "default", className: "sd-pill sd-pill--badge", children: [
                 asStr(u?.active_state) ?? "failed",
                 "/",
                 asStr(u?.sub_state) ?? "failed"
               ] })
             ] }),
-            asStr(u?.description) ? /* @__PURE__ */ jsx25("span", { className: "sd-body-sm", children: asStr(u?.description) }) : null
+            asStr(u?.description) ? /* @__PURE__ */ jsx24("span", { className: "sd-body-sm", children: asStr(u?.description) }) : null
           ] }),
-          /* @__PURE__ */ jsx25("span", { className: "sd-mono sd-text-tertiary", children: obs.provenance })
+          /* @__PURE__ */ jsx24("span", { className: "sd-mono sd-text-tertiary", children: obs.provenance })
         ] }) }, obs.observation_id);
       }) })
     ] }),
-    attrObs && attrObs.availability === "permission_limited" ? /* @__PURE__ */ jsx25(
+    attrObs && attrObs.availability === "permission_limited" ? /* @__PURE__ */ jsx24(
       StateBanner,
       {
         kind: "permission_limited",
@@ -4793,7 +4766,7 @@ function ServicesView({ observations, systemdProbe }) {
 
 // src/views/domains/StorageView.tsx
 import { Badge as Badge9 } from "@hermes/plugin-sdk";
-import { jsx as jsx26, jsxs as jsxs22 } from "react/jsx-runtime";
+import { jsx as jsx25, jsxs as jsxs21 } from "react/jsx-runtime";
 function toNvmeSeverity(classification) {
   if (classification === "healthy" || classification === "attention" || classification === "warning" || classification === "critical") {
     return classification;
@@ -4807,7 +4780,7 @@ function StorageView({ observations }) {
   const snapperObs = findObservation(observations, "snapper_snapshots");
   const btrfsObs = findObservation(observations, "btrfs_chunk_detail");
   if (observations.length === 0) {
-    return /* @__PURE__ */ jsx26(
+    return /* @__PURE__ */ jsx25(
       StateBanner,
       {
         kind: "empty",
@@ -4818,10 +4791,10 @@ function StorageView({ observations }) {
   }
   const snapperVal = asObj(snapperObs?.value);
   const snapperConfigs = asArr(snapperVal?.configs).map(asObj).filter((c) => c !== null);
-  return /* @__PURE__ */ jsxs22("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs22("section", { "aria-label": "Physical NVMe drive health", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx26("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Physical NVMe Health (UDisks2 Read-Only SMART)" }),
-      nvmeObsList.length > 0 ? /* @__PURE__ */ jsx26("div", { className: "sd-col sd-gap-3", children: nvmeObsList.map((obs) => {
+  return /* @__PURE__ */ jsxs21("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs21("section", { "aria-label": "Physical NVMe drive health", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx25("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Physical NVMe Health (UDisks2 Read-Only SMART)" }),
+      nvmeObsList.length > 0 ? /* @__PURE__ */ jsx25("div", { className: "sd-col sd-gap-3", children: nvmeObsList.map((obs) => {
         const val = asObj(obs.value);
         const smart = asObj(val?.smart);
         const health = asObj(val?.health);
@@ -4830,13 +4803,13 @@ function StorageView({ observations }) {
         const warnings = asStrList(smart?.critical_warnings);
         const mediaErrors = asNum(smart?.media_errors);
         const healthNotes = asStrList(health?.notes);
-        return /* @__PURE__ */ jsxs22(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx26("span", { className: "sd-heading-sm", children: model }),
-              /* @__PURE__ */ jsx26(SeverityBadge, { severity: toNvmeSeverity(cls) })
+        return /* @__PURE__ */ jsxs21(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx25("span", { className: "sd-heading-sm", children: model }),
+              /* @__PURE__ */ jsx25(SeverityBadge, { severity: toNvmeSeverity(cls) })
             ] }),
-            /* @__PURE__ */ jsx26(
+            /* @__PURE__ */ jsx25(
               AvailabilityBadge,
               {
                 availability: obs.availability,
@@ -4844,8 +4817,8 @@ function StorageView({ observations }) {
               }
             )
           ] }),
-          /* @__PURE__ */ jsxs22("div", { className: "sd-grid-4", children: [
-            /* @__PURE__ */ jsx26(
+          /* @__PURE__ */ jsxs21("div", { className: "sd-grid-4", children: [
+            /* @__PURE__ */ jsx25(
               MetricCard,
               {
                 label: "Temperature",
@@ -4853,14 +4826,14 @@ function StorageView({ observations }) {
                 subtext: asNum(smart?.warning_temp_c) !== null ? `Warn >= ${formatTempC(smart?.warning_temp_c)}` : null
               }
             ),
-            /* @__PURE__ */ jsx26(
+            /* @__PURE__ */ jsx25(
               MetricCard,
               {
                 label: "Estimated Wear",
                 value: asNum(smart?.percent_used) !== null ? `${asNum(smart?.percent_used)}% used` : "Unavailable"
               }
             ),
-            /* @__PURE__ */ jsx26(
+            /* @__PURE__ */ jsx25(
               MetricCard,
               {
                 label: "Available Spare",
@@ -4868,7 +4841,7 @@ function StorageView({ observations }) {
                 subtext: asNum(smart?.spare_threshold_percent) !== null ? `Threshold: ${asNum(smart?.spare_threshold_percent)}%` : null
               }
             ),
-            /* @__PURE__ */ jsx26(
+            /* @__PURE__ */ jsx25(
               MetricCard,
               {
                 label: "Media Errors",
@@ -4877,26 +4850,26 @@ function StorageView({ observations }) {
               }
             )
           ] }),
-          /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-wrap sd-gap-3 sd-mono sd-text-tertiary", children: [
-            /* @__PURE__ */ jsxs22("span", { children: [
+          /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-wrap sd-gap-3 sd-mono sd-text-tertiary", children: [
+            /* @__PURE__ */ jsxs21("span", { children: [
               "Power-on hours:",
               " ",
               asNum(smart?.power_on_hours) !== null ? asNum(smart?.power_on_hours) : "Unavailable"
             ] }),
-            /* @__PURE__ */ jsx26("span", { children: "\xB7" }),
-            /* @__PURE__ */ jsxs22("span", { children: [
+            /* @__PURE__ */ jsx25("span", { children: "\xB7" }),
+            /* @__PURE__ */ jsxs21("span", { children: [
               "Read: ",
               formatBytes(asNum(smart?.total_data_read_bytes))
             ] }),
-            /* @__PURE__ */ jsx26("span", { children: "\xB7" }),
-            /* @__PURE__ */ jsxs22("span", { children: [
+            /* @__PURE__ */ jsx25("span", { children: "\xB7" }),
+            /* @__PURE__ */ jsxs21("span", { children: [
               "Written: ",
               formatBytes(asNum(smart?.total_data_written_bytes))
             ] })
           ] }),
-          healthNotes.length > 0 ? /* @__PURE__ */ jsx26("p", { className: "sd-body-sm", style: { margin: 0 }, children: healthNotes.join(" \xB7 ") }) : null
+          healthNotes.length > 0 ? /* @__PURE__ */ jsx25("p", { className: "sd-body-sm", style: { margin: 0 }, children: healthNotes.join(" \xB7 ") }) : null
         ] }, obs.observation_id);
-      }) }) : /* @__PURE__ */ jsx26(
+      }) }) : /* @__PURE__ */ jsx25(
         StateBanner,
         {
           kind: "empty",
@@ -4905,13 +4878,13 @@ function StorageView({ observations }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs22("section", { "aria-label": "Filesystem capacity and mounts", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsxs22("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
+    /* @__PURE__ */ jsxs21("section", { "aria-label": "Filesystem capacity and mounts", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsxs21("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: [
         "Filesystem Mounts (",
         mountObsList.length,
         ")"
       ] }),
-      mountObsList.length > 0 ? /* @__PURE__ */ jsx26("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, children: mountObsList.map((obs) => {
+      mountObsList.length > 0 ? /* @__PURE__ */ jsx25("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, children: mountObsList.map((obs) => {
         const m = asObj(obs.value);
         const mp = asStr(m?.mountpoint) ?? obs.feature.slice("mount_usage:".length);
         const fstype = asStr(m?.fstype) ?? "unknown";
@@ -4920,24 +4893,24 @@ function StorageView({ observations }) {
         const usedBytes = asNum(m?.used_bytes);
         const totalBytes = asNum(m?.total_bytes);
         const availBytes = asNum(m?.available_bytes);
-        return /* @__PURE__ */ jsxs22(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-gap-2", children: [
-              /* @__PURE__ */ jsx26("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: mp }),
-              /* @__PURE__ */ jsx26(Badge9, { variant: "default", className: "sd-pill sd-pill--badge", children: fstype })
+        return /* @__PURE__ */ jsxs21(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-gap-2", children: [
+              /* @__PURE__ */ jsx25("span", { className: "sd-mono sd-text-primary", style: { fontWeight: 600 }, children: mp }),
+              /* @__PURE__ */ jsx25(Badge9, { variant: "default", className: "sd-pill sd-pill--badge", children: fstype })
             ] }),
-            /* @__PURE__ */ jsx26("span", { className: "sd-mono sd-text-tertiary", children: device })
+            /* @__PURE__ */ jsx25("span", { className: "sd-mono sd-text-tertiary", children: device })
           ] }),
-          usedPct !== null ? /* @__PURE__ */ jsx26(
+          usedPct !== null ? /* @__PURE__ */ jsx25(
             ProgressBar,
             {
               label: `${formatBytes(usedBytes)} used of ${formatBytes(totalBytes)}`,
               value: usedPct,
               valueText: `${usedPct.toFixed(1)}% (${formatBytes(availBytes)} free)`
             }
-          ) : /* @__PURE__ */ jsx26("span", { className: "sd-body-sm sd-text-tertiary", children: "Capacity unavailable" })
+          ) : /* @__PURE__ */ jsx25("span", { className: "sd-body-sm sd-text-tertiary", children: "Capacity unavailable" })
         ] }, obs.observation_id);
-      }) }) : /* @__PURE__ */ jsx26(
+      }) }) : /* @__PURE__ */ jsx25(
         StateBanner,
         {
           kind: "empty",
@@ -4946,13 +4919,13 @@ function StorageView({ observations }) {
         }
       )
     ] }),
-    /* @__PURE__ */ jsxs22("section", { "aria-label": "Snapshot and Btrfs visibility", className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx26("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Snapshot & Btrfs Visibility" }),
-      /* @__PURE__ */ jsxs22("div", { className: "sd-grid-2", children: [
-        /* @__PURE__ */ jsxs22(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-between sd-gap-2", children: [
-            /* @__PURE__ */ jsx26("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Snapper Snapshots" }),
-            snapperObs ? /* @__PURE__ */ jsx26(
+    /* @__PURE__ */ jsxs21("section", { "aria-label": "Snapshot and Btrfs visibility", className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx25("h3", { className: "sd-eyebrow", style: { margin: 0 }, children: "Snapshot & Btrfs Visibility" }),
+      /* @__PURE__ */ jsxs21("div", { className: "sd-grid-2", children: [
+        /* @__PURE__ */ jsxs21(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-gap-2", children: [
+            /* @__PURE__ */ jsx25("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: "Snapper Snapshots" }),
+            snapperObs ? /* @__PURE__ */ jsx25(
               AvailabilityBadge,
               {
                 availability: snapperObs.availability,
@@ -4960,16 +4933,16 @@ function StorageView({ observations }) {
               }
             ) : null
           ] }),
-          snapperConfigs.length > 0 ? /* @__PURE__ */ jsxs22("div", { className: "sd-body-sm", children: [
+          snapperConfigs.length > 0 ? /* @__PURE__ */ jsxs21("div", { className: "sd-body-sm", children: [
             "Configs:",
             " ",
             snapperConfigs.map((c) => `${asStr(c.config_name) ?? "?"} -> ${asStr(c.subvolume) ?? "?"}`).join(", ")
           ] }) : null,
-          /* @__PURE__ */ jsx26("div", { className: "sd-body-sm sd-text-tertiary", children: snapperObs?.availability === "permission_limited" ? "Snapshot count: Unavailable (permission-limited \u2014 not zero)." : snapperObs?.availability_reason ?? "Snapshot status reported by org.opensuse.Snapper." })
+          /* @__PURE__ */ jsx25("div", { className: "sd-body-sm sd-text-tertiary", children: snapperObs?.availability === "permission_limited" ? "Snapshot count: Unavailable (permission-limited \u2014 not zero)." : snapperObs?.availability_reason ?? "Snapshot status reported by org.opensuse.Snapper." })
         ] }),
-        btrfsObs ? /* @__PURE__ */ jsxs22(BentoCard, { as: "div", compact: true, children: [
-          /* @__PURE__ */ jsxs22("div", { className: "sd-row sd-between sd-gap-2", children: [
-            /* @__PURE__ */ jsx26(
+        btrfsObs ? /* @__PURE__ */ jsxs21(BentoCard, { as: "div", compact: true, children: [
+          /* @__PURE__ */ jsxs21("div", { className: "sd-row sd-between sd-gap-2", children: [
+            /* @__PURE__ */ jsx25(
               "span",
               {
                 className: "sd-text-primary",
@@ -4977,7 +4950,7 @@ function StorageView({ observations }) {
                 children: "Btrfs Chunk Allocation"
               }
             ),
-            /* @__PURE__ */ jsx26(
+            /* @__PURE__ */ jsx25(
               AvailabilityBadge,
               {
                 availability: btrfsObs.availability,
@@ -4985,7 +4958,7 @@ function StorageView({ observations }) {
               }
             )
           ] }),
-          /* @__PURE__ */ jsx26("div", { className: "sd-body-sm sd-text-tertiary", children: btrfsObs.availability_reason ?? "Detailed Btrfs chunk allocation requires privileged root ioctl." })
+          /* @__PURE__ */ jsx25("div", { className: "sd-body-sm sd-text-tertiary", children: btrfsObs.availability_reason ?? "Detailed Btrfs chunk allocation requires privileged root ioctl." })
         ] }) : null
       ] })
     ] })
@@ -4993,10 +4966,10 @@ function StorageView({ observations }) {
 }
 
 // src/views/DomainsView.tsx
-import { Fragment as Fragment6, jsx as jsx27, jsxs as jsxs23 } from "react/jsx-runtime";
+import { Fragment as Fragment6, jsx as jsx26, jsxs as jsxs22 } from "react/jsx-runtime";
 function renderDomainError(error, onRetry) {
   if (error instanceof ApiClientError && error.kind === "daemon_offline") {
-    return /* @__PURE__ */ jsx27(
+    return /* @__PURE__ */ jsx26(
       StateBanner,
       {
         kind: "daemon_offline",
@@ -5007,7 +4980,7 @@ function renderDomainError(error, onRetry) {
       }
     );
   }
-  return /* @__PURE__ */ jsx27(
+  return /* @__PURE__ */ jsx26(
     StateBanner,
     {
       kind: "error",
@@ -5044,13 +5017,13 @@ function DomainsView({
       void journalProbeQuery.refetch();
     }
   };
-  return /* @__PURE__ */ jsxs23("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsx27("nav", { "aria-label": "Select intelligence domain", children: /* @__PURE__ */ jsx27("div", { role: "tablist", "aria-label": "Intelligence domains", className: "sd-segmented", children: ALL_DOMAINS.map((dom) => {
+  return /* @__PURE__ */ jsxs22("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsx26("nav", { "aria-label": "Select intelligence domain", children: /* @__PURE__ */ jsx26("div", { role: "tablist", "aria-label": "Intelligence domains", className: "sd-segmented", children: ALL_DOMAINS.map((dom) => {
       const meta = DOMAIN_META[dom];
       const active = selectedDomain === dom;
       const domSeverity = systemHealth?.domains[dom]?.severity ?? "unknown";
       const sevMeta = getSeverityMeta(domSeverity);
-      return /* @__PURE__ */ jsxs23(
+      return /* @__PURE__ */ jsxs22(
         "button",
         {
           type: "button",
@@ -5061,15 +5034,15 @@ function DomainsView({
           onClick: () => onSelectDomain(dom),
           className: "sd-segmented__btn",
           children: [
-            /* @__PURE__ */ jsx27(StatusDot7, { tone: sevMeta.tone }),
-            /* @__PURE__ */ jsx27(DomainIcon, { domain: dom, size: 13 }),
-            /* @__PURE__ */ jsx27("span", { children: meta.label })
+            /* @__PURE__ */ jsx26(StatusDot7, { tone: sevMeta.tone }),
+            /* @__PURE__ */ jsx26(DomainIcon, { domain: dom, size: 13 }),
+            /* @__PURE__ */ jsx26("span", { children: meta.label })
           ]
         },
         dom
       );
     }) }) }),
-    /* @__PURE__ */ jsxs23(
+    /* @__PURE__ */ jsxs22(
       "div",
       {
         role: "tabpanel",
@@ -5078,15 +5051,15 @@ function DomainsView({
         className: "sd-col sd-gap-4",
         children: [
           error ? renderDomainError(error, handleRetry) : null,
-          isInitialLoading ? /* @__PURE__ */ jsx27(
+          isInitialLoading ? /* @__PURE__ */ jsx26(
             StateBanner,
             {
               kind: "loading",
               title: `Loading ${DOMAIN_META[selectedDomain].label} intelligence...`,
               message: "Fetching cached domain health assessment and normalized observations."
             }
-          ) : /* @__PURE__ */ jsxs23(Fragment6, { children: [
-            /* @__PURE__ */ jsx27(
+          ) : /* @__PURE__ */ jsxs22(Fragment6, { children: [
+            /* @__PURE__ */ jsx26(
               DomainHeader,
               {
                 domain: selectedDomain,
@@ -5095,7 +5068,7 @@ function DomainsView({
                 onBackToOverview
               }
             ),
-            assessment?.stale || collectorInfo?.freshness?.stale ? /* @__PURE__ */ jsx27(
+            assessment?.stale || collectorInfo?.freshness?.stale ? /* @__PURE__ */ jsx26(
               StateBanner,
               {
                 kind: "stale",
@@ -5103,33 +5076,33 @@ function DomainsView({
                 message: "Last successful collection exceeded the configured freshness window."
               }
             ) : null,
-            selectedDomain === "hardware" ? /* @__PURE__ */ jsx27(
+            selectedDomain === "hardware" ? /* @__PURE__ */ jsx26(
               HardwareView,
               {
                 observations,
                 hostMetrics: overview?.host_metrics ?? null
               }
-            ) : selectedDomain === "power" ? /* @__PURE__ */ jsx27(PowerView, { observations }) : selectedDomain === "storage" ? /* @__PURE__ */ jsx27(StorageView, { observations }) : selectedDomain === "network" ? /* @__PURE__ */ jsx27(NetworkView, { observations }) : selectedDomain === "security" ? /* @__PURE__ */ jsx27(
+            ) : selectedDomain === "power" ? /* @__PURE__ */ jsx26(PowerView, { observations }) : selectedDomain === "storage" ? /* @__PURE__ */ jsx26(StorageView, { observations }) : selectedDomain === "network" ? /* @__PURE__ */ jsx26(NetworkView, { observations }) : selectedDomain === "security" ? /* @__PURE__ */ jsx26(
               SecurityView,
               {
                 observations,
                 journalProbe: journalProbeQuery.data ?? null,
                 onOpenNetwork: () => onSelectDomain("network")
               }
-            ) : /* @__PURE__ */ jsx27(
+            ) : /* @__PURE__ */ jsx26(
               ServicesView,
               {
                 observations,
                 systemdProbe: overview?.systemd_probe ?? null
               }
             ),
-            observations.length > 0 ? /* @__PURE__ */ jsxs23("details", { className: "sd-details", children: [
-              /* @__PURE__ */ jsxs23("summary", { children: [
+            observations.length > 0 ? /* @__PURE__ */ jsxs22("details", { className: "sd-details", children: [
+              /* @__PURE__ */ jsxs22("summary", { children: [
                 "Underlying Normalized Observations (",
                 observations.length,
                 ")"
               ] }),
-              /* @__PURE__ */ jsx27("div", { className: "sd-col sd-gap-2", style: { marginTop: "12px" }, children: observations.map((obs) => /* @__PURE__ */ jsx27(ObservationCard, { observation: obs }, obs.observation_id)) })
+              /* @__PURE__ */ jsx26("div", { className: "sd-col sd-gap-2", style: { marginTop: "12px" }, children: observations.map((obs) => /* @__PURE__ */ jsx26(ObservationCard, { observation: obs }, obs.observation_id)) })
             ] }) : null
           ] })
         ]
@@ -5144,7 +5117,7 @@ import { useMemo as useMemo3, useState as useState2 } from "react";
 
 // src/components/IncidentCard.tsx
 import { Badge as Badge10 } from "@hermes/plugin-sdk";
-import { jsx as jsx28, jsxs as jsxs24 } from "react/jsx-runtime";
+import { jsx as jsx27, jsxs as jsxs23 } from "react/jsx-runtime";
 function formatIncidentStatusLabel(status) {
   switch (status) {
     case "active":
@@ -5158,7 +5131,7 @@ function formatIncidentStatusLabel(status) {
 function IncidentCard({ incident, selected, onSelect }) {
   const domainMeta = DOMAIN_META[incident.domain];
   const sevVars = SEVERITY_CSS_VARS[incident.severity];
-  return /* @__PURE__ */ jsxs24(
+  return /* @__PURE__ */ jsxs23(
     "button",
     {
       type: "button",
@@ -5169,16 +5142,16 @@ function IncidentCard({ incident, selected, onSelect }) {
         borderLeftColor: selected ? "var(--sd-accent-solid)" : sevVars.color
       },
       children: [
-        /* @__PURE__ */ jsxs24("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsxs24("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsx28(SeverityBadge, { severity: incident.severity }),
-            /* @__PURE__ */ jsx28(Badge10, { variant: "default", className: "sd-pill sd-pill--badge", children: formatIncidentStatusLabel(incident.status) }),
-            /* @__PURE__ */ jsxs24("span", { className: "sd-pill", children: [
-              /* @__PURE__ */ jsx28(DomainIcon, { domain: incident.domain, size: 11 }),
-              /* @__PURE__ */ jsx28("span", { children: domainMeta.label })
+        /* @__PURE__ */ jsxs23("div", { className: "sd-row-start sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsxs23("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsx27(SeverityBadge, { severity: incident.severity }),
+            /* @__PURE__ */ jsx27(Badge10, { variant: "default", className: "sd-pill sd-pill--badge", children: formatIncidentStatusLabel(incident.status) }),
+            /* @__PURE__ */ jsxs23("span", { className: "sd-pill", children: [
+              /* @__PURE__ */ jsx27(DomainIcon, { domain: incident.domain, size: 11 }),
+              /* @__PURE__ */ jsx27("span", { children: domainMeta.label })
             ] })
           ] }),
-          /* @__PURE__ */ jsxs24("span", { className: "sd-mono sd-num sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+          /* @__PURE__ */ jsxs23("span", { className: "sd-mono sd-num sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
             "Seen ",
             incident.occurrence_count,
             "x \xB7 ",
@@ -5186,17 +5159,17 @@ function IncidentCard({ incident, selected, onSelect }) {
             " obs"
           ] })
         ] }),
-        /* @__PURE__ */ jsx28("div", { className: "sd-break sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: incident.title }),
-        /* @__PURE__ */ jsx28("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: incident.explanation }),
-        /* @__PURE__ */ jsxs24("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
-          /* @__PURE__ */ jsxs24("span", { children: [
+        /* @__PURE__ */ jsx27("div", { className: "sd-break sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: incident.title }),
+        /* @__PURE__ */ jsx27("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: incident.explanation }),
+        /* @__PURE__ */ jsxs23("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+          /* @__PURE__ */ jsxs23("span", { children: [
             "First: ",
             formatTimestampShort(incident.first_seen_at),
             " \xB7 Last:",
             " ",
             formatTimestampShort(incident.last_seen_at)
           ] }),
-          /* @__PURE__ */ jsx28("span", { className: "sd-break", children: incident.correlation_key ? `corr=${incident.correlation_key}` : `fp=${incident.fingerprint.slice(0, 12)}` })
+          /* @__PURE__ */ jsx27("span", { className: "sd-break", children: incident.correlation_key ? `corr=${incident.correlation_key}` : `fp=${incident.fingerprint.slice(0, 12)}` })
         ] })
       ]
     }
@@ -5205,7 +5178,7 @@ function IncidentCard({ incident, selected, onSelect }) {
 
 // src/components/IncidentDetail.tsx
 import { Badge as Badge11 } from "@hermes/plugin-sdk";
-import { Fragment as Fragment7, jsx as jsx29, jsxs as jsxs25 } from "react/jsx-runtime";
+import { Fragment as Fragment7, jsx as jsx28, jsxs as jsxs24 } from "react/jsx-runtime";
 function IncidentDetail({
   incidentId,
   incident,
@@ -5217,7 +5190,7 @@ function IncidentDetail({
   onOpenObservation
 }) {
   if (error instanceof ApiClientError && error.kind === "not_found") {
-    return /* @__PURE__ */ jsx29(DetailDrawer, { title: "Incident Not Found", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx29(
+    return /* @__PURE__ */ jsx28(DetailDrawer, { title: "Incident Not Found", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx28(
       StateBanner,
       {
         kind: "empty",
@@ -5228,7 +5201,7 @@ function IncidentDetail({
   }
   if (error && !incident) {
     const isOffline = error instanceof ApiClientError && error.kind === "daemon_offline";
-    return /* @__PURE__ */ jsx29(DetailDrawer, { title: "Incident Unavailable", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx29(
+    return /* @__PURE__ */ jsx28(DetailDrawer, { title: "Incident Unavailable", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx28(
       StateBanner,
       {
         kind: isOffline ? "daemon_offline" : "error",
@@ -5238,7 +5211,7 @@ function IncidentDetail({
     ) });
   }
   if (isLoading && !incident) {
-    return /* @__PURE__ */ jsx29(DetailDrawer, { title: "Loading incident...", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx29(
+    return /* @__PURE__ */ jsx28(DetailDrawer, { title: "Loading incident...", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx28(
       StateBanner,
       {
         kind: "loading",
@@ -5248,7 +5221,7 @@ function IncidentDetail({
     ) });
   }
   if (!incident) {
-    return /* @__PURE__ */ jsx29(DetailDrawer, { title: "Incident Not Found", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx29(
+    return /* @__PURE__ */ jsx28(DetailDrawer, { title: "Incident Not Found", subtitle: incidentId, onClose, children: /* @__PURE__ */ jsx28(
       StateBanner,
       {
         kind: "empty",
@@ -5258,15 +5231,15 @@ function IncidentDetail({
     ) });
   }
   const domainMeta = DOMAIN_META[incident.domain];
-  return /* @__PURE__ */ jsxs25(
+  return /* @__PURE__ */ jsxs24(
     DetailDrawer,
     {
       title: incident.title,
       subtitle: `ID: ${incident.incident_id} \xB7 Rule: ${incident.rule_id}`,
-      badges: /* @__PURE__ */ jsxs25(Fragment7, { children: [
-        /* @__PURE__ */ jsx29(SeverityBadge, { severity: incident.severity }),
-        /* @__PURE__ */ jsx29(Badge11, { variant: "default", className: "sd-pill sd-pill--badge", children: formatIncidentStatusLabel(incident.status) }),
-        /* @__PURE__ */ jsxs25(Badge11, { variant: "default", className: "sd-pill sd-pill--badge", children: [
+      badges: /* @__PURE__ */ jsxs24(Fragment7, { children: [
+        /* @__PURE__ */ jsx28(SeverityBadge, { severity: incident.severity }),
+        /* @__PURE__ */ jsx28(Badge11, { variant: "default", className: "sd-pill sd-pill--badge", children: formatIncidentStatusLabel(incident.status) }),
+        /* @__PURE__ */ jsxs24(Badge11, { variant: "default", className: "sd-pill sd-pill--badge", children: [
           domainMeta.glyph,
           " ",
           domainMeta.label
@@ -5274,74 +5247,74 @@ function IncidentDetail({
       ] }),
       onClose,
       children: [
-        /* @__PURE__ */ jsx29("p", { className: "sd-body sd-text-primary", style: { margin: 0, fontSize: "0.8125rem" }, children: incident.explanation }),
-        /* @__PURE__ */ jsxs25("div", { className: "sd-grid-2", children: [
-          /* @__PURE__ */ jsx29(MetricCard, { label: "Lifecycle Status", value: formatIncidentStatusLabel(incident.status) }),
-          /* @__PURE__ */ jsx29(MetricCard, { label: "Occurrences", value: `${incident.occurrence_count}x` }),
-          /* @__PURE__ */ jsx29(MetricCard, { label: "Healthy Streak", value: String(incident.healthy_streak) }),
-          /* @__PURE__ */ jsx29(MetricCard, { label: "Confidence", value: incident.confidence, mono: true })
+        /* @__PURE__ */ jsx28("p", { className: "sd-body sd-text-primary", style: { margin: 0, fontSize: "0.8125rem" }, children: incident.explanation }),
+        /* @__PURE__ */ jsxs24("div", { className: "sd-grid-2", children: [
+          /* @__PURE__ */ jsx28(MetricCard, { label: "Lifecycle Status", value: formatIncidentStatusLabel(incident.status) }),
+          /* @__PURE__ */ jsx28(MetricCard, { label: "Occurrences", value: `${incident.occurrence_count}x` }),
+          /* @__PURE__ */ jsx28(MetricCard, { label: "Healthy Streak", value: String(incident.healthy_streak) }),
+          /* @__PURE__ */ jsx28(MetricCard, { label: "Confidence", value: incident.confidence, mono: true })
         ] }),
-        /* @__PURE__ */ jsxs25("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
-          /* @__PURE__ */ jsxs25("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx29("span", { className: "sd-eyebrow", children: "Lifecycle Timestamps" }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-mono sd-text-secondary", children: [
+        /* @__PURE__ */ jsxs24("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
+          /* @__PURE__ */ jsxs24("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx28("span", { className: "sd-eyebrow", children: "Lifecycle Timestamps" }),
+            /* @__PURE__ */ jsxs24("span", { className: "sd-mono sd-text-secondary", children: [
               "First seen: ",
               formatTimestampShort(incident.first_seen_at)
             ] }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs24("span", { className: "sd-mono sd-text-secondary", children: [
               "Last seen: ",
               formatTimestampShort(incident.last_seen_at)
             ] }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs24("span", { className: "sd-mono sd-text-secondary", children: [
               "Last evaluated: ",
               formatTimestampShort(incident.last_evaluated_at)
             ] }),
-            incident.resolved_at ? /* @__PURE__ */ jsxs25("span", { className: "sd-mono sd-text-secondary", children: [
+            incident.resolved_at ? /* @__PURE__ */ jsxs24("span", { className: "sd-mono sd-text-secondary", children: [
               "Resolved: ",
               formatTimestampShort(incident.resolved_at)
             ] }) : null
           ] }),
-          /* @__PURE__ */ jsxs25("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx29("span", { className: "sd-eyebrow", children: "Correlation & Provenance" }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-break sd-mono sd-text-secondary", children: [
+          /* @__PURE__ */ jsxs24("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx28("span", { className: "sd-eyebrow", children: "Correlation & Provenance" }),
+            /* @__PURE__ */ jsxs24("span", { className: "sd-break sd-mono sd-text-secondary", children: [
               "Fingerprint: ",
               incident.fingerprint
             ] }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-break sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs24("span", { className: "sd-break sd-mono sd-text-secondary", children: [
               "Correlation: ",
               incident.correlation_key ?? "None"
             ] }),
-            /* @__PURE__ */ jsxs25("span", { className: "sd-break sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs24("span", { className: "sd-break sd-mono sd-text-secondary", children: [
               "Provenance: ",
               incident.provenance
             ] })
           ] })
         ] }),
-        domainAssessment ? /* @__PURE__ */ jsxs25("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
-          /* @__PURE__ */ jsxs25("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsxs25("div", { className: "sd-row sd-gap-2", children: [
-              /* @__PURE__ */ jsxs25("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
+        domainAssessment ? /* @__PURE__ */ jsxs24("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
+          /* @__PURE__ */ jsxs24("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsxs24("div", { className: "sd-row sd-gap-2", children: [
+              /* @__PURE__ */ jsxs24("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: [
                 domainMeta.label,
                 " Domain Context"
               ] }),
-              /* @__PURE__ */ jsx29(SeverityBadge, { severity: domainAssessment.severity })
+              /* @__PURE__ */ jsx28(SeverityBadge, { severity: domainAssessment.severity })
             ] }),
-            /* @__PURE__ */ jsxs25(ActionButton, { intent: "secondary", size: "sm", onClick: () => onOpenDomain(incident.domain), children: [
+            /* @__PURE__ */ jsxs24(ActionButton, { intent: "secondary", size: "sm", onClick: () => onOpenDomain(incident.domain), children: [
               "Open ",
               domainMeta.label,
               " Domain"
             ] })
           ] }),
-          /* @__PURE__ */ jsx29("p", { className: "sd-body-sm", style: { margin: 0 }, children: domainAssessment.summary }),
-          domainAssessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsx29("ul", { className: "sd-list", children: domainAssessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx29("li", { children: note }, note)) }) : null
+          /* @__PURE__ */ jsx28("p", { className: "sd-body-sm", style: { margin: 0 }, children: domainAssessment.summary }),
+          domainAssessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsx28("ul", { className: "sd-list", children: domainAssessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx28("li", { children: note }, note)) }) : null
         ] }) : null,
-        /* @__PURE__ */ jsxs25("div", { className: "sd-col sd-gap-2", children: [
-          /* @__PURE__ */ jsxs25("span", { className: "sd-eyebrow", children: [
+        /* @__PURE__ */ jsxs24("div", { className: "sd-col sd-gap-2", children: [
+          /* @__PURE__ */ jsxs24("span", { className: "sd-eyebrow", children: [
             "Linked Observations (",
             incident.observation_ids.length,
             ")"
           ] }),
-          incident.observation_ids.length === 0 ? /* @__PURE__ */ jsx29("span", { className: "sd-body-sm sd-text-tertiary", children: "No observation IDs linked to this incident record." }) : /* @__PURE__ */ jsx29("div", { className: "sd-row sd-wrap sd-gap-2", children: incident.observation_ids.map((obsId) => /* @__PURE__ */ jsx29(
+          incident.observation_ids.length === 0 ? /* @__PURE__ */ jsx28("span", { className: "sd-body-sm sd-text-tertiary", children: "No observation IDs linked to this incident record." }) : /* @__PURE__ */ jsx28("div", { className: "sd-row sd-wrap sd-gap-2", children: incident.observation_ids.map((obsId) => /* @__PURE__ */ jsx28(
             "button",
             {
               type: "button",
@@ -5352,14 +5325,14 @@ function IncidentDetail({
             obsId
           )) })
         ] }),
-        /* @__PURE__ */ jsx29("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only view: incident lifecycle transitions are managed solely by the deterministic IncidentEngine inside sd-daemon." })
+        /* @__PURE__ */ jsx28("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Read-only view: incident lifecycle transitions are managed solely by the deterministic IncidentEngine inside sd-daemon." })
       ]
     }
   );
 }
 
 // src/components/IncidentFilters.tsx
-import { jsx as jsx30, jsxs as jsxs26 } from "react/jsx-runtime";
+import { jsx as jsx29, jsxs as jsxs25 } from "react/jsx-runtime";
 var INCIDENT_LIMITS = [25, 50, 100, 200];
 function IncidentFilters({
   mode,
@@ -5423,9 +5396,9 @@ function IncidentFilters({
     onChange: (v) => onLimitChange(Number(v) || 50)
   });
   const hasActiveFilters = domain !== "all" || severity !== "all" || mode === "history" && status !== "all" || searchText.trim().length > 0;
-  return /* @__PURE__ */ jsxs26("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, children: [
-    /* @__PURE__ */ jsxs26("div", { role: "tablist", "aria-label": "Incident list scope", className: "sd-segmented", style: { width: "fit-content" }, children: [
-      /* @__PURE__ */ jsx30(
+  return /* @__PURE__ */ jsxs25("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, children: [
+    /* @__PURE__ */ jsxs25("div", { role: "tablist", "aria-label": "Incident list scope", className: "sd-segmented", style: { width: "fit-content" }, children: [
+      /* @__PURE__ */ jsx29(
         "button",
         {
           type: "button",
@@ -5436,7 +5409,7 @@ function IncidentFilters({
           children: "Active Incidents"
         }
       ),
-      /* @__PURE__ */ jsx30(
+      /* @__PURE__ */ jsx29(
         "button",
         {
           type: "button",
@@ -5448,7 +5421,7 @@ function IncidentFilters({
         }
       )
     ] }),
-    /* @__PURE__ */ jsx30(
+    /* @__PURE__ */ jsx29(
       FilterBar,
       {
         ariaLabel: "Filter incidents",
@@ -5464,10 +5437,10 @@ function IncidentFilters({
 }
 
 // src/views/IncidentsView.tsx
-import { jsx as jsx31, jsxs as jsxs27 } from "react/jsx-runtime";
+import { jsx as jsx30, jsxs as jsxs26 } from "react/jsx-runtime";
 function renderIncidentsError(error, onRetry) {
   if (error instanceof ApiClientError && error.kind === "daemon_offline") {
-    return /* @__PURE__ */ jsx31(
+    return /* @__PURE__ */ jsx30(
       StateBanner,
       {
         kind: "daemon_offline",
@@ -5478,7 +5451,7 @@ function renderIncidentsError(error, onRetry) {
       }
     );
   }
-  return /* @__PURE__ */ jsx31(
+  return /* @__PURE__ */ jsx30(
     StateBanner,
     {
       kind: "error",
@@ -5593,18 +5566,18 @@ function IncidentsView({
     setStatus("all");
     setSearchText("");
   };
-  return /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs27(BentoCard, { compact: true, ariaLabel: "Incident center overview", children: [
-      /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx31("h2", { className: "sd-heading-sm", children: "Incident Center" }),
-          /* @__PURE__ */ jsx31("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Correlated, deduplicated incidents managed by the deterministic sd-daemon IncidentEngine. Strictly read-only." })
+  return /* @__PURE__ */ jsxs26("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs26(BentoCard, { compact: true, ariaLabel: "Incident center overview", children: [
+      /* @__PURE__ */ jsxs26("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsxs26("div", { className: "sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx30("h2", { className: "sd-heading-sm", children: "Incident Center" }),
+          /* @__PURE__ */ jsx30("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Correlated, deduplicated incidents managed by the deterministic sd-daemon IncidentEngine. Strictly read-only." })
         ] }),
-        /* @__PURE__ */ jsx31(ActionButton, { intent: "secondary", size: "sm", onClick: handleRefresh, children: "Refresh Incidents" })
+        /* @__PURE__ */ jsx30(ActionButton, { intent: "secondary", size: "sm", onClick: handleRefresh, children: "Refresh Incidents" })
       ] }),
-      /* @__PURE__ */ jsxs27("div", { className: "sd-grid-4", children: [
-        /* @__PURE__ */ jsx31(MetricCard, { label: "Active Incidents", value: String(activeCount) }),
-        /* @__PURE__ */ jsx31(
+      /* @__PURE__ */ jsxs26("div", { className: "sd-grid-4", children: [
+        /* @__PURE__ */ jsx30(MetricCard, { label: "Active Incidents", value: String(activeCount) }),
+        /* @__PURE__ */ jsx30(
           MetricCard,
           {
             label: mode === "history" ? "History Returned" : "Matching View",
@@ -5612,14 +5585,14 @@ function IncidentsView({
             subtext: `of ${rawItems.length} returned`
           }
         ),
-        /* @__PURE__ */ jsx31(
+        /* @__PURE__ */ jsx30(
           MetricCard,
           {
             label: "Resolved (History)",
             value: mode === "history" ? String(resolvedCount) : "Open History tab"
           }
         ),
-        /* @__PURE__ */ jsx31(
+        /* @__PURE__ */ jsx30(
           MetricCard,
           {
             label: "Recent Activity",
@@ -5628,17 +5601,17 @@ function IncidentsView({
           }
         )
       ] }),
-      severityCounts.length > 0 || domainCounts.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-wrap sd-gap-3", style: { fontSize: "0.75rem" }, children: [
-        severityCounts.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsx31("span", { className: "sd-text-tertiary", children: "By severity:" }),
-          severityCounts.map(({ severity: sev, count }) => /* @__PURE__ */ jsxs27("span", { className: "sd-row sd-gap-1", children: [
-            /* @__PURE__ */ jsx31(SeverityBadge, { severity: sev }),
-            /* @__PURE__ */ jsx31("span", { className: "sd-mono sd-num sd-text-secondary", children: count })
+      severityCounts.length > 0 || domainCounts.length > 0 ? /* @__PURE__ */ jsxs26("div", { className: "sd-row sd-wrap sd-gap-3", style: { fontSize: "0.75rem" }, children: [
+        severityCounts.length > 0 ? /* @__PURE__ */ jsxs26("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsx30("span", { className: "sd-text-tertiary", children: "By severity:" }),
+          severityCounts.map(({ severity: sev, count }) => /* @__PURE__ */ jsxs26("span", { className: "sd-row sd-gap-1", children: [
+            /* @__PURE__ */ jsx30(SeverityBadge, { severity: sev }),
+            /* @__PURE__ */ jsx30("span", { className: "sd-mono sd-num sd-text-secondary", children: count })
           ] }, sev))
         ] }) : null,
-        domainCounts.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsx31("span", { className: "sd-text-tertiary", children: "By domain:" }),
-          domainCounts.map(({ domain: dom, count }) => /* @__PURE__ */ jsxs27(Badge12, { variant: "default", className: "sd-pill sd-pill--badge", children: [
+        domainCounts.length > 0 ? /* @__PURE__ */ jsxs26("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsx30("span", { className: "sd-text-tertiary", children: "By domain:" }),
+          domainCounts.map(({ domain: dom, count }) => /* @__PURE__ */ jsxs26(Badge12, { variant: "default", className: "sd-pill sd-pill--badge", children: [
             DOMAIN_META[dom].glyph,
             " ",
             DOMAIN_META[dom].label,
@@ -5648,7 +5621,7 @@ function IncidentsView({
         ] }) : null
       ] }) : null
     ] }),
-    /* @__PURE__ */ jsx31(
+    /* @__PURE__ */ jsx30(
       IncidentFilters,
       {
         mode,
@@ -5670,27 +5643,27 @@ function IncidentsView({
       }
     ),
     listError ? renderIncidentsError(listError, handleRefresh) : null,
-    /* @__PURE__ */ jsxs27("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsx31(
+    /* @__PURE__ */ jsxs26("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsx30(
         "section",
         {
           "aria-label": mode === "active" ? "Active incidents list" : "Incident history list",
           className: `sd-col sd-gap-2 ${selectedIncidentId ? "sd-span-7" : "sd-span-12"}`,
-          children: isListLoading ? /* @__PURE__ */ jsx31(
+          children: isListLoading ? /* @__PURE__ */ jsx30(
             StateBanner,
             {
               kind: "loading",
               title: `Loading ${mode === "active" ? "active incidents" : "incident history"}...`,
               message: "Querying bounded read-only incident records from sd-daemon."
             }
-          ) : filteredItems.length === 0 ? /* @__PURE__ */ jsx31(
+          ) : filteredItems.length === 0 ? /* @__PURE__ */ jsx30(
             StateBanner,
             {
               kind: "empty",
               title: mode === "active" ? "No active incidents match current filters" : "No historical incidents match current filters",
               message: rawItems.length === 0 ? "Informational conditions (such as Hermes Webapp TCP 9120 or threshold-controlled battery pause) are not promoted to incidents." : "Clear or relax the active filter criteria to view other incident records."
             }
-          ) : filteredItems.map((inc) => /* @__PURE__ */ jsx31(
+          ) : filteredItems.map((inc) => /* @__PURE__ */ jsx30(
             IncidentCard,
             {
               incident: inc,
@@ -5701,7 +5674,7 @@ function IncidentsView({
           ))
         }
       ),
-      selectedIncidentId ? /* @__PURE__ */ jsx31("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx31(
+      selectedIncidentId ? /* @__PURE__ */ jsx30("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx30(
         IncidentDetail,
         {
           incidentId: selectedIncidentId,
@@ -5723,7 +5696,7 @@ import { useMemo as useMemo4, useState as useState3 } from "react";
 
 // src/components/ObservationDetail.tsx
 import { Badge as Badge13, StatusDot as StatusDot8 } from "@hermes/plugin-sdk";
-import { Fragment as Fragment8, jsx as jsx32, jsxs as jsxs28 } from "react/jsx-runtime";
+import { Fragment as Fragment8, jsx as jsx31, jsxs as jsxs27 } from "react/jsx-runtime";
 function ObservationDetail({
   observationId,
   observation,
@@ -5736,7 +5709,7 @@ function ObservationDetail({
   onOpenIncident
 }) {
   if (error instanceof ApiClientError && error.kind === "not_found") {
-    return /* @__PURE__ */ jsx32(DetailDrawer, { title: "Observation Not Found", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx32(
+    return /* @__PURE__ */ jsx31(DetailDrawer, { title: "Observation Not Found", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx31(
       StateBanner,
       {
         kind: "empty",
@@ -5747,7 +5720,7 @@ function ObservationDetail({
   }
   if (error && !observation) {
     const isOffline = error instanceof ApiClientError && error.kind === "daemon_offline";
-    return /* @__PURE__ */ jsx32(DetailDrawer, { title: "Observation Unavailable", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx32(
+    return /* @__PURE__ */ jsx31(DetailDrawer, { title: "Observation Unavailable", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx31(
       StateBanner,
       {
         kind: isOffline ? "daemon_offline" : "error",
@@ -5757,7 +5730,7 @@ function ObservationDetail({
     ) });
   }
   if (isLoading && !observation) {
-    return /* @__PURE__ */ jsx32(DetailDrawer, { title: "Loading observation...", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx32(
+    return /* @__PURE__ */ jsx31(DetailDrawer, { title: "Loading observation...", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx31(
       StateBanner,
       {
         kind: "loading",
@@ -5767,7 +5740,7 @@ function ObservationDetail({
     ) });
   }
   if (!observation) {
-    return /* @__PURE__ */ jsx32(DetailDrawer, { title: "Observation Not Found", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx32(
+    return /* @__PURE__ */ jsx31(DetailDrawer, { title: "Observation Not Found", subtitle: observationId, onClose, children: /* @__PURE__ */ jsx31(
       StateBanner,
       {
         kind: "empty",
@@ -5781,72 +5754,72 @@ function ObservationDetail({
   const objVal = asObj(observation.value);
   const redactedEntries = objVal ? redactSensitiveEntries(objVal) : [];
   const sanitizedJson = JSON.stringify(sanitizeStructuredValue(observation.value), null, 2);
-  return /* @__PURE__ */ jsxs28(
+  return /* @__PURE__ */ jsxs27(
     DetailDrawer,
     {
       title: formatFeatureName(observation.feature),
       subtitle: `ID: ${observation.observation_id} \xB7 Feature: ${observation.feature}`,
-      badges: /* @__PURE__ */ jsxs28(Fragment8, { children: [
-        /* @__PURE__ */ jsxs28(Badge13, { variant: "default", className: "sd-pill sd-pill--badge", children: [
+      badges: /* @__PURE__ */ jsxs27(Fragment8, { children: [
+        /* @__PURE__ */ jsxs27(Badge13, { variant: "default", className: "sd-pill sd-pill--badge", children: [
           domainMeta.glyph,
           " ",
           domainMeta.label
         ] }),
-        /* @__PURE__ */ jsx32(
+        /* @__PURE__ */ jsx31(
           AvailabilityBadge,
           {
             availability: observation.availability,
             reason: observation.availability_reason
           }
         ),
-        /* @__PURE__ */ jsxs28("span", { title: fresh.detail, className: "sd-pill", children: [
-          /* @__PURE__ */ jsx32(StatusDot8, { tone: fresh.tone }),
-          /* @__PURE__ */ jsx32("span", { children: fresh.label })
+        /* @__PURE__ */ jsxs27("span", { title: fresh.detail, className: "sd-pill", children: [
+          /* @__PURE__ */ jsx31(StatusDot8, { tone: fresh.tone }),
+          /* @__PURE__ */ jsx31("span", { children: fresh.label })
         ] })
       ] }),
       onClose,
       children: [
-        /* @__PURE__ */ jsxs28("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", style: { gap: "6px" }, children: [
-          /* @__PURE__ */ jsx32("span", { className: "sd-eyebrow", children: "Observed Value" }),
-          /* @__PURE__ */ jsx32("span", { className: "sd-break sd-text-primary", style: { fontSize: "0.875rem", fontWeight: 600 }, children: summarizeObservationValue(observation) }),
-          observation.availability_reason ? /* @__PURE__ */ jsxs28("p", { className: "sd-break sd-body-sm", style: { margin: 0, fontSize: "0.75rem" }, children: [
+        /* @__PURE__ */ jsxs27("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", style: { gap: "6px" }, children: [
+          /* @__PURE__ */ jsx31("span", { className: "sd-eyebrow", children: "Observed Value" }),
+          /* @__PURE__ */ jsx31("span", { className: "sd-break sd-text-primary", style: { fontSize: "0.875rem", fontWeight: 600 }, children: summarizeObservationValue(observation) }),
+          observation.availability_reason ? /* @__PURE__ */ jsxs27("p", { className: "sd-break sd-body-sm", style: { margin: 0, fontSize: "0.75rem" }, children: [
             "Availability note: ",
             observation.availability_reason
           ] }) : null,
-          observation.availability === "permission_limited" ? /* @__PURE__ */ jsx32("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Permission-limited telemetry is unavailable under the unprivileged user daemon and is never interpreted as zero or negative." }) : null
+          observation.availability === "permission_limited" ? /* @__PURE__ */ jsx31("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Permission-limited telemetry is unavailable under the unprivileged user daemon and is never interpreted as zero or negative." }) : null
         ] }),
-        /* @__PURE__ */ jsxs28("div", { className: "sd-grid-2", children: [
-          /* @__PURE__ */ jsx32(MetricCard, { label: "Type", value: observation.observation_type, mono: true }),
-          /* @__PURE__ */ jsx32(MetricCard, { label: "Unit", value: observation.unit ?? "None", mono: true }),
-          /* @__PURE__ */ jsx32(MetricCard, { label: "Confidence", value: observation.confidence, mono: true }),
-          /* @__PURE__ */ jsx32(MetricCard, { label: "Collector", value: observation.source_collector, mono: true })
+        /* @__PURE__ */ jsxs27("div", { className: "sd-grid-2", children: [
+          /* @__PURE__ */ jsx31(MetricCard, { label: "Type", value: observation.observation_type, mono: true }),
+          /* @__PURE__ */ jsx31(MetricCard, { label: "Unit", value: observation.unit ?? "None", mono: true }),
+          /* @__PURE__ */ jsx31(MetricCard, { label: "Confidence", value: observation.confidence, mono: true }),
+          /* @__PURE__ */ jsx31(MetricCard, { label: "Collector", value: observation.source_collector, mono: true })
         ] }),
-        redactedEntries.length > 0 ? /* @__PURE__ */ jsxs28("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
-          /* @__PURE__ */ jsx32("span", { className: "sd-eyebrow", children: "Structured Attributes (Sensitive Keys Redacted)" }),
-          /* @__PURE__ */ jsx32("dl", { className: "sd-grid-2", style: { margin: 0 }, children: redactedEntries.map(([key, val]) => /* @__PURE__ */ jsxs28("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx32("dt", { className: "sd-mono sd-text-tertiary", children: key }),
-            /* @__PURE__ */ jsx32("dd", { className: "sd-text-primary sd-break", style: { margin: 0, fontSize: "0.75rem" }, children: val })
+        redactedEntries.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-2", children: [
+          /* @__PURE__ */ jsx31("span", { className: "sd-eyebrow", children: "Structured Attributes (Sensitive Keys Redacted)" }),
+          /* @__PURE__ */ jsx31("dl", { className: "sd-grid-2", style: { margin: 0 }, children: redactedEntries.map(([key, val]) => /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx31("dt", { className: "sd-mono sd-text-tertiary", children: key }),
+            /* @__PURE__ */ jsx31("dd", { className: "sd-text-primary sd-break", style: { margin: 0, fontSize: "0.75rem" }, children: val })
           ] }, key)) })
         ] }) : null,
-        /* @__PURE__ */ jsxs28("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
-          /* @__PURE__ */ jsxs28("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx32("span", { className: "sd-eyebrow", children: "Freshness & Timing" }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary", children: [
+        /* @__PURE__ */ jsxs27("div", { className: "sd-tile sd-pad-tile sd-grid-2", children: [
+          /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx31("span", { className: "sd-eyebrow", children: "Freshness & Timing" }),
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary", children: [
               "Collected: ",
               formatTimestampShort(observation.collected_at)
             ] }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary", children: [
               "Source time: ",
               formatTimestampShort(observation.source_timestamp)
             ] }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary", children: [
               "Age: ",
               formatAgeSeconds(observation.freshness.age_seconds),
               " \xB7 Cadence:",
               " ",
               formatIntervalSeconds(observation.freshness.interval_seconds)
             ] }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary", children: [
               "Duration: ",
               formatDurationMs(observation.freshness.last_duration_ms),
               " \xB7 Failures:",
@@ -5854,21 +5827,21 @@ function ObservationDetail({
               observation.freshness.consecutive_failures
             ] })
           ] }),
-          /* @__PURE__ */ jsxs28("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsx32("span", { className: "sd-eyebrow", children: "Provenance & Identity" }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary sd-break", children: [
+          /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsx31("span", { className: "sd-eyebrow", children: "Provenance & Identity" }),
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary sd-break", children: [
               "Source: ",
               observation.provenance
             ] }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary sd-break", children: [
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary sd-break", children: [
               "Fingerprint: ",
               observation.fingerprint
             ] }),
-            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-secondary sd-break", children: [
+            /* @__PURE__ */ jsxs27("span", { className: "sd-mono sd-text-secondary sd-break", children: [
               "Correlation: ",
               observation.correlation_key ?? "None"
             ] }),
-            /* @__PURE__ */ jsx32("div", { style: { paddingTop: "4px" }, children: /* @__PURE__ */ jsxs28(
+            /* @__PURE__ */ jsx31("div", { style: { paddingTop: "4px" }, children: /* @__PURE__ */ jsxs27(
               ActionButton,
               {
                 intent: "secondary",
@@ -5883,37 +5856,37 @@ function ObservationDetail({
             ) })
           ] })
         ] }),
-        domainAssessment && domainAssessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsxs28("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx32("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: "Domain Data-Quality Notes" }),
-          /* @__PURE__ */ jsx32("ul", { className: "sd-list", children: domainAssessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx32("li", { children: note }, note)) })
+        domainAssessment && domainAssessment.data_quality_notes.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-tile sd-pad-tile sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx31("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: "Domain Data-Quality Notes" }),
+          /* @__PURE__ */ jsx31("ul", { className: "sd-list", children: domainAssessment.data_quality_notes.map((note) => /* @__PURE__ */ jsx31("li", { children: note }, note)) })
         ] }) : null,
-        relatedIncidents.length > 0 ? /* @__PURE__ */ jsxs28("div", { className: "sd-col sd-gap-2", children: [
-          /* @__PURE__ */ jsxs28("span", { className: "sd-eyebrow", children: [
+        relatedIncidents.length > 0 ? /* @__PURE__ */ jsxs27("div", { className: "sd-col sd-gap-2", children: [
+          /* @__PURE__ */ jsxs27("span", { className: "sd-eyebrow", children: [
             "Related Incidents (",
             relatedIncidents.length,
             ")"
           ] }),
-          /* @__PURE__ */ jsx32("div", { className: "sd-col sd-gap-2", children: relatedIncidents.map((inc) => /* @__PURE__ */ jsx32(
+          /* @__PURE__ */ jsx31("div", { className: "sd-col sd-gap-2", children: relatedIncidents.map((inc) => /* @__PURE__ */ jsx31(
             "button",
             {
               type: "button",
               onClick: () => onOpenIncident(inc.incident_id),
               className: "sd-row-item",
               style: { padding: "10px 12px" },
-              children: /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-                /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-gap-2", children: [
-                  /* @__PURE__ */ jsx32(SeverityBadge, { severity: inc.severity }),
-                  /* @__PURE__ */ jsx32("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: inc.title })
+              children: /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+                /* @__PURE__ */ jsxs27("div", { className: "sd-row sd-gap-2", children: [
+                  /* @__PURE__ */ jsx31(SeverityBadge, { severity: inc.severity }),
+                  /* @__PURE__ */ jsx31("span", { className: "sd-text-primary", style: { fontSize: "0.75rem", fontWeight: 600 }, children: inc.title })
                 ] }),
-                /* @__PURE__ */ jsx32("span", { className: "sd-mono sd-text-tertiary", children: inc.incident_id })
+                /* @__PURE__ */ jsx31("span", { className: "sd-mono sd-text-tertiary", children: inc.incident_id })
               ] })
             },
             inc.incident_id
           )) })
         ] }) : null,
-        /* @__PURE__ */ jsxs28("details", { className: "sd-details", children: [
-          /* @__PURE__ */ jsx32("summary", { children: "Sanitized Structured Value (JSON \u2014 Collapsed by Default)" }),
-          /* @__PURE__ */ jsx32("pre", { className: "sd-pre", children: sanitizedJson })
+        /* @__PURE__ */ jsxs27("details", { className: "sd-details", children: [
+          /* @__PURE__ */ jsx31("summary", { children: "Sanitized Structured Value (JSON \u2014 Collapsed by Default)" }),
+          /* @__PURE__ */ jsx31("pre", { className: "sd-pre", children: sanitizedJson })
         ] })
       ]
     }
@@ -5922,18 +5895,18 @@ function ObservationDetail({
 
 // src/components/ObservationTable.tsx
 import { StatusDot as StatusDot9 } from "@hermes/plugin-sdk";
-import { jsx as jsx33, jsxs as jsxs29 } from "react/jsx-runtime";
+import { jsx as jsx32, jsxs as jsxs28 } from "react/jsx-runtime";
 function ObservationTable({
   observations,
   selectedObservationId,
   onSelect
 }) {
-  return /* @__PURE__ */ jsx33("div", { className: "sd-col sd-gap-2", role: "list", "aria-label": "Normalized observations", children: observations.map((obs) => {
+  return /* @__PURE__ */ jsx32("div", { className: "sd-col sd-gap-2", role: "list", "aria-label": "Normalized observations", children: observations.map((obs) => {
     const selected = obs.observation_id === selectedObservationId;
     const domainMeta = DOMAIN_META[obs.domain];
     const fresh = deriveFreshnessPresentation(obs.freshness);
     const ageText = obs.freshness.age_seconds !== null ? formatAgeSeconds(obs.freshness.age_seconds) : null;
-    return /* @__PURE__ */ jsxs29(
+    return /* @__PURE__ */ jsxs28(
       "button",
       {
         type: "button",
@@ -5942,55 +5915,55 @@ function ObservationTable({
         onClick: () => onSelect(obs.observation_id),
         className: "sd-row-item",
         children: [
-          /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-            /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-wrap sd-flex-1 sd-gap-2", children: [
-              /* @__PURE__ */ jsx33("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: formatFeatureName(obs.feature) }),
-              /* @__PURE__ */ jsxs29("span", { className: "sd-pill", children: [
-                /* @__PURE__ */ jsx33(DomainIcon, { domain: obs.domain, size: 11 }),
-                /* @__PURE__ */ jsx33("span", { children: domainMeta.label })
+          /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+            /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-wrap sd-flex-1 sd-gap-2", children: [
+              /* @__PURE__ */ jsx32("span", { className: "sd-text-primary", style: { fontSize: "0.8125rem", fontWeight: 600 }, children: formatFeatureName(obs.feature) }),
+              /* @__PURE__ */ jsxs28("span", { className: "sd-pill", children: [
+                /* @__PURE__ */ jsx32(DomainIcon, { domain: obs.domain, size: 11 }),
+                /* @__PURE__ */ jsx32("span", { children: domainMeta.label })
               ] }),
-              /* @__PURE__ */ jsx33("span", { className: "sd-break sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: obs.feature })
+              /* @__PURE__ */ jsx32("span", { className: "sd-break sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: obs.feature })
             ] }),
-            /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx33(
+            /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx32(
                 AvailabilityBadge,
                 {
                   availability: obs.availability,
                   reason: obs.availability_reason
                 }
               ),
-              /* @__PURE__ */ jsxs29(
+              /* @__PURE__ */ jsxs28(
                 "span",
                 {
                   title: fresh.detail,
                   className: "sd-row sd-num sd-text-secondary",
                   style: { fontSize: "0.75rem", gap: "6px" },
                   children: [
-                    /* @__PURE__ */ jsx33(StatusDot9, { tone: fresh.tone }),
-                    /* @__PURE__ */ jsx33("span", { children: ageText ? `${fresh.label} \xB7 ${ageText}` : fresh.label })
+                    /* @__PURE__ */ jsx32(StatusDot9, { tone: fresh.tone }),
+                    /* @__PURE__ */ jsx32("span", { children: ageText ? `${fresh.label} \xB7 ${ageText}` : fresh.label })
                   ]
                 }
               )
             ] })
           ] }),
-          /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-between sd-wrap sd-gap-2", style: { fontSize: "0.75rem" }, children: [
-            /* @__PURE__ */ jsxs29("span", { className: "sd-break sd-text-primary", style: { fontWeight: 500 }, children: [
+          /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-between sd-wrap sd-gap-2", style: { fontSize: "0.75rem" }, children: [
+            /* @__PURE__ */ jsxs28("span", { className: "sd-break sd-text-primary", style: { fontWeight: 500 }, children: [
               summarizeObservationValue(obs),
               obs.unit && typeof obs.value !== "number" ? ` (${obs.unit})` : ""
             ] }),
-            /* @__PURE__ */ jsxs29("span", { className: "sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+            /* @__PURE__ */ jsxs28("span", { className: "sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
               "confidence=",
               obs.confidence
             ] })
           ] }),
-          /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
-            /* @__PURE__ */ jsxs29("span", { className: "sd-break", children: [
+          /* @__PURE__ */ jsxs28("div", { className: "sd-row sd-between sd-wrap sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+            /* @__PURE__ */ jsxs28("span", { className: "sd-break", children: [
               "collector=",
               obs.source_collector,
               " \xB7 ",
               obs.provenance
             ] }),
-            /* @__PURE__ */ jsx33("span", { children: formatTimestampShort(obs.collected_at) })
+            /* @__PURE__ */ jsx32("span", { children: formatTimestampShort(obs.collected_at) })
           ] })
         ]
       },
@@ -6000,7 +5973,7 @@ function ObservationTable({
 }
 
 // src/views/ObservationsView.tsx
-import { jsx as jsx34, jsxs as jsxs30 } from "react/jsx-runtime";
+import { jsx as jsx33, jsxs as jsxs29 } from "react/jsx-runtime";
 var OBSERVATION_LIMITS = [50, 100, 200, 500];
 function filterObservationsClientSide(items, availability, freshness, searchText) {
   const q = searchText.trim().toLowerCase();
@@ -6130,17 +6103,17 @@ function ObservationsView({
       void detailQuery.refetch();
     }
   };
-  return /* @__PURE__ */ jsxs30("div", { className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs30(BentoCard, { compact: true, ariaLabel: "Observation explorer overview", children: [
-      /* @__PURE__ */ jsxs30("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsxs30("div", { className: "sd-col sd-gap-1", children: [
-          /* @__PURE__ */ jsx34("h2", { className: "sd-heading-sm", children: "Observation Explorer" }),
-          /* @__PURE__ */ jsx34("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Normalized read-only telemetry across all six domains. Missing, null, and permission-limited values are preserved honestly and never coerced to zero." })
+  return /* @__PURE__ */ jsxs29("div", { className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs29(BentoCard, { compact: true, ariaLabel: "Observation explorer overview", children: [
+      /* @__PURE__ */ jsxs29("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsxs29("div", { className: "sd-col sd-gap-1", children: [
+          /* @__PURE__ */ jsx33("h2", { className: "sd-heading-sm", children: "Observation Explorer" }),
+          /* @__PURE__ */ jsx33("p", { className: "sd-body-sm", style: { margin: 0 }, children: "Normalized read-only telemetry across all six domains. Missing, null, and permission-limited values are preserved honestly and never coerced to zero." })
         ] }),
-        /* @__PURE__ */ jsx34(ActionButton, { intent: "secondary", size: "sm", onClick: handleRefresh, children: "Refresh Observations" })
+        /* @__PURE__ */ jsx33(ActionButton, { intent: "secondary", size: "sm", onClick: handleRefresh, children: "Refresh Observations" })
       ] }),
-      /* @__PURE__ */ jsxs30("div", { className: "sd-grid-4", children: [
-        /* @__PURE__ */ jsx34(
+      /* @__PURE__ */ jsxs29("div", { className: "sd-grid-4", children: [
+        /* @__PURE__ */ jsx33(
           MetricCard,
           {
             label: "Matching",
@@ -6148,12 +6121,12 @@ function ObservationsView({
             subtext: `of ${rawItems.length} returned`
           }
         ),
-        /* @__PURE__ */ jsx34(MetricCard, { label: "Permission-Limited", value: String(permissionLimitedCount) }),
-        /* @__PURE__ */ jsx34(MetricCard, { label: "Stale", value: String(staleCount) }),
-        /* @__PURE__ */ jsx34(MetricCard, { label: "Bounded Limit", value: `${limit} max`, mono: true })
+        /* @__PURE__ */ jsx33(MetricCard, { label: "Permission-Limited", value: String(permissionLimitedCount) }),
+        /* @__PURE__ */ jsx33(MetricCard, { label: "Stale", value: String(staleCount) }),
+        /* @__PURE__ */ jsx33(MetricCard, { label: "Bounded Limit", value: `${limit} max`, mono: true })
       ] })
     ] }),
-    /* @__PURE__ */ jsx34(
+    /* @__PURE__ */ jsx33(
       FilterBar,
       {
         ariaLabel: "Filter observations",
@@ -6163,15 +6136,15 @@ function ObservationsView({
         onSearchChange: setSearchText,
         hasActiveFilters,
         onReset: handleReset,
-        trailing: /* @__PURE__ */ jsxs30(
+        trailing: /* @__PURE__ */ jsxs29(
           "label",
           {
             htmlFor: "sd-obs-feature",
             className: "sd-col sd-gap-1",
             style: { minWidth: "160px" },
             children: [
-              /* @__PURE__ */ jsx34("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: "Exact Feature (Server)" }),
-              /* @__PURE__ */ jsx34(
+              /* @__PURE__ */ jsx33("span", { className: "sd-eyebrow", style: { fontSize: "0.6875rem" }, children: "Exact Feature (Server)" }),
+              /* @__PURE__ */ jsx33(
                 "input",
                 {
                   id: "sd-obs-feature",
@@ -6188,7 +6161,7 @@ function ObservationsView({
         )
       }
     ),
-    obsQuery.error ? /* @__PURE__ */ jsx34(
+    obsQuery.error ? /* @__PURE__ */ jsx33(
       StateBanner,
       {
         kind: obsQuery.error instanceof ApiClientError && obsQuery.error.kind === "daemon_offline" ? "daemon_offline" : "error",
@@ -6198,27 +6171,27 @@ function ObservationsView({
         onAction: handleRefresh
       }
     ) : null,
-    /* @__PURE__ */ jsxs30("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsx34(
+    /* @__PURE__ */ jsxs29("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsx33(
         "section",
         {
           "aria-label": "Normalized observation results",
           className: `sd-col sd-gap-2 ${selectedObservationId ? "sd-span-7" : "sd-span-12"}`,
-          children: obsQuery.isPending && !obsQuery.data ? /* @__PURE__ */ jsx34(
+          children: obsQuery.isPending && !obsQuery.data ? /* @__PURE__ */ jsx33(
             StateBanner,
             {
               kind: "loading",
               title: "Loading normalized observations...",
               message: "Querying bounded read-only observations from sd-daemon."
             }
-          ) : filteredItems.length === 0 ? /* @__PURE__ */ jsx34(
+          ) : filteredItems.length === 0 ? /* @__PURE__ */ jsx33(
             StateBanner,
             {
               kind: "empty",
               title: "No observations match current filters",
               message: rawItems.length === 0 ? "No observations were returned for the selected server domain/feature filter." : "Relax availability, freshness, or text filters to inspect other observations."
             }
-          ) : /* @__PURE__ */ jsx34(
+          ) : /* @__PURE__ */ jsx33(
             ObservationTable,
             {
               observations: filteredItems,
@@ -6228,7 +6201,7 @@ function ObservationsView({
           )
         }
       ),
-      selectedObservationId ? /* @__PURE__ */ jsx34("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx34(
+      selectedObservationId ? /* @__PURE__ */ jsx33("div", { className: "sd-span-5", children: /* @__PURE__ */ jsx33(
         ObservationDetail,
         {
           observationId: selectedObservationId,
@@ -6250,35 +6223,35 @@ function ObservationsView({
 import { Badge as Badge14 } from "@hermes/plugin-sdk";
 
 // src/components/SkeletonBento.tsx
-import { jsx as jsx35, jsxs as jsxs31 } from "react/jsx-runtime";
+import { jsx as jsx34, jsxs as jsxs30 } from "react/jsx-runtime";
 function SkeletonBento({ label = "Loading system details telemetry..." }) {
-  return /* @__PURE__ */ jsxs31("div", { role: "status", "aria-label": label, className: "sd-col sd-gap-4", children: [
-    /* @__PURE__ */ jsxs31("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsx35(BentoCard, { variant: "elevated", className: "sd-span-8", children: /* @__PURE__ */ jsxs31("div", { className: "sd-col sd-gap-3", children: [
-        /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "180px", height: "16px" } }),
-        /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "72%", height: "22px" } }),
-        /* @__PURE__ */ jsxs31("div", { className: "sd-grid-3", style: { marginTop: "8px" }, children: [
-          /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { height: "58px" } }),
-          /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { height: "58px" } }),
-          /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { height: "58px" } })
+  return /* @__PURE__ */ jsxs30("div", { role: "status", "aria-label": label, className: "sd-col sd-gap-4", children: [
+    /* @__PURE__ */ jsxs30("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsx34(BentoCard, { variant: "elevated", className: "sd-span-8", children: /* @__PURE__ */ jsxs30("div", { className: "sd-col sd-gap-3", children: [
+        /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "180px", height: "16px" } }),
+        /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "72%", height: "22px" } }),
+        /* @__PURE__ */ jsxs30("div", { className: "sd-grid-3", style: { marginTop: "8px" }, children: [
+          /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { height: "58px" } }),
+          /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { height: "58px" } }),
+          /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { height: "58px" } })
         ] })
       ] }) }),
-      /* @__PURE__ */ jsx35(BentoCard, { className: "sd-span-4", children: /* @__PURE__ */ jsxs31("div", { className: "sd-col sd-gap-3", children: [
-        /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "140px", height: "16px" } }),
-        /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { height: "74px" } }),
-        /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "60%", height: "14px" } })
+      /* @__PURE__ */ jsx34(BentoCard, { className: "sd-span-4", children: /* @__PURE__ */ jsxs30("div", { className: "sd-col sd-gap-3", children: [
+        /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "140px", height: "16px" } }),
+        /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { height: "74px" } }),
+        /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "60%", height: "14px" } })
       ] }) })
     ] }),
-    /* @__PURE__ */ jsx35("div", { className: "sd-grid-3", children: [0, 1, 2, 3, 4, 5].map((i) => /* @__PURE__ */ jsx35(BentoCard, { compact: true, children: /* @__PURE__ */ jsxs31("div", { className: "sd-col sd-gap-2", children: [
-      /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "110px", height: "16px" } }),
-      /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "88%", height: "14px" } }),
-      /* @__PURE__ */ jsx35("div", { className: "sd-skeleton-bar", style: { width: "50%", height: "12px" } })
+    /* @__PURE__ */ jsx34("div", { className: "sd-grid-3", children: [0, 1, 2, 3, 4, 5].map((i) => /* @__PURE__ */ jsx34(BentoCard, { compact: true, children: /* @__PURE__ */ jsxs30("div", { className: "sd-col sd-gap-2", children: [
+      /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "110px", height: "16px" } }),
+      /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "88%", height: "14px" } }),
+      /* @__PURE__ */ jsx34("div", { className: "sd-skeleton-bar", style: { width: "50%", height: "12px" } })
     ] }) }, i)) })
   ] });
 }
 
 // src/components/SystemHealthMatrix.tsx
-import { jsx as jsx36, jsxs as jsxs32 } from "react/jsx-runtime";
+import { jsx as jsx35, jsxs as jsxs31 } from "react/jsx-runtime";
 function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
   const counts = ALL_DOMAINS.reduce(
     (acc, d) => {
@@ -6288,8 +6261,8 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
     },
     {}
   );
-  return /* @__PURE__ */ jsxs32("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, "aria-label": "Domain health matrix", children: [
-    /* @__PURE__ */ jsx36(
+  return /* @__PURE__ */ jsxs31("div", { className: "sd-col sd-gap-2", style: { gap: "10px" }, "aria-label": "Domain health matrix", children: [
+    /* @__PURE__ */ jsx35(
       "div",
       {
         className: "sd-matrix-grid",
@@ -6300,7 +6273,7 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
           const sev = assessment?.severity ?? "unknown";
           const vars = SEVERITY_CSS_VARS[sev];
           const sevMeta = getSeverityMeta(sev);
-          return /* @__PURE__ */ jsxs32(
+          return /* @__PURE__ */ jsxs31(
             "button",
             {
               type: "button",
@@ -6309,7 +6282,7 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
               "aria-label": `${DOMAIN_META[domain].label} health: ${sevMeta.label}`,
               className: "sd-matrix-seg",
               children: [
-                /* @__PURE__ */ jsx36(
+                /* @__PURE__ */ jsx35(
                   "div",
                   {
                     "aria-hidden": "true",
@@ -6321,9 +6294,9 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
                     }
                   }
                 ),
-                /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-gap-1", style: { gap: "6px" }, children: [
-                  /* @__PURE__ */ jsx36(DomainIcon, { domain, size: 13, className: "sd-text-tertiary" }),
-                  /* @__PURE__ */ jsx36(
+                /* @__PURE__ */ jsxs31("div", { className: "sd-row sd-gap-1", style: { gap: "6px" }, children: [
+                  /* @__PURE__ */ jsx35(DomainIcon, { domain, size: 13, className: "sd-text-tertiary" }),
+                  /* @__PURE__ */ jsx35(
                     "span",
                     {
                       className: "sd-text-primary",
@@ -6338,7 +6311,7 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
                     }
                   )
                 ] }),
-                /* @__PURE__ */ jsx36("span", { style: { fontSize: "0.6875rem", fontWeight: 500, color: vars.text }, children: sevMeta.label })
+                /* @__PURE__ */ jsx35("span", { style: { fontSize: "0.6875rem", fontWeight: 500, color: vars.text }, children: sevMeta.label })
               ]
             },
             domain
@@ -6346,13 +6319,13 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
         })
       }
     ),
-    /* @__PURE__ */ jsx36("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.72rem" }, children: ["healthy", "attention", "warning", "critical", "info", "unknown"].filter((s) => (counts[s] ?? 0) > 0).map((s) => /* @__PURE__ */ jsxs32(
+    /* @__PURE__ */ jsx35("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.72rem" }, children: ["healthy", "attention", "warning", "critical", "info", "unknown"].filter((s) => (counts[s] ?? 0) > 0).map((s) => /* @__PURE__ */ jsxs31(
       "span",
       {
         className: "sd-row sd-num",
         style: { gap: "6px", display: "inline-flex" },
         children: [
-          /* @__PURE__ */ jsx36(
+          /* @__PURE__ */ jsx35(
             "span",
             {
               "aria-hidden": "true",
@@ -6365,7 +6338,7 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
               }
             }
           ),
-          /* @__PURE__ */ jsxs32("span", { children: [
+          /* @__PURE__ */ jsxs31("span", { children: [
             counts[s],
             " ",
             getSeverityMeta(s).label
@@ -6378,11 +6351,11 @@ function SystemHealthMatrix({ systemHealth, onSelectDomain }) {
 }
 
 // src/views/OverviewView.tsx
-import { Fragment as Fragment9, jsx as jsx37, jsxs as jsxs33 } from "react/jsx-runtime";
+import { Fragment as Fragment9, jsx as jsx36, jsxs as jsxs32 } from "react/jsx-runtime";
 function renderErrorBanner(error, onRetry) {
   if (error instanceof ApiClientError) {
     if (error.kind === "daemon_offline") {
-      return /* @__PURE__ */ jsx37(
+      return /* @__PURE__ */ jsx36(
         StateBanner,
         {
           kind: "daemon_offline",
@@ -6394,7 +6367,7 @@ function renderErrorBanner(error, onRetry) {
       );
     }
     if (error.kind === "malformed_response") {
-      return /* @__PURE__ */ jsx37(
+      return /* @__PURE__ */ jsx36(
         StateBanner,
         {
           kind: "error",
@@ -6406,7 +6379,7 @@ function renderErrorBanner(error, onRetry) {
       );
     }
   }
-  return /* @__PURE__ */ jsx37(
+  return /* @__PURE__ */ jsx36(
     StateBanner,
     {
       kind: "error",
@@ -6433,11 +6406,11 @@ function OverviewView({
   onSelectIncident
 }) {
   if (error && !systemHealth && !overview) {
-    return /* @__PURE__ */ jsx37("div", { className: "sd-col sd-gap-4", children: renderErrorBanner(error, onRetry) });
+    return /* @__PURE__ */ jsx36("div", { className: "sd-col sd-gap-4", children: renderErrorBanner(error, onRetry) });
   }
   if (isLoading && !systemHealth && !overview) {
-    return /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-4", children: [
-      /* @__PURE__ */ jsx37(
+    return /* @__PURE__ */ jsxs32("div", { className: "sd-col sd-gap-4", children: [
+      /* @__PURE__ */ jsx36(
         StateBanner,
         {
           kind: "loading",
@@ -6445,7 +6418,7 @@ function OverviewView({
           message: "Querying cached read-only assessments from sd-daemon via Hermes Gateway."
         }
       ),
-      /* @__PURE__ */ jsx37(SkeletonBento, {})
+      /* @__PURE__ */ jsx36(SkeletonBento, {})
     ] });
   }
   const collectors = capabilitiesFreshness?.collectors ?? [];
@@ -6466,9 +6439,9 @@ function OverviewView({
   }
   const overallSeverity = systemHealth?.overall_severity ?? "unknown";
   const overallVars = SEVERITY_CSS_VARS[overallSeverity];
-  return /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-5", children: [
+  return /* @__PURE__ */ jsxs32("div", { className: "sd-col sd-gap-5", children: [
     error ? renderErrorBanner(error, onRetry) : null,
-    staleCollectors.length > 0 ? /* @__PURE__ */ jsx37(
+    staleCollectors.length > 0 ? /* @__PURE__ */ jsx36(
       StateBanner,
       {
         kind: "stale",
@@ -6478,8 +6451,8 @@ function OverviewView({
         onAction: onOpenCollectors
       }
     ) : null,
-    /* @__PURE__ */ jsxs33("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsxs33(
+    /* @__PURE__ */ jsxs32("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsxs32(
         BentoCard,
         {
           variant: "elevated",
@@ -6487,19 +6460,19 @@ function OverviewView({
           className: "sd-span-8",
           style: { borderTop: `2.5px solid ${overallVars.color}` },
           children: [
-            /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-3", children: [
-              /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-                /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-                  /* @__PURE__ */ jsx37("span", { className: "sd-eyebrow", children: "System Health" }),
-                  /* @__PURE__ */ jsx37(SeverityBadge, { severity: overallSeverity }),
-                  /* @__PURE__ */ jsx37(
+            /* @__PURE__ */ jsxs32("div", { className: "sd-col sd-gap-3", children: [
+              /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+                /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+                  /* @__PURE__ */ jsx36("span", { className: "sd-eyebrow", children: "System Health" }),
+                  /* @__PURE__ */ jsx36(SeverityBadge, { severity: overallSeverity }),
+                  /* @__PURE__ */ jsx36(
                     AvailabilityBadge,
                     {
                       availability: degradedCollectors.length > 0 ? "degraded" : systemHealth ? "available" : "unknown"
                     }
                   )
                 ] }),
-                /* @__PURE__ */ jsx37(
+                /* @__PURE__ */ jsx36(
                   FreshnessBadge,
                   {
                     stale: staleCollectors.length > 0 ? true : systemHealth ? false : null,
@@ -6507,7 +6480,7 @@ function OverviewView({
                   }
                 )
               ] }),
-              /* @__PURE__ */ jsx37(
+              /* @__PURE__ */ jsx36(
                 "p",
                 {
                   className: "sd-break sd-heading-md",
@@ -6515,46 +6488,46 @@ function OverviewView({
                   children: systemHealth?.summary ?? "Waiting for initial deterministic health assessment."
                 }
               ),
-              /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
-                /* @__PURE__ */ jsxs33("span", { children: [
+              /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-wrap sd-gap-3 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
+                /* @__PURE__ */ jsxs32("span", { children: [
                   "Confidence: ",
                   systemHealth?.confidence ?? "unknown"
                 ] }),
-                /* @__PURE__ */ jsx37("span", { children: "\xB7" }),
-                /* @__PURE__ */ jsxs33("span", { className: "sd-num", children: [
+                /* @__PURE__ */ jsx36("span", { children: "\xB7" }),
+                /* @__PURE__ */ jsxs32("span", { className: "sd-num", children: [
                   "Active incidents: ",
                   systemHealth?.active_incident_count ?? incidentItems.length
                 ] }),
-                /* @__PURE__ */ jsx37("span", { children: "\xB7" }),
-                /* @__PURE__ */ jsxs33("span", { children: [
+                /* @__PURE__ */ jsx36("span", { children: "\xB7" }),
+                /* @__PURE__ */ jsxs32("span", { children: [
                   "PSI thresholds: ",
                   systemHealth?.psi_thresholds_enabled ? "enabled" : "disabled"
                 ] })
               ] })
             ] }),
-            systemHealth ? /* @__PURE__ */ jsx37(SystemHealthMatrix, { systemHealth, onSelectDomain }) : null
+            systemHealth ? /* @__PURE__ */ jsx36(SystemHealthMatrix, { systemHealth, onSelectDomain }) : null
           ]
         }
       ),
-      /* @__PURE__ */ jsxs33(BentoCard, { ariaLabel: "Daemon and gateway telemetry status", className: "sd-span-4", children: [
-        /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-3", children: [
-          /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-gap-2", children: [
-            /* @__PURE__ */ jsx37("span", { className: "sd-eyebrow", children: "Telemetry & Daemon Status" }),
-            /* @__PURE__ */ jsx37(
+      /* @__PURE__ */ jsxs32(BentoCard, { ariaLabel: "Daemon and gateway telemetry status", className: "sd-span-4", children: [
+        /* @__PURE__ */ jsxs32("div", { className: "sd-col sd-gap-3", children: [
+          /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-gap-2", children: [
+            /* @__PURE__ */ jsx36("span", { className: "sd-eyebrow", children: "Telemetry & Daemon Status" }),
+            /* @__PURE__ */ jsx36(
               AvailabilityBadge,
               {
                 availability: overview ? "available" : error ? "unavailable" : "unknown"
               }
             )
           ] }),
-          overview ? /* @__PURE__ */ jsxs33("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-1 sd-mono sd-num sd-text-secondary", children: [
-            /* @__PURE__ */ jsxs33("span", { className: "sd-text-primary", style: { fontWeight: 600 }, children: [
+          overview ? /* @__PURE__ */ jsxs32("div", { className: "sd-tile sd-pad-inset sd-col sd-gap-1 sd-mono sd-num sd-text-secondary", children: [
+            /* @__PURE__ */ jsxs32("span", { className: "sd-text-primary", style: { fontWeight: 600 }, children: [
               "sd-daemon v",
               overview.daemon.daemon_version,
               " \xB7 PID ",
               overview.daemon.pid
             ] }),
-            /* @__PURE__ */ jsxs33("span", { children: [
+            /* @__PURE__ */ jsxs32("span", { children: [
               "SQLite v",
               overview.daemon.db_schema_version,
               " (",
@@ -6563,7 +6536,7 @@ function OverviewView({
               " ",
               overview.daemon.dbus_registered ? "on" : "off"
             ] }),
-            collectors.length > 0 ? /* @__PURE__ */ jsxs33("span", { children: [
+            collectors.length > 0 ? /* @__PURE__ */ jsxs32("span", { children: [
               "Collectors: ",
               availableCollectors,
               "/",
@@ -6571,7 +6544,7 @@ function OverviewView({
               " available"
             ] }) : null
           ] }) : null,
-          /* @__PURE__ */ jsxs33("div", { className: "sd-break sd-mono sd-num sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+          /* @__PURE__ */ jsxs32("div", { className: "sd-break sd-mono sd-num sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
             "Gateway heartbeats: ",
             totalLiveEvents,
             " (ws=",
@@ -6584,24 +6557,24 @@ function OverviewView({
             " ",
             String(gatewayState ?? "unknown")
           ] }),
-          /* @__PURE__ */ jsx37("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Gateway WebSocket ticks confirm plugin liveness only; domain telemetry refreshes on backend-aligned REST polling tiers without triggering collectors." })
+          /* @__PURE__ */ jsx36("p", { className: "sd-body-sm sd-text-tertiary", style: { margin: 0, fontSize: "0.75rem" }, children: "Gateway WebSocket ticks confirm plugin liveness only; domain telemetry refreshes on backend-aligned REST polling tiers without triggering collectors." })
         ] }),
-        /* @__PURE__ */ jsx37("div", { className: "sd-row sd-end", children: /* @__PURE__ */ jsx37(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenCollectors, children: "Inspect Collectors" }) })
+        /* @__PURE__ */ jsx36("div", { className: "sd-row sd-end", children: /* @__PURE__ */ jsx36(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenCollectors, children: "Inspect Collectors" }) })
       ] })
     ] }),
-    systemHealth ? /* @__PURE__ */ jsxs33("section", { "aria-label": "Domain health summaries", className: "sd-col sd-gap-3", children: [
-      /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-        /* @__PURE__ */ jsx37("h2", { className: "sd-eyebrow", style: { margin: 0 }, children: "Intelligence Domains" }),
-        /* @__PURE__ */ jsx37("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "Select any domain to open its dedicated view" })
+    systemHealth ? /* @__PURE__ */ jsxs32("section", { "aria-label": "Domain health summaries", className: "sd-col sd-gap-3", children: [
+      /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+        /* @__PURE__ */ jsx36("h2", { className: "sd-eyebrow", style: { margin: 0 }, children: "Intelligence Domains" }),
+        /* @__PURE__ */ jsx36("span", { className: "sd-body-sm sd-text-tertiary", style: { fontSize: "0.75rem" }, children: "Select any domain to open its dedicated view" })
       ] }),
-      /* @__PURE__ */ jsx37("div", { className: "sd-grid-3", children: ALL_DOMAINS.map((domain) => {
+      /* @__PURE__ */ jsx36("div", { className: "sd-grid-3", children: ALL_DOMAINS.map((domain) => {
         const meta = DOMAIN_META[domain];
         const assessment = systemHealth.domains[domain];
         const sevVars = SEVERITY_CSS_VARS[assessment.severity];
         const colInfo = collectorByName.get(domain);
         const domIncidents = incidentsByDomain.get(domain) ?? 0;
         const unavailCount = colInfo?.capability.unavailable_features.length ?? 0;
-        return /* @__PURE__ */ jsxs33(
+        return /* @__PURE__ */ jsxs32(
           BentoCard,
           {
             as: "button",
@@ -6610,9 +6583,9 @@ function OverviewView({
             onClick: () => onSelectDomain(domain),
             style: { borderLeft: `3px solid ${sevVars.color}` },
             children: [
-              /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-gap-2", children: [
-                /* @__PURE__ */ jsxs33("span", { className: "sd-row sd-gap-2 sd-heading-sm", children: [
-                  /* @__PURE__ */ jsx37(
+              /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-gap-2", children: [
+                /* @__PURE__ */ jsxs32("span", { className: "sd-row sd-gap-2 sd-heading-sm", children: [
+                  /* @__PURE__ */ jsx36(
                     "span",
                     {
                       className: "sd-icon-badge",
@@ -6621,30 +6594,30 @@ function OverviewView({
                         borderColor: sevVars.border,
                         color: sevVars.text
                       },
-                      children: /* @__PURE__ */ jsx37(DomainIcon, { domain, size: 15 })
+                      children: /* @__PURE__ */ jsx36(DomainIcon, { domain, size: 15 })
                     }
                   ),
-                  /* @__PURE__ */ jsx37("span", { children: meta.label })
+                  /* @__PURE__ */ jsx36("span", { children: meta.label })
                 ] }),
-                /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-gap-2", children: [
-                  /* @__PURE__ */ jsx37(SeverityBadge, { severity: assessment.severity }),
-                  /* @__PURE__ */ jsx37("span", { className: "sd-circle-arrow", "aria-hidden": "true", children: /* @__PURE__ */ jsx37(UiIcon, { name: "arrow-up-right", size: 14 }) })
+                /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-gap-2", children: [
+                  /* @__PURE__ */ jsx36(SeverityBadge, { severity: assessment.severity }),
+                  /* @__PURE__ */ jsx36("span", { className: "sd-circle-arrow", "aria-hidden": "true", children: /* @__PURE__ */ jsx36(UiIcon, { name: "arrow-up-right", size: 14 }) })
                 ] })
               ] }),
-              /* @__PURE__ */ jsx37("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: assessment.summary }),
-              /* @__PURE__ */ jsxs33(
+              /* @__PURE__ */ jsx36("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: assessment.summary }),
+              /* @__PURE__ */ jsxs32(
                 "div",
                 {
                   className: "sd-row sd-between sd-wrap sd-gap-2 sd-text-tertiary",
                   style: { marginTop: "auto", paddingTop: "4px", fontSize: "0.72rem" },
                   children: [
-                    /* @__PURE__ */ jsxs33("span", { className: "sd-num", children: [
+                    /* @__PURE__ */ jsxs32("span", { className: "sd-num", children: [
                       assessment.observation_count,
                       " obs",
                       domIncidents > 0 ? ` \xB7 ${domIncidents} inc` : "",
                       unavailCount > 0 ? ` \xB7 ${unavailCount} limited` : ""
                     ] }),
-                    /* @__PURE__ */ jsx37(
+                    /* @__PURE__ */ jsx36(
                       FreshnessBadge,
                       {
                         stale: assessment.stale || colInfo?.freshness?.stale === true,
@@ -6661,38 +6634,38 @@ function OverviewView({
         );
       }) })
     ] }) : null,
-    /* @__PURE__ */ jsxs33("div", { className: "sd-bento-grid-12", children: [
-      /* @__PURE__ */ jsxs33(BentoCard, { compact: true, ariaLabel: "Host vitals", className: "sd-span-6", children: [
-        /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-          /* @__PURE__ */ jsx37("span", { className: "sd-eyebrow", children: "Host & System Vitals" }),
-          /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
-            /* @__PURE__ */ jsx37("span", { children: hostMetrics?.hostname ?? "Unknown host" }),
-            hostMetrics?.uptime_seconds !== null && hostMetrics?.uptime_seconds !== void 0 ? /* @__PURE__ */ jsxs33(Fragment9, { children: [
-              /* @__PURE__ */ jsx37("span", { children: "\xB7" }),
-              /* @__PURE__ */ jsxs33("span", { children: [
+    /* @__PURE__ */ jsxs32("div", { className: "sd-bento-grid-12", children: [
+      /* @__PURE__ */ jsxs32(BentoCard, { compact: true, ariaLabel: "Host vitals", className: "sd-span-6", children: [
+        /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+          /* @__PURE__ */ jsx36("span", { className: "sd-eyebrow", children: "Host & System Vitals" }),
+          /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-gap-2 sd-mono sd-text-tertiary", style: { fontSize: "0.7rem" }, children: [
+            /* @__PURE__ */ jsx36("span", { children: hostMetrics?.hostname ?? "Unknown host" }),
+            hostMetrics?.uptime_seconds !== null && hostMetrics?.uptime_seconds !== void 0 ? /* @__PURE__ */ jsxs32(Fragment9, { children: [
+              /* @__PURE__ */ jsx36("span", { children: "\xB7" }),
+              /* @__PURE__ */ jsxs32("span", { children: [
                 "Up ",
                 formatUptime(hostMetrics.uptime_seconds)
               ] })
             ] }) : null
           ] })
         ] }),
-        hostMetrics ? /* @__PURE__ */ jsxs33(Fragment9, { children: [
-          /* @__PURE__ */ jsxs33("div", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: [
+        hostMetrics ? /* @__PURE__ */ jsxs32(Fragment9, { children: [
+          /* @__PURE__ */ jsxs32("div", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: [
             hostMetrics.os_pretty_name ?? "Linux",
             " \xB7 kernel",
             " ",
-            /* @__PURE__ */ jsx37("span", { className: "sd-mono", children: hostMetrics.kernel_release ?? "unknown" })
+            /* @__PURE__ */ jsx36("span", { className: "sd-mono", children: hostMetrics.kernel_release ?? "unknown" })
           ] }),
-          hostMetrics.cpu_usage_percent !== null ? /* @__PURE__ */ jsx37(ProgressBar, { label: "CPU Utilization", value: hostMetrics.cpu_usage_percent }) : /* @__PURE__ */ jsx37("div", { className: "sd-body-sm sd-text-tertiary", children: "CPU utilization: unavailable" }),
-          hostMetrics.mem_used_percent !== null ? /* @__PURE__ */ jsx37(
+          hostMetrics.cpu_usage_percent !== null ? /* @__PURE__ */ jsx36(ProgressBar, { label: "CPU Utilization", value: hostMetrics.cpu_usage_percent }) : /* @__PURE__ */ jsx36("div", { className: "sd-body-sm sd-text-tertiary", children: "CPU utilization: unavailable" }),
+          hostMetrics.mem_used_percent !== null ? /* @__PURE__ */ jsx36(
             ProgressBar,
             {
               label: "Memory Utilization",
               value: hostMetrics.mem_used_percent,
               valueText: `${hostMetrics.mem_used_percent.toFixed(1)}% (${formatBytes(memUsedBytes)} used / ${formatBytes(hostMetrics.mem_available_bytes)} free)`
             }
-          ) : /* @__PURE__ */ jsx37("div", { className: "sd-body-sm sd-text-tertiary", children: "Memory utilization: unavailable" }),
-          hostMetrics.load_avg_1m !== null ? /* @__PURE__ */ jsxs33("div", { className: "sd-tile sd-pad-inset sd-mono sd-num sd-text-tertiary", children: [
+          ) : /* @__PURE__ */ jsx36("div", { className: "sd-body-sm sd-text-tertiary", children: "Memory utilization: unavailable" }),
+          hostMetrics.load_avg_1m !== null ? /* @__PURE__ */ jsxs32("div", { className: "sd-tile sd-pad-inset sd-mono sd-num sd-text-tertiary", children: [
             "Load average: ",
             hostMetrics.load_avg_1m.toFixed(2),
             " /",
@@ -6702,25 +6675,25 @@ function OverviewView({
             " ",
             hostMetrics.load_avg_15m?.toFixed(2) ?? "-"
           ] }) : null
-        ] }) : /* @__PURE__ */ jsx37("span", { className: "sd-body-sm sd-text-tertiary", children: "Host metrics unavailable." })
+        ] }) : /* @__PURE__ */ jsx36("span", { className: "sd-body-sm sd-text-tertiary", children: "Host metrics unavailable." })
       ] }),
-      /* @__PURE__ */ jsxs33(BentoCard, { compact: true, ariaLabel: "Active incidents", className: "sd-span-6", children: [
-        /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-gap-2", children: [
-          /* @__PURE__ */ jsxs33("h2", { className: "sd-eyebrow", style: { margin: 0 }, children: [
+      /* @__PURE__ */ jsxs32(BentoCard, { compact: true, ariaLabel: "Active incidents", className: "sd-span-6", children: [
+        /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-gap-2", children: [
+          /* @__PURE__ */ jsxs32("h2", { className: "sd-eyebrow", style: { margin: 0 }, children: [
             "Active Incidents (",
             incidentItems.length,
             ")"
           ] }),
-          /* @__PURE__ */ jsx37(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenIncidents, children: "Open Incident Center" })
+          /* @__PURE__ */ jsx36(ActionButton, { intent: "secondary", size: "sm", onClick: onOpenIncidents, children: "Open Incident Center" })
         ] }),
-        incidentItems.length === 0 ? /* @__PURE__ */ jsx37(
+        incidentItems.length === 0 ? /* @__PURE__ */ jsx36(
           StateBanner,
           {
             kind: "empty",
             title: "No active incidents",
             message: "Informational observations (such as Hermes Webapp port 9120 or battery threshold-controlled pause) are kept separate from incidents."
           }
-        ) : /* @__PURE__ */ jsx37("div", { className: "sd-col sd-gap-2", children: incidentItems.slice(0, 3).map((inc) => /* @__PURE__ */ jsxs33(
+        ) : /* @__PURE__ */ jsx36("div", { className: "sd-col sd-gap-2", children: incidentItems.slice(0, 3).map((inc) => /* @__PURE__ */ jsxs32(
           "button",
           {
             type: "button",
@@ -6728,10 +6701,10 @@ function OverviewView({
             className: "sd-row-item",
             style: { borderLeftColor: SEVERITY_CSS_VARS[inc.severity].color },
             children: [
-              /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
-                /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-flex-1 sd-gap-2", children: [
-                  /* @__PURE__ */ jsx37(SeverityBadge, { severity: inc.severity }),
-                  /* @__PURE__ */ jsx37(
+              /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-between sd-wrap sd-gap-2", children: [
+                /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-wrap sd-flex-1 sd-gap-2", children: [
+                  /* @__PURE__ */ jsx36(SeverityBadge, { severity: inc.severity }),
+                  /* @__PURE__ */ jsx36(
                     "span",
                     {
                       className: "sd-break sd-text-primary",
@@ -6740,15 +6713,15 @@ function OverviewView({
                     }
                   )
                 ] }),
-                /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-gap-2 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
-                  /* @__PURE__ */ jsx37(Badge14, { variant: "default", className: "sd-pill sd-pill--badge", children: DOMAIN_META[inc.domain].label }),
-                  /* @__PURE__ */ jsxs33("span", { className: "sd-mono sd-num", children: [
+                /* @__PURE__ */ jsxs32("div", { className: "sd-row sd-gap-2 sd-text-tertiary", style: { fontSize: "0.75rem" }, children: [
+                  /* @__PURE__ */ jsx36(Badge14, { variant: "default", className: "sd-pill sd-pill--badge", children: DOMAIN_META[inc.domain].label }),
+                  /* @__PURE__ */ jsxs32("span", { className: "sd-mono sd-num", children: [
                     inc.occurrence_count,
                     "x"
                   ] })
                 ] })
               ] }),
-              /* @__PURE__ */ jsx37("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: inc.explanation })
+              /* @__PURE__ */ jsx36("span", { className: "sd-break sd-body-sm", style: { fontSize: "0.75rem" }, children: inc.explanation })
             ]
           },
           inc.incident_id
@@ -6759,7 +6732,7 @@ function OverviewView({
 }
 
 // src/views/SystemDetailsShell.tsx
-import { jsx as jsx38, jsxs as jsxs34 } from "react/jsx-runtime";
+import { jsx as jsx37, jsxs as jsxs33 } from "react/jsx-runtime";
 function SystemDetailsShell({ ctx }) {
   const theme = useValue($theme);
   const activeTab = useValue($activeTab);
@@ -6799,33 +6772,33 @@ function SystemDetailsShell({ ctx }) {
   };
   const activeIncidentCount = systemHealthQuery.data?.active_incident_count ?? incidentsQuery.data?.count ?? 0;
   const currentTabMeta = NAV_TABS.find((t) => t.id === activeTab);
-  return /* @__PURE__ */ jsxs34("div", { className: "sd-root", "data-theme": theme, children: [
-    /* @__PURE__ */ jsx38(StyleSheet, {}),
-    /* @__PURE__ */ jsxs34("div", { className: "sd-shell", children: [
-      /* @__PURE__ */ jsx38(BentoCard, { as: "header", variant: "elevated", ariaLabel: "System Details header", children: /* @__PURE__ */ jsxs34("div", { className: "sd-row sd-between sd-wrap sd-gap-4", children: [
-        /* @__PURE__ */ jsxs34("div", { className: "sd-brand-lockup", children: [
-          /* @__PURE__ */ jsx38("div", { className: "sd-brand-clearspace", title: "Husain Design System", children: /* @__PURE__ */ jsx38(HusainLogoMark, { height: 22 }) }),
-          /* @__PURE__ */ jsx38("span", { className: "sd-brand-divider", "aria-hidden": "true" }),
-          /* @__PURE__ */ jsxs34("div", { className: "sd-col sd-gap-1", children: [
-            /* @__PURE__ */ jsxs34("div", { className: "sd-row sd-wrap sd-gap-2", children: [
-              /* @__PURE__ */ jsx38("h1", { className: "sd-display-sm", children: "System Details" }),
-              systemHealthQuery.data ? /* @__PURE__ */ jsx38(SeverityBadge, { severity: systemHealthQuery.data.overall_severity }) : null
+  return /* @__PURE__ */ jsxs33("div", { className: "sd-root", "data-theme": theme, children: [
+    /* @__PURE__ */ jsx37(StyleSheet, {}),
+    /* @__PURE__ */ jsxs33("div", { className: "sd-shell", children: [
+      /* @__PURE__ */ jsx37(BentoCard, { as: "header", variant: "elevated", ariaLabel: "System Details header", children: /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-4", children: [
+        /* @__PURE__ */ jsxs33("div", { className: "sd-brand-lockup", children: [
+          /* @__PURE__ */ jsx37("div", { className: "sd-brand-clearspace", title: "Settings", children: /* @__PURE__ */ jsx37(UiIcon, { name: "settings", size: 26 }) }),
+          /* @__PURE__ */ jsx37("span", { className: "sd-brand-divider", "aria-hidden": "true" }),
+          /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-1", children: [
+            /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-gap-2", children: [
+              /* @__PURE__ */ jsx37("h1", { className: "sd-display-sm", children: "System Details" }),
+              systemHealthQuery.data ? /* @__PURE__ */ jsx37(SeverityBadge, { severity: systemHealthQuery.data.overall_severity }) : null
             ] }),
-            /* @__PURE__ */ jsx38("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: overviewQuery.data?.host_metrics?.os_pretty_name ? `${overviewQuery.data.host_metrics.os_pretty_name} \xB7 Native Hermes Desktop Intelligence` : currentTabMeta?.description ?? "Read-only Linux system intelligence and diagnostics for Hermes Desktop" })
+            /* @__PURE__ */ jsx37("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: overviewQuery.data?.host_metrics?.os_pretty_name ? `${overviewQuery.data.host_metrics.os_pretty_name} \xB7 Native Hermes Desktop Intelligence` : currentTabMeta?.description ?? "Read-only Linux system intelligence and diagnostics for Hermes Desktop" })
           ] })
         ] }),
-        /* @__PURE__ */ jsxs34("div", { className: "sd-row sd-wrap sd-gap-3", children: [
-          systemHealthQuery.data ? /* @__PURE__ */ jsx38(FreshnessBadge, { stale: false, timestamp: systemHealthQuery.data.evaluated_at }) : null,
-          /* @__PURE__ */ jsx38(ThemeSwitch, { theme, onToggle: () => void toggleTheme() }),
-          /* @__PURE__ */ jsxs34(ActionButton, { intent: "primary", disabled: isFetching, onClick: handleRefresh, children: [
-            /* @__PURE__ */ jsx38(UiIcon, { name: "refresh", size: 13 }),
-            /* @__PURE__ */ jsx38("span", { children: isFetching ? "Refreshing..." : "Refresh" })
+        /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-gap-3", children: [
+          systemHealthQuery.data ? /* @__PURE__ */ jsx37(FreshnessBadge, { stale: false, timestamp: systemHealthQuery.data.evaluated_at }) : null,
+          /* @__PURE__ */ jsx37(ThemeSwitch, { theme, onToggle: () => void toggleTheme() }),
+          /* @__PURE__ */ jsxs33(ActionButton, { intent: "primary", disabled: isFetching, onClick: handleRefresh, children: [
+            /* @__PURE__ */ jsx37(UiIcon, { name: "refresh", size: 13 }),
+            /* @__PURE__ */ jsx37("span", { children: isFetching ? "Refreshing..." : "Refresh" })
           ] })
         ] })
       ] }) }),
-      /* @__PURE__ */ jsx38("nav", { "aria-label": "System Details sections", className: "sd-row sd-between sd-wrap sd-gap-3", children: /* @__PURE__ */ jsx38("div", { role: "tablist", "aria-label": "System Details views", className: "sd-segmented", children: NAV_TABS.map((tab) => {
+      /* @__PURE__ */ jsx37("nav", { "aria-label": "System Details sections", className: "sd-row sd-between sd-wrap sd-gap-3", children: /* @__PURE__ */ jsx37("div", { role: "tablist", "aria-label": "System Details views", className: "sd-segmented", children: NAV_TABS.map((tab) => {
         const selected = activeTab === tab.id;
-        return /* @__PURE__ */ jsxs34(
+        return /* @__PURE__ */ jsxs33(
           "button",
           {
             type: "button",
@@ -6836,9 +6809,9 @@ function SystemDetailsShell({ ctx }) {
             onClick: () => setActiveTab(tab.id),
             className: "sd-segmented__btn",
             children: [
-              /* @__PURE__ */ jsx38(TabIcon, { tab: tab.id, size: 14 }),
-              /* @__PURE__ */ jsx38("span", { children: tab.label }),
-              tab.id === "incidents" && activeIncidentCount > 0 ? /* @__PURE__ */ jsxs34("span", { className: "sd-count-pill", children: [
+              /* @__PURE__ */ jsx37(TabIcon, { tab: tab.id, size: 14 }),
+              /* @__PURE__ */ jsx37("span", { children: tab.label }),
+              tab.id === "incidents" && activeIncidentCount > 0 ? /* @__PURE__ */ jsxs33("span", { className: "sd-count-pill", children: [
                 "(",
                 activeIncidentCount,
                 ")"
@@ -6848,14 +6821,14 @@ function SystemDetailsShell({ ctx }) {
           tab.id
         );
       }) }) }),
-      /* @__PURE__ */ jsx38(
+      /* @__PURE__ */ jsx37(
         "main",
         {
           role: "tabpanel",
           id: `sd-panel-${activeTab}`,
           "aria-labelledby": `sd-tab-${activeTab}`,
           className: "sd-col sd-flex-1 sd-gap-4",
-          children: isOverview ? /* @__PURE__ */ jsx38(
+          children: isOverview ? /* @__PURE__ */ jsx37(
             OverviewView,
             {
               systemHealth: systemHealthQuery.data,
@@ -6872,7 +6845,7 @@ function SystemDetailsShell({ ctx }) {
               onOpenCollectors: () => setActiveTab("collectors"),
               onSelectIncident: openIncidentDetail
             }
-          ) : isDomains ? /* @__PURE__ */ jsx38(
+          ) : isDomains ? /* @__PURE__ */ jsx37(
             DomainsView,
             {
               ctx,
@@ -6883,7 +6856,7 @@ function SystemDetailsShell({ ctx }) {
               onSelectDomain: (dom) => $selectedDomain.set(dom),
               onBackToOverview: () => setActiveTab("overview")
             }
-          ) : isIncidents ? /* @__PURE__ */ jsx38(
+          ) : isIncidents ? /* @__PURE__ */ jsx37(
             IncidentsView,
             {
               ctx,
@@ -6894,7 +6867,7 @@ function SystemDetailsShell({ ctx }) {
               onOpenDomain: openDomain,
               onOpenObservation: (obsId, dom) => openObservationDetail(obsId, dom)
             }
-          ) : isObservations ? /* @__PURE__ */ jsx38(
+          ) : isObservations ? /* @__PURE__ */ jsx37(
             ObservationsView,
             {
               ctx,
@@ -6907,7 +6880,7 @@ function SystemDetailsShell({ ctx }) {
               onOpenDomain: openDomain,
               onOpenIncident: openIncidentDetail
             }
-          ) : isCollectors ? /* @__PURE__ */ jsx38(
+          ) : isCollectors ? /* @__PURE__ */ jsx37(
             CollectorsView,
             {
               ctx,
@@ -6928,7 +6901,7 @@ function SystemDetailsShell({ ctx }) {
 }
 
 // src/plugin.tsx
-import { jsx as jsx39 } from "react/jsx-runtime";
+import { jsx as jsx38 } from "react/jsx-runtime";
 const PLUGIN_ID = 'system-details';
 var ROUTE_PATH = "/system-details";
 var PROBE_EVENT_NAME = `plugin.${PLUGIN_ID}.probe.tick`;
@@ -6961,7 +6934,7 @@ var plugin_default = {
         id: "page",
         area: ROUTES_AREA,
         data: { path: ROUTE_PATH },
-        render: () => /* @__PURE__ */ jsx39(SystemDetailsShell, { ctx })
+        render: () => /* @__PURE__ */ jsx38(SystemDetailsShell, { ctx })
       }
     ]);
     ctx.onDispose(() => {
