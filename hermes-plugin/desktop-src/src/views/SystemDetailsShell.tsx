@@ -105,7 +105,7 @@ export function SystemDetailsShell({ ctx }: SystemDetailsShellProps) {
           <div className="sd-row sd-between sd-wrap sd-gap-4">
             <div className="sd-brand-lockup">
               <div className="sd-brand-clearspace" title="Settings">
-                <UiIcon name="settings" size={26} />
+                <UiIcon name="settings" size={34} />
               </div>
               <span className="sd-brand-divider" aria-hidden="true" />
               <div className="sd-col sd-gap-1">

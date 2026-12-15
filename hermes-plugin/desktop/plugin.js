@@ -6777,7 +6777,7 @@ function SystemDetailsShell({ ctx }) {
     /* @__PURE__ */ jsxs33("div", { className: "sd-shell", children: [
       /* @__PURE__ */ jsx37(BentoCard, { as: "header", variant: "elevated", ariaLabel: "System Details header", children: /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-between sd-wrap sd-gap-4", children: [
         /* @__PURE__ */ jsxs33("div", { className: "sd-brand-lockup", children: [
-          /* @__PURE__ */ jsx37("div", { className: "sd-brand-clearspace", title: "Settings", children: /* @__PURE__ */ jsx37(UiIcon, { name: "settings", size: 26 }) }),
+          /* @__PURE__ */ jsx37("div", { className: "sd-brand-clearspace", title: "Settings", children: /* @__PURE__ */ jsx37(UiIcon, { name: "settings", size: 34 }) }),
           /* @__PURE__ */ jsx37("span", { className: "sd-brand-divider", "aria-hidden": "true" }),
           /* @__PURE__ */ jsxs33("div", { className: "sd-col sd-gap-1", children: [
             /* @__PURE__ */ jsxs33("div", { className: "sd-row sd-wrap sd-gap-2", children: [
