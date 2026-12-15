@@ -1,0 +1,22 @@
+manifest_version: 2
+name: system-details
+version: "0.1.0"
+description: >-
+  Read-only Linux/Fedora system intelligence and diagnostics for Hermes Agent.
+  Monitor hardware, power, storage, network, security, and system services;
+  investigate system health, incidents, observations, and collector status
+  through natural-language conversations. Built with the Husain Obsidian &
+  Alabaster monochrome Bento design system without modifying your system.
+author: Husain
+license: GPL-3.0-or-later
+tags: [linux, fedora, system, desktop, telemetry, read-only, bento]
+requires_hermes: ">=1.0.0"
+provides_tools:
+  - sd_get_system_overview
+  - sd_get_domain_health
+  - sd_get_active_incidents
+  - sd_get_incident_detail
+  - sd_get_observations
+  - sd_get_collector_status
+  - sd_investigate
+provides_hooks: []

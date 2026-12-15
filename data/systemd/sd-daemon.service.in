@@ -1,0 +1,44 @@
+[Unit]
+Description=System Details Background Daemon (Unprivileged Read-Only)
+Documentation=https://github.com/x0mh0x/system-details
+After=dbus.socket default.target
+PartOf=default.target
+
+[Service]
+Type=notify
+ExecStart="@EXEC_START@"
+Restart=on-failure
+RestartSec=3
+TimeoutStartSec=15
+TimeoutStopSec=15
+StandardOutput=journal
+StandardError=journal
+
+RuntimeDirectory=system-details
+RuntimeDirectoryMode=0700
+StateDirectory=system-details
+StateDirectoryMode=0700
+
+# Unprivileged user-service hardening (defaults to SD_JOURNAL_SCOPE=user_only;
+# never escalates privileges or runs as root).
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+MemoryDenyWriteExecute=no
+UMask=0077
+
+# Sensible resource guardrails for 16 GB ThinkPad X1 Carbon Gen 5
+MemoryHigh=128M
+MemoryMax=256M
+CPUQuota=15%
+TasksMax=32
+
+Environment=SD_LOG_LEVEL=INFO
+Environment=SD_SAMPLE_INTERVAL_SECONDS=15
+Environment=SD_FLUSH_INTERVAL_SECONDS=60
+Environment=SD_JOURNAL_SCOPE=user_only
+Environment=SD_JOURNAL_PROBE_INTERVAL_SECONDS=300
+
+[Install]
+WantedBy=default.target

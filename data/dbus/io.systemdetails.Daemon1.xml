@@ -1,0 +1,70 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
+  "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<!--
+  Canonical Session D-Bus interface specification for System Details (M1-B).
+  Bus Name:    io.systemdetails.Daemon1
+  Object Path: /io/systemdetails/Daemon1
+  Contract:    Structurally read-only; all methods return canonical v1 JSON payloads
+               matching AF_UNIX IPC endpoints on daemon.sock.
+-->
+<node name="/io/systemdetails/Daemon1">
+  <interface name="io.systemdetails.Daemon1">
+    <property name="ApiVersion" type="s" access="read"/>
+    <property name="Mode" type="s" access="read"/>
+    <property name="SchemaVersion" type="u" access="read"/>
+
+    <method name="GetStatus">
+      <arg name="status_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetOverview">
+      <arg name="overview_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetCapabilities">
+      <arg name="capabilities_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetCapabilitiesFreshness">
+      <arg name="capabilities_freshness_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetMetricsHistory">
+      <arg name="limit" type="u" direction="in"/>
+      <arg name="history_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetJournalProbe">
+      <arg name="journal_probe_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetSystemHealth">
+      <arg name="system_health_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetDomainHealth">
+      <arg name="domain" type="s" direction="in"/>
+      <arg name="domain_health_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetObservations">
+      <arg name="domain" type="s" direction="in"/>
+      <arg name="limit" type="u" direction="in"/>
+      <arg name="observations_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetActiveIncidents">
+      <arg name="limit" type="u" direction="in"/>
+      <arg name="incidents_json" type="s" direction="out"/>
+    </method>
+
+    <method name="GetIncidentHistory">
+      <arg name="limit" type="u" direction="in"/>
+      <arg name="incidents_history_json" type="s" direction="out"/>
+    </method>
+
+    <signal name="SnapshotUpdated">
+      <arg name="payload_json" type="s"/>
+    </signal>
+  </interface>
+</node>

@@ -1,0 +1,21 @@
+{
+  "name": "system-details-desktop-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript/TSX source and deterministic esbuild pipeline for System Details Hermes Desktop plugin (Husain Bento UI).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:temp": "node build.mjs",
+    "build:promote": "node build.mjs --promote",
+    "test": "node test/run-tests.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.7",
+    "esbuild": "0.25.5",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "typescript": "5.8.3"
+  }
+}
