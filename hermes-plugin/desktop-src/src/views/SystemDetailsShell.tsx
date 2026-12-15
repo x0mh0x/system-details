@@ -112,10 +112,6 @@ export function SystemDetailsShell({ ctx }: SystemDetailsShellProps) {
               <div className="sd-col sd-gap-1">
                 <div className="sd-row sd-wrap sd-gap-2">
                   <h1 className="sd-display-sm">System Details</h1>
-                  <span className="sd-pill sd-pill--accent">
-                    <UiIcon name="lock" size={11} />
-                    <span>Read-Only</span>
-                  </span>
                   {systemHealthQuery.data ? (
                     <SeverityBadge severity={systemHealthQuery.data.overall_severity} />
                   ) : null}

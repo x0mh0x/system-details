@@ -6809,10 +6809,6 @@ function SystemDetailsShell({ ctx }) {
           /* @__PURE__ */ jsxs34("div", { className: "sd-col sd-gap-1", children: [
             /* @__PURE__ */ jsxs34("div", { className: "sd-row sd-wrap sd-gap-2", children: [
               /* @__PURE__ */ jsx38("h1", { className: "sd-display-sm", children: "System Details" }),
-              /* @__PURE__ */ jsxs34("span", { className: "sd-pill sd-pill--accent", children: [
-                /* @__PURE__ */ jsx38(UiIcon, { name: "lock", size: 11 }),
-                /* @__PURE__ */ jsx38("span", { children: "Read-Only" })
-              ] }),
               systemHealthQuery.data ? /* @__PURE__ */ jsx38(SeverityBadge, { severity: systemHealthQuery.data.overall_severity }) : null
             ] }),
             /* @__PURE__ */ jsx38("p", { className: "sd-break sd-body-sm", style: { margin: 0 }, children: overviewQuery.data?.host_metrics?.os_pretty_name ? `${overviewQuery.data.host_metrics.os_pretty_name} \xB7 Native Hermes Desktop Intelligence` : currentTabMeta?.description ?? "Read-only Linux system intelligence and diagnostics for Hermes Desktop" })
@@ -6958,7 +6954,7 @@ var plugin_default = {
         data: {
           path: ROUTE_PATH,
           label: "System Details",
-          codicon: "shield"
+          codicon: "gear"
         }
       },
       {

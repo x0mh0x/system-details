@@ -490,7 +490,7 @@ describe('Compiled TSX component rendering (react-dom/server)', () => {
 
     const shellOverview = renderToStaticMarkup(<SystemDetailsShell ctx={fakeCtx} />)
     assert.match(shellOverview, /role="tablist"/)
-    assert.match(shellOverview, /Read-Only/)
+    assert.doesNotMatch(shellOverview, /Read-Only/)
     assert.match(shellOverview, /Overview/)
     assert.match(shellOverview, /Domains/)
     assert.match(shellOverview, /Incidents/)

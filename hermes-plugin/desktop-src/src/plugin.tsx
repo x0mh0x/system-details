@@ -2,7 +2,7 @@
  * System Details — Hermes Desktop Unified Plugin Entry Point.
  *
  * Registration contract:
- * - Single sidebar entry (`SIDEBAR_NAV_AREA`, `/system-details`, `shield`).
+ * - Single sidebar entry (`SIDEBAR_NAV_AREA`, `/system-details`, `gear`).
  * - Single route (`ROUTES_AREA`, `/system-details`).
  * - Live read-only server-push subscriptions (`ctx.socket('/events')` + `ctx.onEvent`).
  * - Clean teardown inside `ctx.onDispose()`.
@@ -49,7 +49,7 @@ export default {
         data: {
           path: ROUTE_PATH,
           label: 'System Details',
-          codicon: 'shield',
+          codicon: 'gear',
         },
       },
       {
