@@ -310,20 +310,20 @@ describe('Husain components, brand mark, and dual-polarity theme toggling', () =
     __clearMockQueries()
   })
 
-  it('renders HusainLogoMark with aria-label="Husain" and >= 24px clearspace in SystemDetailsShell', () => {
+  it('renders the header settings tile without a Husain mark and with no tooltip', () => {
     const logoHtml = renderToStaticMarkup(<HusainLogoMark />)
     assert.match(logoHtml, /aria-label="Husain"/)
     assert.match(logoHtml, /fill="currentColor"/)
     assert.doesNotMatch(logoHtml, /Hussain|Husayn|Husein/)
 
-    assert.match(SD_DESIGN_STYLESHEET, /\.sd-root \.sd-brand-clearspace\s*\{[^}]*padding:\s*24px;/)
+    assert.match(SD_DESIGN_STYLESHEET, /\.sd-root \.sd-brand-clearspace\s*\{[^}]*padding:\s*16px;/)
 
     __setMockQuery('sd-system-health', { data: SAMPLE_HEALTH })
     const shellDark = renderToStaticMarkup(<SystemDetailsShell ctx={FAKE_CTX} />)
     assert.match(shellDark, /class="sd-root" data-theme="dark"/)
     assert.match(shellDark, /data-sd-design-system="husain-bento"/)
     assert.match(shellDark, /class="sd-brand-clearspace"/)
-    assert.match(shellDark, /title="Settings"/)
+    assert.doesNotMatch(shellDark, /title="Settings"/)
     assert.doesNotMatch(shellDark, /aria-label="Husain"/)
     assert.match(shellDark, /System Details/)
     assert.match(shellDark, /class="sd-segmented"/)

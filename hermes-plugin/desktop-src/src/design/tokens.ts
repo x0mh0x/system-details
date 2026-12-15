@@ -549,7 +549,7 @@ export const SD_DESIGN_STYLESHEET = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 24px;
+  padding: 16px;
   border-radius: var(--sd-radius-card);
   background: var(--sd-bg-surface-brand);
   border: 1px solid var(--sd-border-default);
